@@ -103,3 +103,6 @@ html[lang="en"] .locale-switch a{padding-inline:5px}
 .real-driver-card:focus-within{border-color:var(--team)}
 @media(hover:hover) and (pointer:fine){.real-driver-card .driver-art:hover>div,.real-driver-card .driver-link>a:hover{color:var(--teal)}}
 @media(max-width:600px){.real-driver-card .driver-stats{padding:16px 20px;gap:12px}.real-driver-card .driver-stats span{font-size:10px;letter-spacing:0}}
+
+/* Compact AI disclosures; keep the surrounding page design intact. */
+.workers-insight .ai-explanation p{font-size:11px;overflow-wrap:anywhere}.workers-insight .ai-credit,.upgrade-effect .ai-credit{margin-top:8px}.upgrade-ai-pending{font-size:11px;line-height:1.8;color:#a6bcb6;margin:20px 0}

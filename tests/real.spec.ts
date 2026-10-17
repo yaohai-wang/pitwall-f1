@@ -13,7 +13,7 @@ test('prediction has full fields, reproducibility, probability mass and safe tie
 test('championship is experimental and source-linked, no fabricated historical chart',async({page})=>{await page.goto('/zh/championship?type=constructors');await expect(page.locator('.probability-table tbody tr')).toHaveCount(11);await expect(page.locator('main')).toContainText('实验性');await expect(page.locator('main')).toContainText('历史回测');await expect(page.locator('.workers-insight')).toBeVisible();await expect(page.locator('main')).not.toContainText('illustrative-v1');await page.getByRole('link',{name:'方法、假设与数据来源'}).click();await expect(page.locator('main')).toContainText('赛事数据库');});
 test('mobile real pages fit viewport and unknown teams are unavailable',async({page,request})=>{await page.setViewportSize({width:390,height:844});for(const route of ['/zh/home','/zh/teams/ferrari','/zh/teams/ferrari/results?round=1','/zh/championship','/en/standings']){await page.goto(route);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);}const invalid=await request.get('/zh/teams/unknown-team');expect(await invalid.text()).toContain('404');});
 test('official image outage produces explicit unavailable state, never demo car',async({page})=>{await page.route('**/media.formula1.com/**',route=>route.abort());await page.goto('/zh/teams/ferrari');await expect(page.locator('.official-car-missing')).toBeVisible();await expect(page.locator('img[src="/art/car-side.webp"]')).toHaveCount(0);});
-test('cached Workers AI commentary renders bilingual without additional calls or exposed tokens',async({page})=>{const before=await readFile('data/live/ai/budget.json','utf8');await page.goto('/zh/championship');await expect(page.locator('.ai-credit')).toContainText('历史模型解读');await expect(page.locator('.ai-observation small')).toContainText('历史预测快照');await expect(page.locator('.ai-observation')).toHaveCount(1);await page.getByRole('link',{name:'切换到英文'}).click();await expect(page).toHaveURL(/\/en\/championship/);await expect(page.locator('.ai-observation')).toHaveCount(1);await expect(page.locator('.ai-observation')).toContainText('Leading driver');const env=await readFile('.env.local','utf8');const secret=env.match(/^CLOUDFLARE_API_TOKEN=(.+)$/m)?.[1];const html=await page.content();expect(!!secret&&html.includes(secret)).toBe(false);expect(await readFile('data/live/ai/budget.json','utf8')).toBe(before);});
+test('cached Workers AI commentary renders bilingual without additional calls or exposed tokens',async({page})=>{const before=await readFile('data/live/ai/budget.json','utf8');await page.goto('/zh/championship');await expect(page.locator('.ai-credit')).toContainText('历史模型解读');await expect(page.locator('.ai-observation small')).toHaveCount(0);await expect(page.locator('.ai-explanation')).not.toHaveAttribute('open','');await page.locator('.ai-explanation summary').click();await expect(page.locator('.ai-explanation')).toContainText('历史预测快照');await expect(page.locator('.ai-explanation code')).toHaveText('@cf/qwen/qwen3-30b-a3b-fp8');await expect(page.locator('.ai-observation')).toHaveCount(1);await page.getByRole('link',{name:'切换到英文'}).click();await expect(page).toHaveURL(/\/en\/championship/);await expect(page.locator('.ai-observation')).toHaveCount(1);await expect(page.locator('.ai-observation')).toContainText('Leading driver');const env=await readFile('.env.local','utf8');const secret=env.match(/^CLOUDFLARE_API_TOKEN=(.+)$/m)?.[1];const html=await page.content();expect(!!secret&&html.includes(secret)).toBe(false);expect(await readFile('data/live/ai/budget.json','utf8')).toBe(before);});
 test('all verified locations pulse together and labels preserve filters with reduced motion',async({page})=>{
  await page.goto('/zh/teams/audi/upgrades?race=2&part=frontWing',{waitUntil:'domcontentloaded'});
  await expect.poll(()=>page.locator('.technical-car-photo').evaluate(e=>(e as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
@@ -49,6 +49,12 @@ test('race package AI and reviewed detail analyses follow event and language wit
  await page.goto('/zh/teams/mclaren/upgrades?race=17&part=cooling');
  await expect(page.locator('.race-upgrade-analysis')).toHaveAttribute('data-round','17');
  await expect(page.locator('.upgrade-effect .effect-summary')).toContainText('给刹车加强散热');
+ await expect(page.locator('.upgrade-effect>dl dt')).toHaveText(['开起来有什么不同','可能的代价']);
+ await expect(page.locator('.effect-more')).not.toHaveAttribute('open','');
+ await page.locator('.effect-more summary').click();
+ await expect(page.locator('.effect-more dl dt')).toHaveText(['为什么可能有效','什么情况下更有用','之后看什么来验证']);
+ await expect(page.locator('.upgrade-effect .ai-credit time')).toHaveAttribute('datetime',/^2026-/);
+ await expect(page.locator('.upgrade-effect')).not.toContainText('世界协调时');
  await page.locator('.race-package-details>summary').click();
  await expect(page.locator('.package-prediction')).toContainText('不等于');
  await page.getByLabel('分站',{exact:true}).selectOption('6');
@@ -96,7 +102,10 @@ test('real UI uses one language across names, prose and navigation while preserv
  for(const locale of ['zh','en'])for(const route of ['teams/ferrari/news','standings?type=drivers','teams/mercedes/upgrades?race=17&part=frontWing','results?round=1']){
   await page.goto(`/${locale}/${route}`);
   await page.locator('main details').evaluateAll(es=>es.forEach(e=>(e as HTMLDetailsElement).open=true));
-  const text=(await page.locator('header,main,footer').allInnerTexts()).join('\n');
+  let text=(await page.locator('header,main,footer').allInnerTexts()).join('\n');
+  // Requested AI labels and exact model/reviewer identifiers are intentionally bilingual.
+  for(const identifier of await page.locator('.effect-method code').allInnerTexts())text=text.replaceAll(identifier,'');
+  if(locale==='zh')text=text.replace(/(?<![A-Za-z])(?:AI|Luna)(?![A-Za-z])/g,'');
   expect(text).not.toMatch(locale==='zh'?/[A-Za-z]/:/[\u3400-\u9fff]/);
   expect(await page.title()).not.toMatch(locale==='zh'?/[A-Za-z]/:/[\u3400-\u9fff]/);
  }

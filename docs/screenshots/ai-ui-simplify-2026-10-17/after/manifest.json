@@ -1,0 +1,153 @@
+{
+  "phase": "after",
+  "captures": [
+    {
+      "file": "zh-1440-empty.png",
+      "locale": "zh",
+      "width": 1440,
+      "fixture": true
+    },
+    {
+      "file": "zh-1440-answer.png",
+      "locale": "zh",
+      "width": 1440,
+      "fixture": true
+    },
+    {
+      "file": "zh-1440-disconnected.png",
+      "locale": "zh",
+      "width": 1440,
+      "fixture": false
+    },
+    {
+      "file": "zh-1440-championship.png",
+      "locale": "zh",
+      "width": 1440,
+      "fixture": false
+    },
+    {
+      "file": "zh-1440-race-upgrade.png",
+      "locale": "zh",
+      "width": 1440,
+      "fixture": false
+    },
+    {
+      "file": "zh-1440-upgrade-effect.png",
+      "locale": "zh",
+      "width": 1440,
+      "fixture": false
+    },
+    {
+      "file": "en-1440-empty.png",
+      "locale": "en",
+      "width": 1440,
+      "fixture": true
+    },
+    {
+      "file": "en-1440-answer.png",
+      "locale": "en",
+      "width": 1440,
+      "fixture": true
+    },
+    {
+      "file": "en-1440-disconnected.png",
+      "locale": "en",
+      "width": 1440,
+      "fixture": false
+    },
+    {
+      "file": "en-1440-championship.png",
+      "locale": "en",
+      "width": 1440,
+      "fixture": false
+    },
+    {
+      "file": "en-1440-race-upgrade.png",
+      "locale": "en",
+      "width": 1440,
+      "fixture": false
+    },
+    {
+      "file": "en-1440-upgrade-effect.png",
+      "locale": "en",
+      "width": 1440,
+      "fixture": false
+    },
+    {
+      "file": "zh-390-empty.png",
+      "locale": "zh",
+      "width": 390,
+      "fixture": true
+    },
+    {
+      "file": "zh-390-answer.png",
+      "locale": "zh",
+      "width": 390,
+      "fixture": true
+    },
+    {
+      "file": "zh-390-disconnected.png",
+      "locale": "zh",
+      "width": 390,
+      "fixture": false
+    },
+    {
+      "file": "zh-390-championship.png",
+      "locale": "zh",
+      "width": 390,
+      "fixture": false
+    },
+    {
+      "file": "zh-390-race-upgrade.png",
+      "locale": "zh",
+      "width": 390,
+      "fixture": false
+    },
+    {
+      "file": "zh-390-upgrade-effect.png",
+      "locale": "zh",
+      "width": 390,
+      "fixture": false
+    },
+    {
+      "file": "en-390-empty.png",
+      "locale": "en",
+      "width": 390,
+      "fixture": true
+    },
+    {
+      "file": "en-390-answer.png",
+      "locale": "en",
+      "width": 390,
+      "fixture": true
+    },
+    {
+      "file": "en-390-disconnected.png",
+      "locale": "en",
+      "width": 390,
+      "fixture": false
+    },
+    {
+      "file": "en-390-championship.png",
+      "locale": "en",
+      "width": 390,
+      "fixture": false
+    },
+    {
+      "file": "en-390-race-upgrade.png",
+      "locale": "en",
+      "width": 390,
+      "fixture": false
+    },
+    {
+      "file": "en-390-upgrade-effect.png",
+      "locale": "en",
+      "width": 390,
+      "fixture": false
+    }
+  ],
+  "errors": [],
+  "budgetUnchanged": true,
+  "budgetSHA256": "66c8d22b181a2392c2d98144f39734d113d6922f355f4c00f8df18bad00e7524",
+  "note": "Empty/answer screenshots use browser transport fixtures. Disconnected screenshots use the actual context response. No live model calls."
+}
