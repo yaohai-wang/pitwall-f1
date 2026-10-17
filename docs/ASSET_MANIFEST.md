@@ -24,3 +24,11 @@ Art mapping is recorded in `src/config/art-manifest.ts`; runtime metadata in `pu
 - Technical before/after comparison is not shown because no verified versioned component imagery exists.
 
 2026-10-13 visual refinement: public/art/surface-grain.svg is a project-authored static SVG noise tile used as a low-opacity surface overlay. Existing car/background rasters are unchanged; color grading, contact shadows and atmospheric blending are rendered in CSS. Hotspot source coordinates are unchanged.
+
+## 2026-10-17 intro pack (A1)
+
+`public/art/cars/2026/red-bull/` contains ten project-authored SVG angle drawings and `parked-side.svg` on a shared 1086×500 canvas, ground y=410. These are original 2D paths, without a 3D pipeline, logos or sponsors. Navy, red and yellow reference the [official 2026 team page](https://www.formula1.com/en/teams/red-bull-racing); geometry is illustrative, `actualTeamLivery:false`. Only this winner team is mapped; other seasons/teams receive the neutral SVG with a pending label. No generation API was called.
+
+The existing eight DEMO rasters are preserved. Their alpha bounds (alpha > 40) are measured in `demoFrameBounds` and mapped by `demoFrameRegistration` to width 940, center x=543 and ground y=410 on the same render canvas. This corrects scale/baseline drift without editing original pixels. Source clipping at the canvas edge remains an artistic limitation; registration does not reconstruct missing pixels. Parked painting remains a separate DEMO illustration.
+
+Earlier statements above about no official assets and gallery hue variants apply to the original DEMO build only. Real mode uses remote official references documented in OFFICIAL_ASSETS.md; this intro uses the original pack above.

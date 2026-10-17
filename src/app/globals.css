@@ -61,3 +61,5 @@ html[data-motion=off] *,html[data-motion=off] *:before,html[data-motion=off] *:a
 .main-nav a.active{color:var(--teal)}
 @media(max-width:1100px){.main-nav.open a.active:after{height:2px;bottom:4px}.main-nav.open{max-height:calc(100dvh - 70px);overflow-y:auto}}
 @media(max-width:600px){.site-header{gap:8px}.header-tools{gap:3px}.locale-switch a{min-width:36px}.site-header .menu-toggle{width:44px}.team-tabs a{min-height:44px}}
+
+.intro-frame-canvas{display:block;position:relative;width:100%;aspect-ratio:1086/500}.intro-frame-canvas>.intro-frame{width:100%;height:auto}
