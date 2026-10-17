@@ -1,0 +1,316 @@
+{
+  "season": 2026,
+  "asOf": "2026-10-11T12:00:00Z",
+  "sourceUrls": [
+    "https://api.jolpi.ca/ergast/f1/2026/driverStandings/",
+    "https://api.jolpi.ca/ergast/f1/2026/constructorStandings/",
+    "https://api.jolpi.ca/ergast/f1/2026/results/",
+    "https://api.jolpi.ca/ergast/f1/2026/sprint/",
+    "https://api.jolpi.ca/ergast/f1/2026/",
+    "https://api.jolpi.ca/ergast/f1/2026/qualifying/"
+  ],
+  "team": {
+    "id": "red-bull",
+    "name": "Red Bull",
+    "zh": "红牛",
+    "short": "RBR",
+    "color": "#4974fa",
+    "base": "MILTON KEYNES",
+    "rank": "4",
+    "points": "332",
+    "car": {
+      "season": 2026,
+      "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/redbullracing/2025redbullracinglogowhite.webp",
+      "sourceUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+      "checkedAt": "2026-10-13T14:40:02.351Z"
+    }
+  },
+  "race": {
+    "name": "Singapore Grand Prix",
+    "zh": "新加坡大奖赛",
+    "date": "2026-10-11",
+    "round": "17",
+    "location": "Marina Bay",
+    "url": "https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix"
+  },
+  "winner": {
+    "driverId": "max_verstappen",
+    "permanentNumber": "3",
+    "code": "VER",
+    "url": "http://en.wikipedia.org/wiki/Max_Verstappen",
+    "givenName": "Max",
+    "familyName": "Verstappen",
+    "dateOfBirth": "1997-09-30",
+    "nationality": "Dutch",
+    "zh": "维斯塔潘",
+    "portrait": {
+      "name": "Max Verstappen",
+      "imageUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+      "originalUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+      "sourceUrl": "https://www.formula1.com/en/drivers/max-verstappen",
+      "imageSeason": 2026,
+      "checkedAt": "2026-10-14T01:25:35.917Z"
+    }
+  },
+  "teams": [
+    {
+      "id": "mercedes",
+      "name": "Mercedes",
+      "zh": "梅赛德斯",
+      "short": "MER",
+      "color": "#44d5c4",
+      "base": "BRACKLEY",
+      "rank": "1",
+      "points": "578",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/mercedes/2025mercedeslogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/mercedes",
+        "checkedAt": "2026-10-13T14:40:00.833Z"
+      }
+    },
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "zh": "法拉利",
+      "short": "FER",
+      "color": "#ef352f",
+      "base": "MARANELLO",
+      "rank": "2",
+      "points": "444",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/ferrari/2025ferrarilogolight.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/ferrari",
+        "checkedAt": "2026-10-13T14:40:03.037Z"
+      }
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "zh": "迈凯伦",
+      "short": "MCL",
+      "color": "#ff9418",
+      "base": "WOKING",
+      "rank": "3",
+      "points": "339",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/mclaren/2025mclarenlogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/mclaren",
+        "checkedAt": "2026-10-13T14:39:59.237Z"
+      }
+    },
+    {
+      "id": "red-bull",
+      "name": "Red Bull",
+      "zh": "红牛",
+      "short": "RBR",
+      "color": "#4974fa",
+      "base": "MILTON KEYNES",
+      "rank": "4",
+      "points": "332",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/redbullracing/2025redbullracinglogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+        "checkedAt": "2026-10-13T14:40:02.351Z"
+      }
+    },
+    {
+      "id": "racing-bulls",
+      "name": "RB F1 Team",
+      "zh": "红牛二队",
+      "short": "VCB",
+      "color": "#e4e7ed",
+      "base": "FAENZA",
+      "rank": "5",
+      "points": "100",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/racingbulls/2025racingbullslogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/racing-bulls",
+        "checkedAt": "2026-10-13T14:40:07.051Z"
+      }
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine F1 Team",
+      "zh": "阿尔派",
+      "short": "ALP",
+      "color": "#e781b8",
+      "base": "ENSTONE",
+      "rank": "6",
+      "points": "68",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/alpine/2025alpinelogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/alpine",
+        "checkedAt": "2026-10-13T14:40:09.718Z"
+      }
+    },
+    {
+      "id": "haas",
+      "name": "Haas F1 Team",
+      "zh": "哈斯",
+      "short": "HAS",
+      "color": "#bdc4cb",
+      "base": "KANNAPOLIS",
+      "rank": "7",
+      "points": "30",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/haas/2025haaslogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/haas",
+        "checkedAt": "2026-10-13T14:40:08.665Z"
+      }
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "zh": "奥迪",
+      "short": "AUD",
+      "color": "#ff623e",
+      "base": "HINWIL",
+      "rank": "8",
+      "points": "23",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/audi",
+        "checkedAt": "2026-10-13T14:40:09.072Z"
+      }
+    },
+    {
+      "id": "williams",
+      "name": "Williams",
+      "zh": "威廉姆斯",
+      "short": "WIL",
+      "color": "#448aff",
+      "base": "GROVE",
+      "rank": "9",
+      "points": "12",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/williams/2025williamslogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/williams",
+        "checkedAt": "2026-10-13T14:40:06.270Z"
+      }
+    },
+    {
+      "id": "aston-martin",
+      "name": "Aston Martin",
+      "zh": "阿斯顿·马丁",
+      "short": "AMR",
+      "color": "#249e83",
+      "base": "SILVERSTONE",
+      "rank": "10",
+      "points": "7",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/astonmartin/2025astonmartinlogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/aston-martin",
+        "checkedAt": "2026-10-13T14:40:08.059Z"
+      }
+    },
+    {
+      "id": "cadillac",
+      "name": "Cadillac F1 Team",
+      "zh": "凯迪拉克",
+      "short": "CAD",
+      "color": "#b4bdc7",
+      "base": "",
+      "rank": "11",
+      "points": "0",
+      "car": {
+        "season": 2026,
+        "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp",
+        "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+        "sourceUrl": "https://www.formula1.com/en/teams/cadillac",
+        "checkedAt": "2026-10-13T14:40:10.354Z"
+      }
+    }
+  ],
+  "drivers": [
+    {
+      "driverId": "max_verstappen",
+      "permanentNumber": "3",
+      "code": "VER",
+      "url": "http://en.wikipedia.org/wiki/Max_Verstappen",
+      "givenName": "Max",
+      "familyName": "Verstappen",
+      "dateOfBirth": "1997-09-30",
+      "nationality": "Dutch",
+      "zh": "维斯塔潘",
+      "rank": "4",
+      "points": "221",
+      "wins": "2",
+      "podiums": 9,
+      "portrait": {
+        "name": "Max Verstappen",
+        "imageUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+        "originalUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+        "sourceUrl": "https://www.formula1.com/en/drivers/max-verstappen",
+        "imageSeason": 2026,
+        "checkedAt": "2026-10-14T01:25:35.917Z"
+      }
+    },
+    {
+      "driverId": "hadjar",
+      "permanentNumber": "6",
+      "code": "HAD",
+      "url": "https://en.wikipedia.org/wiki/Isack_Hadjar",
+      "givenName": "Isack",
+      "familyName": "Hadjar",
+      "dateOfBirth": "2004-09-28",
+      "nationality": "French",
+      "zh": "哈贾尔",
+      "rank": "8",
+      "points": "97",
+      "wins": "0",
+      "podiums": 2,
+      "portrait": {
+        "name": "Isack Hadjar",
+        "imageUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+        "originalUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+        "sourceUrl": "https://www.formula1.com/en/drivers/isack-hadjar",
+        "imageSeason": 2026,
+        "checkedAt": "2026-10-14T01:25:40.725Z"
+      }
+    },
+    {
+      "driverId": "lawson",
+      "permanentNumber": "30",
+      "code": "LAW",
+      "url": "http://en.wikipedia.org/wiki/Liam_Lawson",
+      "givenName": "Liam",
+      "familyName": "Lawson",
+      "dateOfBirth": "2002-02-11",
+      "nationality": "New Zealander",
+      "zh": "劳森",
+      "rank": "9",
+      "points": "75",
+      "wins": "0",
+      "podiums": 0,
+      "portrait": {
+        "name": "Liam Lawson",
+        "imageUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+        "originalUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+        "sourceUrl": "https://www.formula1.com/en/drivers/liam-lawson",
+        "imageSeason": 2026,
+        "checkedAt": "2026-10-14T01:25:41.365Z"
+      }
+    }
+  ]
+}
