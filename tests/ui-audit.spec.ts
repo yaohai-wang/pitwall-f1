@@ -31,7 +31,7 @@ test('team tabs, contextual upgrades and locale preserve filters through history
  await expect(page).toHaveURL(/\/en\/teams\/mercedes\/upgrades\?race=17&part=frontWing/);
  await page.reload();await expect(page.getByLabel('Race',{exact:true})).toHaveValue('17');
  await page.goBack();await expect(page).toHaveURL(/\/zh\/teams\/mercedes\/upgrades/);
- await page.goForward();await expect(page.locator('.upgrade-reading')).toContainText('Declared purpose');
+ await page.goForward();await expect(page).toHaveURL(/\/en\/teams\/mercedes\/upgrades/);await expect(page.locator('.upgrade-reading:visible')).toHaveCount(1);await expect(page.locator('.upgrade-reading:visible')).toContainText('Declared purpose');
 });
 
 test('document titles identify team section and actual driver in both languages',async({page})=>{
@@ -45,14 +45,16 @@ test('document titles identify team section and actual driver in both languages'
 
 test('poster links have visible keyboard focus and comfortable source targets without changing statistics',async({page})=>{
  await page.setViewportSize({width:390,height:844});await page.goto('/zh/teams/mercedes/drivers');
- const poster=page.locator('.driver-art').first();await poster.focus();
+ await page.waitForFunction(()=>localStorage.getItem('pitwall-locale')==='zh');
+ const poster=page.locator('.driver-art:visible').first();await poster.focus();
  await expect(poster).toBeFocused();
  expect(await poster.evaluate(el=>getComputedStyle(el).outlineStyle)).toBe('solid');
  expect(await poster.evaluate(el=>getComputedStyle(el).outlineOffset)).toBe('-3px');
  for(const link of await page.locator('.driver-link a').all())expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);
- const stats=await page.locator('.driver-stats').allTextContents();
+ const stats=await page.locator('.driver-stats:visible').allTextContents();
  await page.getByRole('link',{name:'切换到英文',exact:true}).click();
- expect((await page.locator('.driver-stats').allTextContents()).map(t=>t.match(/\d+/g))).toEqual(stats.map(t=>t.match(/\d+/g)));
+ await expect(page).toHaveURL(/\/en\/teams\/mercedes\/drivers/);await expect(page.locator('.driver-stats:visible')).toHaveCount(2);
+ expect((await page.locator('.driver-stats:visible').allTextContents()).map(t=>t.match(/\d+/g))).toEqual(stats.map(t=>t.match(/\d+/g)));
  await page.emulateMedia({reducedMotion:'reduce'});expect(await poster.evaluate(el=>getComputedStyle(el).animationName)).toBe('none');
 });
 
