@@ -66,3 +66,44 @@ The user selected A3, the refined entrance, cursor OFF, B5 five lights, then exp
 - Fluid cursor code remains in the archived study only and is not imported into the formal website. The thin-bar B5 alternative is not imported.
 - B6 wraps actual heading text in word spans while preserving a complete accessible heading label, layout and emphasis. System reduced motion and the saved site motion preference stop these decorative effects; keyboard navigation skips heading and indicator interpolation.
 - `docs/screenshots/ui-refresh-integrated/` contains actual localhost production-build review recordings and screenshots. The B5 assistant-pending recording explicitly uses browser transport interception because the real API key is absent. It makes no model call and demonstrates no generated answer.
+
+## 2026-10-18 independent interior-page studies (P0–P10, phase one)
+
+Scope: `design/prototypes/ui-refresh-pages-2026-10-18/`. The supplied `claude-draft/screens` and `claude-draft/source` were inspected as design directions and remain unchanged. No screenshot is used as an interface background, no `/_blob/` placeholder is served, and no study code is imported into the formal application. A3, the refined entrance and B1–B6 remain untouched. No fluid cursor, shader, 3D runtime or Framer Motion is loaded.
+
+### Materials actually used
+
+| Material | Source / handling | Licence / provenance |
+| --- | --- | --- |
+| Race and championship numbers | Read-only `data/live/snapshot.json`; R17, fetched 2026-10-14; forecast `recency-rank-monte-carlo-v2`, generated 2026-10-17. Derived intervals, gaps, points, ceilings, head-to-head and countdown use these records and `data/rules/2026.json`. | Existing repository evidence; no refresh or fabricated statistical fields. Theme-file DEMO statistics are explicitly excluded by the adapter. |
+| News and upgrade content | Existing `data/live/news.json`, `upgrades.json`, `upgrade-packages.json`; source and interpretation timestamps retained. | Original source links remain accessible. Historical analysis author `Codex` is preserved. No AI generation took place. |
+| Official cars | Original `carUrl` values in `src/config/official-assets.json`. | Remote references only; unchanged orientation, colour and proportions. No download or rehosting. See OFFICIAL_ASSETS.md and the user's B2 authorization. |
+| Driver portraits | Existing `imageUrl`, `sourceUrl`, `imageSeason` in `src/config/driver-portraits.json`. | Remote references only; original image year is retained, including archive years. Browser CSS crops within poster frames. |
+| Technical reference photographs | `src/config/technical-car-photos.json`, including its original percentage anchors. | The image canvas keeps its 16:9 ratio; hotspot coordinates use the unchanged source canvas. These photos are not proof of a round-specific specification. |
+| News images | Each article's existing `source.imageUrl`. | Remote references only. Missing/failed images use an original HTML/CSS team-colour poster, with diagonal split for multi-team articles. |
+| Font | Existing `public/fonts/BarlowCondensed-ExtraBold.ttf`, with `public/fonts/OFL.txt`; body uses system sans-serif fallback. | SIL Open Font License. No new font download. |
+| Grain | Existing project-authored `public/art/surface-grain.svg`. | Original repository material. No generated raster assets added. |
+| Interaction code | Independently authored buildless HTML, CSS and JavaScript in the prototype directory. | No third-party component source was copied or ported. CSS animation changes transform/opacity only. No new runtime dependency. |
+| Review media | `docs/screenshots/ui-refresh-pages-prototypes/`. | Actual local Chromium screen recordings and screenshots, for review only. They are not interface assets. |
+
+### Reference-by-reference review (2026-10-18 JST)
+
+These references were inspected for visual direction. **No component source or template is incorporated.** The implementation is independent CSS/DOM code; no MIT assumption is made about Aceternity Pro. The site's linked [licensing page](https://ui.aceternity.com/licence) describes a custom Pro licence with source-redistribution restrictions. No Pro item was purchased or used.
+
+| Reference | Study | Licensing decision |
+| --- | --- | --- |
+| [Aceternity Grid & Dot Backgrounds](https://ui.aceternity.com/components/grid-and-dot-backgrounds) | P0 heading grid and fade | Public visual reference; original CSS, no source reused. |
+| [Aceternity Glowing Effect](https://ui.aceternity.com/components/glowing-effect) | P0 team-colour edges | Public visual reference; original pseudo-element border, no source reused. |
+| [Aceternity Tabs](https://ui.aceternity.com/components/tabs) | P0/P5/P9 sliding selection | Public visual reference; original accessible DOM controls, no source reused. |
+| [Aceternity Bento Grid](https://ui.aceternity.com/components/bento-grid) | P1 six information tiles | Public visual reference; original CSS grid, no source reused. |
+| [Aceternity Infinite Moving Cards](https://ui.aceternity.com/components/infinite-moving-cards) | P1 winner marquee | Public visual reference; original CSS marquee with hover/focus and explicit pause, no source reused. |
+| [Aceternity Spotlight](https://ui.aceternity.com/components/spotlight) | P2 hero lighting | Public visual reference; original transformed radial layer, no source reused. |
+| [Aceternity Card Spotlight](https://ui.aceternity.com/components/card-spotlight) | P2 data surfaces | Public visual reference; original CSS, no source reused. |
+| [Aceternity Tracing Beam](https://ui.aceternity.com/components/tracing-beam) | P3 component trace | Public visual reference; original line and numbered component markers, no source reused. |
+| [Aceternity Placeholders and Vanish Input](https://ui.aceternity.com/components/placeholders-and-vanish-input) | P4/P9 rotating suggestions | Public visual reference; only idle placeholder text rotates; no particle disappearance or source reuse. |
+| [Aceternity Timeline](https://ui.aceternity.com/components/timeline) | P6 season timeline | Public visual reference; independent calendar/driver-data implementation, no source reused. |
+| [Uiverse](https://uiverse.io/) | P0 filters, P8 category controls | The site explicitly identifies its UI elements as MIT. No individual element source copied; controls are original implementations. |
+| [MotionSites sections](https://motionsites.org/sections) | P1 editorial hero and P5 data hierarchy | Visual reference only. No template, prompt package or downloadable source used; no redistribution licence asserted. |
+| Splash Cursor | None | Intentionally absent. No source retrieved or runtime loaded for this study. The earlier manifest's MIT + Commons Clause finding is unchanged. |
+
+All official media rights remain with their respective owners. Local remote references are not an ownership claim or licence. The source disclosure in each study retains this distinction. No deployment, remote push, DNS change, budget reset, subscription or paid AI call was performed.

@@ -1,0 +1,400 @@
+[
+  {
+    "id": "P0",
+    "name": "p0-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 8.48,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 1.92,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": []
+  },
+  {
+    "id": "P1",
+    "name": "p1-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 13,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 3.88,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/EXCLUSIVE_INTERVIEW_ADHOC%20FEATURE%20V4.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/W50%20Logo%20-%201920X1080.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/16x9%20single%20image%20-%202026-10-15T111557.007.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P2",
+    "name": "p2-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 13.12,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.32,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "name": "p3-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 11.12,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.32,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Practice/2268554779.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P4",
+    "name": "p4-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 11.88,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.28,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Red%20Bull/16x9%20single%20image%20-%202026-10-14T172838.451.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P5",
+    "name": "p5-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 10.08,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.88,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P6",
+    "name": "p6-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 12.6,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.16,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P7",
+    "name": "p7-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 12.92,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.2,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": []
+  },
+  {
+    "id": "P8",
+    "name": "p8-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 7.68,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 1.96,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": []
+  },
+  {
+    "id": "P9",
+    "name": "p9-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 10.68,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.4,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "name": "p10-desktop",
+    "width": 1440,
+    "height": 900,
+    "seconds": 12.6,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 3,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": []
+  },
+  {
+    "id": "P3",
+    "name": "p3-paper-desktop",
+    "width": 1440,
+    "height": 900,
+    "query": "&surface=paper",
+    "seconds": 10.8,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 1440x900, SAR 1:1 DAR 8:5, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.32,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Practice/2268554779.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "name": "p1-mobile",
+    "width": 390,
+    "height": 844,
+    "seconds": 12.24,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 390x844, SAR 1:1 DAR 195:422, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.6,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/EXCLUSIVE_INTERVIEW_ADHOC%20FEATURE%20V4.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/W50%20Logo%20-%201920X1080.webp",
+        "loaded": true,
+        "failed": false
+      },
+      {
+        "src": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/16x9%20single%20image%20-%202026-10-15T111557.007.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "id": "P5",
+    "name": "p5-mobile",
+    "width": 390,
+    "height": 844,
+    "seconds": 10.88,
+    "stream": "Stream #0:0(eng): Video: vp9 (libvpx-vp9) (Profile 0), yuv420p(tv, progressive), 390x844, SAR 1:1 DAR 195:422, 25 fps, 25 tbr, 1k tbn (default)",
+    "trimmedLeadInSeconds": 2.08,
+    "errors": [],
+    "sourceId": "jolpica-2026-r17",
+    "overflow": false,
+    "images": [
+      {
+        "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+        "loaded": true,
+        "failed": false
+      }
+    ]
+  }
+]

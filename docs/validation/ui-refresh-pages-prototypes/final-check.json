@@ -1,0 +1,139 @@
+{
+  "checks": [
+    {
+      "test": "Home team bars retain 5px tracks",
+      "heights": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "test": "Escape dismisses source tooltip while retaining keyboard position",
+      "passed": true
+    },
+    {
+      "test": "Assistant page context follows Ferrari; site context follows actual leader",
+      "passed": true
+    },
+    {
+      "test": "Upgrade attribution is secondary 12px type",
+      "passed": true
+    },
+    {
+      "test": "Paper-surface tags have distinct dark text on light fill",
+      "passed": true
+    },
+    {
+      "test": "Overview: 11 studies, 14 playable video files, local links resolve",
+      "passed": true
+    },
+    {
+      "test": "Overview responsive",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "test": "Overview responsive",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "test": "Overview responsive",
+      "width": 390,
+      "overflow": false
+    }
+  ],
+  "videos": [
+    {
+      "src": "http://127.0.0.1:4186/media/p0-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 8.48
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p1-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 13
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p1-mobile.webm",
+      "width": 390,
+      "height": 844,
+      "seconds": 12.24
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p2-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 13.12
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p3-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 11.12
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p3-paper-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 10.8
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p4-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 11.88
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p5-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 10.08
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p5-mobile.webm",
+      "width": 390,
+      "height": 844,
+      "seconds": 10.88
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p6-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 12.6
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p7-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 12.92
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p8-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 7.68
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p9-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 10.68
+    },
+    {
+      "src": "http://127.0.0.1:4186/media/p10-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "seconds": 12.6
+    }
+  ],
+  "broken": [],
+  "errors": [],
+  "formalFilesChecked": 347,
+  "formalFilesChanged": [],
+  "screenshotCount": 67,
+  "captureCount": 14
+}
