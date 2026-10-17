@@ -12,4 +12,4 @@ export const demoIntroArt:IntroArt={parked:art.parked,frames:Array.from({length:
 
 // Alpha bounds measured at alpha > 40; align every DEMO frame to a 1086×500 canvas.
 export const demoFrameBounds=[[150,23,617,256],[76,36,718,256],[28,0,716,256],[20,0,732,256],[27,0,768,256],[0,0,745,254],[26,0,768,214],[0,38,733,213]] as const;
-export function demoFrameRegistration(frame:number){const [x0,,x1,y1]=demoFrameBounds[Math.min(frame,7)];const scale=940/(x1-x0);return {width:768*scale,height:256*scale,left:543-(x0+x1)/2*scale,top:410-y1*scale};}
+export function demoFrameRegistration(frame:number){const [x0,,x1,y1]=demoFrameBounds[Math.min(frame,7)];const scale=800/(x1-x0);return {width:768*scale,height:256*scale,left:543-(x0+x1)/2*scale,top:410-y1*scale};}
