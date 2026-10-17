@@ -6,6 +6,7 @@ import {useLocale,useTranslations} from 'next-intl';
 import {useEffect,useRef,useState,useSyncExternalStore} from 'react';
 import {ArrowUpRight,CirclePause,CirclePlay,Menu,X} from 'lucide-react';
 import {switchLocale} from '@/lib/i18n';
+import {useHeaderPolish} from './useHeaderPolish';
 import type {Locale} from '@/lib/domain';
 export function Brand(){const zh=useLocale()==='zh';return <span className="brand"><span className="brand-mark" aria-hidden="true"><i/><i/><i/></span><span>{zh?'围场智析':'PITWALL'}<small>{zh?'速度背后的故事':'INTELLIGENCE'}</small></span></span>;}
 export function Header({intro=false,mode='demo'}:{intro?:boolean;mode?:'real'|'demo'}){
@@ -21,6 +22,7 @@ export function Header({intro=false,mode='demo'}:{intro?:boolean;mode?:'real'|'d
   document.addEventListener('keydown',dismiss);document.addEventListener('pointerdown',outside);
   return()=>{document.removeEventListener('keydown',dismiss);document.removeEventListener('pointerdown',outside);};
  },[menu]);
+ useHeaderPolish(headerRef,navRef,pathname+'|'+locale+'|'+menu,mode==='real'&&!intro);
  const languageSearch=()=>{const params=new URLSearchParams(search.toString());if(intro){params.delete('replay');params.set('static','1');}return params.size?'?'+params.toString():'';};
  const segments=pathname.split('/').filter(Boolean);const teamId=segments[1]==='teams'?segments[2]:undefined;
  const upgradesPath=`/teams/${teamId??'ferrari'}/upgrades`;
@@ -30,6 +32,7 @@ export function Header({intro=false,mode='demo'}:{intro?:boolean;mode?:'real'|'d
   <Link href={`/${locale}/home`} aria-label={locale==='zh'?'围场首页':'PITWALL home'}><Brand/></Link>
   {!intro&&<nav ref={navRef} id="primary-navigation" className={menu?'main-nav open':'main-nav'} aria-label={t('navigation')}>
    {items.map(([key,path])=><Link key={key} onClick={()=>setMenuPath(null)} href={`/${locale}${path}${key==='upgrades'&&teamId&&search.size?'?'+search.toString():''}`} className={currentKey===key?'active':''} aria-current={currentKey===key?(pathname===`/${locale}${path.split('?')[0]}`?'page':'location'):undefined}>{t(key)}</Link>)}
+   {mode==='real'&&<i className="nav-indicator" aria-hidden="true"/>}
   </nav>}
   <div className="header-tools"><AssistantTrigger/><Link className="demo-label" href={`/${locale}/methodology`} title={mode==='real'?(locale==='zh'?'真实数据 · 来源与方法':'Race data · Sources and methodology'):t('demoNote')} aria-label={mode==='real'?(locale==='zh'?'2026 赛事数据':'2026 race data'):t('demoNote')}><i/>{mode==='real'?'2026':(locale==='zh'?'演示':'DEMO')}</Link>
    <div className="locale-switch">{(['zh','en'] as const).map(l=><Link key={l} onClick={()=>setMenuPath(null)} href={switchLocale(pathname,l,languageSearch())} className={l===locale?'active':''} aria-current={l===locale?'true':undefined} aria-label={locale==='zh'?(l==='zh'?'切换到中文':'切换到英文'):(l==='zh'?'Switch to Chinese':'Switch to English')}>{locale==='zh'?(l==='zh'?'中文':'英文'):(l==='zh'?'Chinese':'English')}</Link>)}</div>
