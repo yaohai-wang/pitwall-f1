@@ -1,0 +1,521 @@
+{
+  "checks": [
+    {
+      "page": "P0",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P1",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P2",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P3",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P4",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P5",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P6",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P7",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P8",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P9",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P10",
+      "lang": "zh",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P0",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P1",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P2",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P3",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P4",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P5",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P6",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P7",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P8",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P9",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P10",
+      "lang": "zh",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P0",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P1",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P2",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P3",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P4",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P5",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P6",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P7",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P8",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P9",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P10",
+      "lang": "zh",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P0",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P1",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P2",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P3",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P4",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P5",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P6",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P7",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P8",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P9",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P10",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P0",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P1",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P2",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P3",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P4",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P5",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P6",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P7",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P8",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P9",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P10",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P0",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P1",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P2",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P3",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P4",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P5",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P6",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P7",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P8",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P9",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "page": "P10",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "smallText": 0
+    },
+    {
+      "test": "Ferrari head-to-head derived from official classification",
+      "passed": true
+    },
+    {
+      "test": "P3 paper/part URL reload and history",
+      "passed": true
+    },
+    {
+      "test": "P4 search, empty state, persisted URL, team filter counts",
+      "passed": true
+    },
+    {
+      "test": "P5 keyboard tabs, 23 drivers / 11 constructors",
+      "passed": true
+    },
+    {
+      "test": "P6 season timeline, compact team results, future state",
+      "passed": true
+    },
+    {
+      "test": "P7 dynamic ceilings 388 > 340 and 702 > 578, all/top ten",
+      "passed": true
+    },
+    {
+      "test": "P8 shortened matrix and tiebreak steps",
+      "passed": true
+    },
+    {
+      "test": "P9 explicit web-unavailable state, citations, local preview, focus trap and return",
+      "passed": true
+    },
+    {
+      "test": "P0 keyboard source capsule",
+      "passed": true
+    },
+    {
+      "test": "System reduced motion disables animations",
+      "passed": true
+    },
+    {
+      "test": "Idle animation frame sample",
+      "medianMs": 16.69999999999999,
+      "p95Ms": 16.80000000000001,
+      "sampleCount": 73
+    },
+    {
+      "test": "Official image failure preserves usable text and news poster fallback",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "formalFilesChecked": 347,
+  "formalFilesChanged": [],
+  "forbiddenRequests": [],
+  "requests": 816
+}
