@@ -86,7 +86,7 @@ function Panel({page,summary,close,scope,setScope}:{page:PageInfo|null;summary:b
   <div className="assistant-context"><span className="assistant-page" title={page?.title}>{zh?'本页：':'Page: '}{page?.title??(zh?'暂无资料':'No evidence')}</span><div className="assistant-scopes" role="group" aria-label={zh?'资料范围':'Evidence scope'}>{modes.map(mode=><button key={mode} type="button" aria-pressed={scope===mode} disabled={loading} onClick={()=>setScope(mode)}>{scopeLabels[mode]}</button>)}</div></div>
   <div ref={scroll} className="assistant-conversation" onScroll={e=>{const el=e.currentTarget;followBottom.current=el.scrollHeight-el.scrollTop-el.clientHeight<48;}} tabIndex={0} aria-label={zh?'对话内容':'Conversation'}>
    {!turns.length&&<div className="assistant-suggestions">{suggestions.map(q=><button key={q} disabled={!context||loading} onClick={()=>{setMessage(q);input.current?.focus();}}>{q}</button>)}</div>}
-   {turns.map((turn,i)=><article className="assistant-turn" key={i}><p className="assistant-question">{turn.question}</p>{turn.result&&<><p className="assistant-answer">{turn.result.answer?<CitedAnswer result={turn.result}/>:labels[turn.result.status][zh?0:1]}</p>{(turn.result.sources.length>0||turn.result.search)&&<details className="assistant-sources"><summary>{zh?'来源':'Sources'} · {turn.result.sources.length}</summary>{turn.result.search&&<p className="assistant-note">{zh?'检索于：':'Retrieved: '}{dateLabel(turn.result.search.searchedAt)}</p>}{turn.result.sources.map(s=><div key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{s.title} ↗</a><small>{s.kind==='web'?<>{s.publisher} · {s.publishedAt?(zh?'发布于：':'Published: ')+dateLabel(s.publishedAt):(zh?'未提供发布日期':'Publication date unavailable')}{s.retrievedAt&&<><br/>{zh?'检索于：':'Retrieved: '}{dateLabel(s.retrievedAt)}</>}</>:s.dataAsOf&&dateLabel(s.dataAsOf)}</small><p>{s.text}</p></div>)}</details>}{turn.result.warnings.length>0&&<p className="assistant-note assistant-warning" title={turn.result.warnings.join(' ')}>{briefWarning(turn.result.warnings,zh)}</p>}</>}</article>)}
+   {turns.map((turn,i)=><article className="assistant-turn" key={i}><p className="assistant-question">{turn.question}</p>{turn.result&&<><div className="assistant-answer">{turn.result.answer?<CitedAnswer result={turn.result}/>:labels[turn.result.status][zh?0:1]}</div>{(turn.result.sources.length>0||turn.result.search)&&<details className="assistant-sources"><summary>{zh?'来源':'Sources'} · {turn.result.sources.length}</summary>{turn.result.search&&<p className="assistant-note">{zh?'检索于：':'Retrieved: '}{dateLabel(turn.result.search.searchedAt)}</p>}{turn.result.sources.map(s=><div key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{s.title} ↗</a><small>{s.kind==='web'?<>{s.publisher} · {s.publishedAt?(zh?'发布于：':'Published: ')+dateLabel(s.publishedAt):(zh?'未提供发布日期':'Publication date unavailable')}</>:s.dataAsOf&&dateLabel(s.dataAsOf)}</small><p>{s.text}</p></div>)}</details>}{turn.result.warnings.length>0&&<p className="assistant-note assistant-warning" title={turn.result.warnings.join(' ')}>{briefWarning(turn.result.warnings,zh)}</p>}</>}</article>)}
    <div role="status" aria-live="polite" className="assistant-state">{loading&&<RaceLights compact/>}{loading?(zh?'思考中…':'Thinking…'):status?labels[status][zh?0:1]:cancelled?(zh?'已取消，已发出的请求仍可能计次':'Cancelled. Sent requests may still count.'):null}</div>
    {(status==='data_stale'||last?.status==='data_stale')&&<button className="outline-button" onClick={()=>{router.refresh();close();}}>{zh?'刷新页面':'Refresh page'}</button>}
    {(!loading&&lastQuestion&&(status==='unavailable'||status==='web_unavailable'||status==='rate_limited'||last?.status==='unavailable'||last?.status==='web_unavailable'||last?.status==='rate_limited'))&&<button className="outline-button" onClick={()=>send(lastQuestion)}>{zh?'重试':'Retry'}</button>}
@@ -96,12 +96,42 @@ function Panel({page,summary,close,scope,setScope}:{page:PageInfo|null;summary:b
 }
 
 function CitedAnswer({result}:{result:Answer}){
- const parts:React.ReactNode[]=[];let cursor=0;
- for(const citation of result.citations??[]){
-  const source=result.sources.find(s=>s.id===citation.sourceId);if(!source)continue;
-  parts.push(result.answer.slice(cursor,citation.start));
-  parts.push(<a key={citation.start} href={source.url} target="_blank" rel="noreferrer" title={source.title}>[{result.sources.indexOf(source)+1}]</a>);
-  cursor=citation.end;
+ // Keep every index in the original UTF-16 string. Citation text is opaque to
+ // formatting, so removing markers can never shift an annotation's offsets.
+ const citations=(result.citations??[]).flatMap(c=>{
+  const index=result.sources.findIndex(s=>s.id===c.sourceId);
+  return index<0?[]:[{...c,source:result.sources[index],number:index+1}];
+ });
+ const masked=result.answer.split('');
+ for(const c of citations)for(let i=c.start;i<c.end;i++)masked[i]=' ';
+ const syntax=masked.join(''),hidden=new Set<number>();
+ for(const pattern of [/\*\*[\s\S]+?\*\*/g,/__[\s\S]+?__/g])for(const match of syntax.matchAll(pattern)){
+  const start=match.index,end=start+match[0].length;
+  for(const i of [start,start+1,end-2,end-1])hidden.add(i);
  }
- parts.push(result.answer.slice(cursor));return <>{parts}</>;
+ type Line={start:number;end:number};
+ type Block={list:boolean;lines:Line[]};
+ const blocks:Block[]=[];let block:Block|undefined,offset=0;
+ for(const line of syntax.split('\n')){
+  const end=offset+line.length;
+  if(!result.answer.slice(offset,end).trim())block=undefined;
+  else{
+   const prefix=/^[ \t]*[-*·][ \t]+/.exec(line),list=!!prefix;
+   if(!block||block.list!==list){block={list,lines:[]};blocks.push(block);}
+   block.lines.push({start:offset+(prefix?.[0].length??0),end});
+  }
+  offset=end+1;
+ }
+ const text=(start:number,end:number)=>result.answer.slice(start,end).split('').filter((_,i)=>!hidden.has(start+i)).join('');
+ const renderLine=({start,end}:Line)=>{
+  const parts:React.ReactNode[]=[];let cursor=start;
+  for(const c of citations){
+   if(c.start<start||c.start>=end)continue;
+   parts.push(text(cursor,c.start));
+   parts.push(<a key={c.start} href={c.source.url} target="_blank" rel="noreferrer" title={c.source.title}>[{c.number}]</a>);
+   cursor=c.end;
+  }
+  parts.push(text(cursor,end));return parts;
+ };
+ return <>{blocks.map(b=>b.list?<ul key={b.lines[0].start}>{b.lines.map(line=><li key={line.start}>{renderLine(line)}</li>)}</ul>:<p key={b.lines[0].start}>{b.lines.flatMap((line,i)=>i?['\n',...renderLine(line)]:renderLine(line))}</p>)}</>;
 }

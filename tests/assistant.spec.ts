@@ -160,3 +160,46 @@ test('compact composer supports prefill, IME, keyboard submission, growth and cl
  }
  expect(await readFile('data/live/ai/budget.json','utf8')).toBe(before);
 });
+
+test('light formatting preserves original citation offsets and renders one retrieval date and focus border',async({page})=>{
+ const before=await readFile('data/live/ai/budget.json','utf8');
+ const out='docs/screenshots/ai-answer-polish-2026-10-17';await mkdir(out,{recursive:true});
+ let current:ContextInfo;
+ const answer='🏁 **车队介绍**\n\n- **全称：** 梅赛德斯车队。[官网甲]\n* __基地：__ 英国。[官网乙]\n· **__车手：__ 拉塞尔与安东内利。[官网甲]**\n\n以上是测试回答，真实信息请核对原文。[官网乙]';
+ const citations=[...answer.matchAll(/\[官网[甲乙]\]/g)].map(m=>({start:m.index,end:m.index+m[0].length,sourceId:m[0]==='[官网甲]'?'source-a':'source-b'}));
+ const date='2026-10-17T13:15:15.496Z';
+ await page.route('**/api/assistant/context?*',async route=>{
+  const response=await route.fetch();current=await response.json();
+  await route.fulfill({response,json:{...current,configured:true,webConfigured:true}});
+ });
+ // Intercept every generation request; neither screenshot can reach OpenAI.
+ await page.route('**/api/assistant/chat',route=>route.fulfill({json:{requestId:'format-ui-fixture',status:'supported',answer,effectiveScope:'web',context:current,search:{provider:'OpenAI',query:'UI fixture',searchedAt:date},sources:[
+  {id:'source-a',title:'车队介绍 · 测试来源',url:'https://www.mercedesamgf1.com/about',publisher:'www.mercedesamgf1.com',kind:'web',retrievedAt:date,text:'',dataAsOf:'',version:'fixture'},
+  {id:'source-b',title:'车手资料 · 测试来源',url:'https://www.mercedesamgf1.com/drivers',publisher:'www.mercedesamgf1.com',kind:'web',publishedAt:'2026-10-13T10:00:00Z',retrievedAt:date,text:'',dataAsOf:'',version:'fixture'}
+ ],citations,dataAsOf:date,warnings:['界面测试响应 · 未调用模型']}}));
+ await open(page);
+ await page.getByRole('group',{name:'资料范围'}).getByRole('button',{name:'联网',exact:true}).click();
+ const input=page.getByLabel('你的问题');await input.fill('介绍这支车队');
+ await page.getByRole('button',{name:'发送',exact:true}).click();
+ const rendered=page.locator('.assistant-answer');
+ await expect(rendered.locator('li')).toHaveText(['全称： 梅赛德斯车队。[1]','基地： 英国。[2]','车手： 拉塞尔与安东内利。[1]']);
+ await expect(rendered.locator('p')).toHaveText(['🏁 车队介绍','以上是测试回答，真实信息请核对原文。[2]']);
+ await expect(rendered).not.toContainText('*');await expect(rendered).not.toContainText('__');
+ await expect(rendered.locator('a')).toHaveText(['[1]','[2]','[1]','[2]']);
+ expect(await rendered.locator('a').evaluateAll(es=>es.map(e=>(e as HTMLAnchorElement).href))).toEqual(['https://www.mercedesamgf1.com/about','https://www.mercedesamgf1.com/drivers','https://www.mercedesamgf1.com/about','https://www.mercedesamgf1.com/drivers']);
+ await page.getByText('来源 · 2',{exact:true}).click();
+ const sources=page.locator('.assistant-sources');
+ expect((await sources.innerText()).match(/检索于：/g)).toHaveLength(1);
+ await expect(sources.locator('small').nth(0)).toHaveText('www.mercedesamgf1.com · 未提供发布日期');
+ await expect(sources.locator('small').nth(1)).toContainText('发布于：');
+ await expect(sources.locator('small').nth(1)).not.toContainText('检索于');
+ for(const width of [1440,390]){
+  await page.setViewportSize({width,height:width===390?844:900});
+  await input.focus();await expect(input).toBeFocused();
+  expect(await input.evaluate(e=>{const s=getComputedStyle(e);return {outline:s.outlineStyle,shadow:s.boxShadow,border:s.borderTopWidth,color:s.borderTopColor};})).toEqual({outline:'none',shadow:'none',border:'1px',color:'rgb(144, 240, 227)'});
+  expect(await page.getByRole('dialog').evaluate(e=>e.scrollWidth<=innerWidth)).toBe(true);
+  await page.evaluate(async()=>{await document.fonts.ready;});
+  await page.screenshot({path:`${out}/zh-${width}-answer.png`});
+ }
+ expect(await readFile('data/live/ai/budget.json','utf8')).toBe(before);
+});
