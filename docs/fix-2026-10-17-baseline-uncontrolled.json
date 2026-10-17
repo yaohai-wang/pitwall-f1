@@ -1,0 +1,955 @@
+{
+  "baselineCommit": "b7b80e4",
+  "checks": [
+    {
+      "file": "gallery-1440.png",
+      "byteIdentical": true,
+      "geometryAndStylesIdentical": true,
+      "baseline": {
+        "box": {
+          "x": 48,
+          "y": 373.859375,
+          "width": 1344,
+          "height": 425
+        },
+        "elements": [
+          {
+            "class": "official-car",
+            "x": 0,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.09375,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.1875,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.28125,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.375,
+            "y": 128,
+            "width": 1344,
+            "height": 295.96875,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.453125,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.5625,
+            "y": 114,
+            "width": 1344,
+            "height": 310.234375,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.640625,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.734375,
+            "y": 128,
+            "width": 1344,
+            "height": 295.96875,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.828125,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.921875,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp"
+          }
+        ]
+      },
+      "current": {
+        "box": {
+          "x": 48,
+          "y": 373.859375,
+          "width": 1344,
+          "height": 425
+        },
+        "elements": [
+          {
+            "class": "official-car",
+            "x": 0,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.09375,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.1875,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.28125,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.375,
+            "y": 128,
+            "width": 1344,
+            "height": 295.96875,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.453125,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.5625,
+            "y": 114,
+            "width": 1344,
+            "height": 310.234375,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.640625,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.734375,
+            "y": 128,
+            "width": 1344,
+            "height": 295.96875,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.828125,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 0.921875,
+            "y": 128,
+            "width": 1344,
+            "height": 295.578125,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp"
+          }
+        ]
+      }
+    },
+    {
+      "file": "drivers-1440.png",
+      "byteIdentical": false,
+      "geometryAndStylesIdentical": true,
+      "baseline": {
+        "box": {
+          "x": 48,
+          "y": 589.25,
+          "width": 1344,
+          "height": 495.1875
+        },
+        "elements": [
+          {
+            "class": "driver-art",
+            "x": 1,
+            "y": 0,
+            "width": 657.5,
+            "height": 350,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-portrait",
+            "x": 1,
+            "y": 0,
+            "width": 657.5,
+            "height": 350,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp"
+          },
+          {
+            "class": "driver-stats",
+            "x": 1,
+            "y": 350,
+            "width": 657.5,
+            "height": 99.1875,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-art",
+            "x": 685.5,
+            "y": 0,
+            "width": 657.5,
+            "height": 350,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-portrait",
+            "x": 685.5,
+            "y": 0,
+            "width": 657.5,
+            "height": 350,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp"
+          },
+          {
+            "class": "driver-stats",
+            "x": 685.5,
+            "y": 350,
+            "width": 657.5,
+            "height": 99.1875,
+            "font": "",
+            "filter": "none",
+            "src": null
+          }
+        ]
+      },
+      "current": {
+        "box": {
+          "x": 48,
+          "y": 589.25,
+          "width": 1344,
+          "height": 495.1875
+        },
+        "elements": [
+          {
+            "class": "driver-art",
+            "x": 1,
+            "y": 0,
+            "width": 657.5,
+            "height": 350,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-portrait",
+            "x": 1,
+            "y": 0,
+            "width": 657.5,
+            "height": 350,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp"
+          },
+          {
+            "class": "driver-stats",
+            "x": 1,
+            "y": 350,
+            "width": 657.5,
+            "height": 99.1875,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-art",
+            "x": 685.5,
+            "y": 0,
+            "width": 657.5,
+            "height": 350,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-portrait",
+            "x": 685.5,
+            "y": 0,
+            "width": 657.5,
+            "height": 350,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp"
+          },
+          {
+            "class": "driver-stats",
+            "x": 685.5,
+            "y": 350,
+            "width": 657.5,
+            "height": 99.1875,
+            "font": "",
+            "filter": "none",
+            "src": null
+          }
+        ]
+      }
+    },
+    {
+      "file": "upgrades-1440.png",
+      "byteIdentical": true,
+      "geometryAndStylesIdentical": true,
+      "baseline": {
+        "box": {
+          "x": 48,
+          "y": 691.25,
+          "width": 1344,
+          "height": 2530.015625
+        },
+        "elements": [
+          {
+            "class": "technical-car-photo",
+            "x": 24,
+            "y": 64,
+            "width": 692.09375,
+            "height": 389.296875,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Practice/2268554779.webp"
+          },
+          {
+            "class": "part-grid",
+            "x": 23,
+            "y": 502.59375,
+            "width": 694.09375,
+            "height": 197,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "upgrade-reading",
+            "x": 739.09375,
+            "y": 1,
+            "width": 603.890625,
+            "height": 2528.015625,
+            "font": "",
+            "filter": "none",
+            "src": null
+          }
+        ]
+      },
+      "current": {
+        "box": {
+          "x": 48,
+          "y": 691.25,
+          "width": 1344,
+          "height": 2530.015625
+        },
+        "elements": [
+          {
+            "class": "technical-car-photo",
+            "x": 24,
+            "y": 64,
+            "width": 692.09375,
+            "height": 389.296875,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Practice/2268554779.webp"
+          },
+          {
+            "class": "part-grid",
+            "x": 23,
+            "y": 502.59375,
+            "width": 694.09375,
+            "height": 197,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "upgrade-reading",
+            "x": 739.09375,
+            "y": 1,
+            "width": 603.890625,
+            "height": 2528.015625,
+            "font": "",
+            "filter": "none",
+            "src": null
+          }
+        ]
+      }
+    },
+    {
+      "file": "gallery-390.png",
+      "byteIdentical": false,
+      "geometryAndStylesIdentical": true,
+      "baseline": {
+        "box": {
+          "x": 18,
+          "y": 417.84375,
+          "width": 372,
+          "height": 355
+        },
+        "elements": [
+          {
+            "class": "official-car",
+            "x": -163.608642578125,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 126.047607421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 415.703857421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 705.360107421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 995.0088500976562,
+            "y": 125.10467529296875,
+            "width": 609.2323608398438,
+            "height": 183.9156494140625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 1284.672607421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 1574.0435791015625,
+            "y": 125.1168212890625,
+            "width": 609.7879638671875,
+            "height": 190.266357421875,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 1863.985107421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 2153.6337890625,
+            "y": 125.10467529296875,
+            "width": 609.232421875,
+            "height": 183.9156494140625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 2443.297607421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 2732.953857421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp"
+          }
+        ]
+      },
+      "current": {
+        "box": {
+          "x": 18,
+          "y": 417.84375,
+          "width": 372,
+          "height": 355
+        },
+        "elements": [
+          {
+            "class": "official-car",
+            "x": -163.608642578125,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 126.047607421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 415.703857421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 705.360107421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 995.0088500976562,
+            "y": 125.10467529296875,
+            "width": 609.2323608398438,
+            "height": 183.9156494140625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 1284.672607421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 1574.0435791015625,
+            "y": 125.1168212890625,
+            "width": 609.7879638671875,
+            "height": 190.266357421875,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 1863.985107421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 2153.6337890625,
+            "y": 125.10467529296875,
+            "width": 609.232421875,
+            "height": 183.9156494140625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 2443.297607421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp"
+          },
+          {
+            "class": "official-car",
+            "x": 2732.953857421875,
+            "y": 125.1043701171875,
+            "width": 609.21728515625,
+            "height": 183.744384765625,
+            "font": "",
+            "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 14px 8px)",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp"
+          }
+        ]
+      }
+    },
+    {
+      "file": "drivers-390.png",
+      "byteIdentical": true,
+      "geometryAndStylesIdentical": true,
+      "baseline": {
+        "box": {
+          "x": 18,
+          "y": 518.734375,
+          "width": 354,
+          "height": 923.1875
+        },
+        "elements": [
+          {
+            "class": "driver-art",
+            "x": 1,
+            "y": 0,
+            "width": 352,
+            "height": 315,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-portrait",
+            "x": 1,
+            "y": 0,
+            "width": 352,
+            "height": 315,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp"
+          },
+          {
+            "class": "driver-stats",
+            "x": 1,
+            "y": 315,
+            "width": 352,
+            "height": 89.59375,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-art",
+            "x": 1,
+            "y": 472.59375,
+            "width": 352,
+            "height": 315,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-portrait",
+            "x": 1,
+            "y": 472.59375,
+            "width": 352,
+            "height": 315,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp"
+          },
+          {
+            "class": "driver-stats",
+            "x": 1,
+            "y": 787.59375,
+            "width": 352,
+            "height": 89.59375,
+            "font": "",
+            "filter": "none",
+            "src": null
+          }
+        ]
+      },
+      "current": {
+        "box": {
+          "x": 18,
+          "y": 518.734375,
+          "width": 354,
+          "height": 923.1875
+        },
+        "elements": [
+          {
+            "class": "driver-art",
+            "x": 1,
+            "y": 0,
+            "width": 352,
+            "height": 315,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-portrait",
+            "x": 1,
+            "y": 0,
+            "width": 352,
+            "height": 315,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp"
+          },
+          {
+            "class": "driver-stats",
+            "x": 1,
+            "y": 315,
+            "width": 352,
+            "height": 89.59375,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-art",
+            "x": 1,
+            "y": 472.59375,
+            "width": 352,
+            "height": 315,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "driver-portrait",
+            "x": 1,
+            "y": 472.59375,
+            "width": 352,
+            "height": 315,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp"
+          },
+          {
+            "class": "driver-stats",
+            "x": 1,
+            "y": 787.59375,
+            "width": 352,
+            "height": 89.59375,
+            "font": "",
+            "filter": "none",
+            "src": null
+          }
+        ]
+      }
+    },
+    {
+      "file": "upgrades-390.png",
+      "byteIdentical": true,
+      "geometryAndStylesIdentical": true,
+      "baseline": {
+        "box": {
+          "x": 18,
+          "y": 638.734375,
+          "width": 354,
+          "height": 3629.46875
+        },
+        "elements": [
+          {
+            "class": "technical-car-photo",
+            "x": 17,
+            "y": 55,
+            "width": 320,
+            "height": 180,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Practice/2268554779.webp"
+          },
+          {
+            "class": "part-grid",
+            "x": 16,
+            "y": 277,
+            "width": 322,
+            "height": 194,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "upgrade-reading",
+            "x": 1,
+            "y": 808,
+            "width": 352,
+            "height": 2820.46875,
+            "font": "",
+            "filter": "none",
+            "src": null
+          }
+        ]
+      },
+      "current": {
+        "box": {
+          "x": 18,
+          "y": 638.734375,
+          "width": 354,
+          "height": 3629.46875
+        },
+        "elements": [
+          {
+            "class": "technical-car-photo",
+            "x": 17,
+            "y": 55,
+            "width": 320,
+            "height": 180,
+            "font": "",
+            "filter": "none",
+            "src": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Practice/2268554779.webp"
+          },
+          {
+            "class": "part-grid",
+            "x": 16,
+            "y": 277,
+            "width": 322,
+            "height": 194,
+            "font": "",
+            "filter": "none",
+            "src": null
+          },
+          {
+            "class": "upgrade-reading",
+            "x": 1,
+            "y": 808,
+            "width": 352,
+            "height": 2820.46875,
+            "font": "",
+            "filter": "none",
+            "src": null
+          }
+        ]
+      }
+    }
+  ]
+}

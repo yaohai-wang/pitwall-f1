@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "stage": "far",
+      "width": 1440,
+      "state": "approach",
+      "frame": "/art/cars/2026/red-bull/frame-0.svg"
+    },
+    {
+      "stage": "approach",
+      "width": 1440,
+      "state": "approach",
+      "frame": "/art/cars/2026/red-bull/frame-3.svg"
+    },
+    {
+      "stage": "drift",
+      "width": 1440,
+      "state": "drift",
+      "frame": "/art/cars/2026/red-bull/frame-8.svg"
+    },
+    {
+      "stage": "ready",
+      "width": 1440,
+      "state": "ready",
+      "frame": "/art/cars/2026/red-bull/frame-9.svg"
+    },
+    {
+      "stage": "far",
+      "width": 390,
+      "state": "approach",
+      "frame": "/art/cars/2026/red-bull/frame-0.svg"
+    },
+    {
+      "stage": "approach",
+      "width": 390,
+      "state": "approach",
+      "frame": "/art/cars/2026/red-bull/frame-3.svg"
+    },
+    {
+      "stage": "drift",
+      "width": 390,
+      "state": "drift",
+      "frame": "/art/cars/2026/red-bull/frame-8.svg"
+    },
+    {
+      "stage": "ready",
+      "width": 390,
+      "state": "ready",
+      "frame": "/art/cars/2026/red-bull/frame-9.svg"
+    },
+    {
+      "route": "/zh/home",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/zh/rules",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/en/rules?category=tiebreak",
+      "width": 768,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,20 @@
+$ node --env-file-if-exists=.env.local scripts/check-openai.mjs
+{
+  "provider": "OpenAI",
+  "model": "gpt-6-luna",
+  "keyPresent": false,
+  "billingConfirmed": true,
+  "configured": false,
+  "webSearch": "native Responses API",
+  "generationTested": false,
+  "status": "missing_key",
+  "modelAvailable": null,
+  "networkCalls": 0,
+  "budget": {
+    "day": "2026-10-17",
+    "attempts": 0,
+    "blocked": false,
+    "limit": 8
+  }
+}
+[ELIFECYCLE] Command failed with exit code 1.

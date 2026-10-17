@@ -80,3 +80,5 @@
 `pnpm ai:check` returned exit 1 with `status:missing_key`, `keyPresent:false`, `billingConfirmed:true`, `configured:false`, `model:gpt-6-luna`, `modelAvailable:null`, `networkCalls:0`, `generationTested:false`. This is the expected incomplete-connection state. No real answer was generated, no provider availability claimed, no AI budget file written/reset. Filling a valid server-side key remains necessary; billing is already authorized. After filling it, run the read-only model check, then the one authorized real page answer within the shared 8/day allowance.
 
 The checker follows [OpenAI Retrieve model](https://developers.openai.com/api/reference/resources/models/methods/retrieve), retrieved 2026-10-17: GET `/v1/models/{model}`. This checks account visibility, not successful Responses/web-search generation. `OPENAI_MODEL` selects the requested server model, default `gpt-6-luna`. Mock tests exercise gates and HTTP failure states without real network requests.
+
+填写 key 后需要重启本地生产服务，使新环境变量生效，再运行只读 `ai:check` 和已授权的一次真实页面问答验收。计费确认已经授予，不需要重新确认。

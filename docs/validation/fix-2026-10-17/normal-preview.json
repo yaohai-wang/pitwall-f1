@@ -1,0 +1,86 @@
+{
+  "normalPreview": "http://127.0.0.1:3000/zh",
+  "captureFlagDisabled": true,
+  "stageQueryDidNotFreeze": true,
+  "winnerCaption": "最近正赛胜者\n新加坡大奖赛\n维斯塔潘 / 红牛 · 2026-10-11 世界协调时\n已确认正赛结果 · 来源 ↗\n数据截止 2026-10-11 12:00:00 世界协调时",
+  "contextConfigured": [
+    false
+  ],
+  "generationRequests": 0,
+  "errors": [],
+  "failed": [
+    {
+      "path": "/zh/home",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/methodology",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/news",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/ferrari/upgrades",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/championship",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/ferrari",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/mercedes",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/red-bull",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/mclaren",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/racing-bulls",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/audi",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/alpine",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/haas",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/williams",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/aston-martin",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/teams/cadillac",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/standings",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/zh/rules",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "badResources": []
+}

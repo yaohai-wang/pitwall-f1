@@ -1,0 +1,87 @@
+{
+  "baseline": "b7b80e4",
+  "checks": [
+    {
+      "file": "src/components/Gallery.tsx",
+      "identical": true,
+      "sha256": "1883a0d1d7a1c4c2d797319d128bdbcd1f8983a98277fa7d38dbe6b49fc8ab50"
+    },
+    {
+      "file": "src/components/live/DriverPortrait.tsx",
+      "identical": true,
+      "sha256": "669d5d6674d5b3de24d511cf0c6daa037236d41ab1f7755eb8f9eee2a29f637f"
+    },
+    {
+      "file": "src/components/live/LiveUpgradeExplorer.tsx",
+      "identical": true,
+      "sha256": "0bc3510ec66bd3c2fdb42adf7879a9e44ad0cfa18aea3ad1cc38b5ba10a21a86"
+    },
+    {
+      "file": "src/components/live/UpgradeCarStage.tsx",
+      "identical": true,
+      "sha256": "0a5040255941607adf4be559832299e97797715fc225828faa0b9df3d0f88960"
+    },
+    {
+      "file": "src/components/live/UpgradeEffect.tsx",
+      "identical": true,
+      "sha256": "87a98507396a012b6309f170e922e58e5adaf9be68c741007b12545b6b2bcaae"
+    },
+    {
+      "file": "src/components/live/live.css",
+      "identical": true,
+      "sha256": "c5b7863e7cdbfd75747bd74ba19839396e4efeca8684a69a212c4e680756871c"
+    },
+    {
+      "file": "src/config/official-assets.json",
+      "identical": true,
+      "sha256": "5bbb510cdc517c3749260227747a7ecf1ac2973c6153b7135af4e0382b3087ce"
+    },
+    {
+      "file": "src/config/driver-portraits.json",
+      "identical": true,
+      "sha256": "129cb8c58916a85ef8c6ea49ad69419a392c44c525708709c3fd30589f7a7e88"
+    },
+    {
+      "file": "src/config/technical-car-photos.json",
+      "identical": true,
+      "sha256": "45576dbb2449b8b25ee6c73c3d88c88f2eac3a0ef7aba4435517a6eaa0543cbe"
+    },
+    {
+      "file": "data/live/news.json",
+      "identical": true,
+      "sha256": "e41651d4ba6dce218e13aa83b0a210c987c7eb15df79ddfb419af0a309956203"
+    },
+    {
+      "file": "data/live/upgrades.json",
+      "identical": true,
+      "sha256": "e08ee0189c43b8c88092b7b28233a53ae4fc4271941e48dd4264cba850101ffc"
+    },
+    {
+      "file": "src/app/globals.css",
+      "originalStylesPreservedAsPrefix": true
+    },
+    {
+      "component": "Home",
+      "identical": true
+    },
+    {
+      "component": "DriverCard",
+      "identical": true
+    },
+    {
+      "component": "Team",
+      "identical": true
+    },
+    {
+      "component": "UpgradeExplorerWithAI",
+      "identical": true
+    }
+  ],
+  "budget": {
+    "sha256": "66c8d22b181a2392c2d98144f39734d113d6922f355f4c00f8df18bad00e7524",
+    "unchangedSinceFinalValidation": true,
+    "savedDay": "2026-10-16",
+    "savedAttempts": 8
+  },
+  "introPackBytes": 36024
+}

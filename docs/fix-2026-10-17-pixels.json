@@ -1,0 +1,106 @@
+[
+  {
+    "file": "gallery-1440.png",
+    "beforeSize": [
+      1344,
+      426
+    ],
+    "afterSize": [
+      1344,
+      426
+    ],
+    "differenceBounds": null,
+    "differentPixels": 0,
+    "differenceFraction": 0.0
+  },
+  {
+    "file": "gallery-390.png",
+    "beforeSize": [
+      372,
+      356
+    ],
+    "afterSize": [
+      372,
+      356
+    ],
+    "differenceBounds": [
+      1,
+      1,
+      372,
+      354
+    ],
+    "differentPixels": 27502,
+    "differenceFraction": 0.20766884136764527
+  },
+  {
+    "file": "upgrades-390.png",
+    "beforeSize": [
+      354,
+      3631
+    ],
+    "afterSize": [
+      354,
+      3631
+    ],
+    "differenceBounds": null,
+    "differentPixels": 0,
+    "differenceFraction": 0.0
+  },
+  {
+    "file": "drivers-1440.png",
+    "beforeSize": [
+      1344,
+      496
+    ],
+    "afterSize": [
+      1344,
+      496
+    ],
+    "differenceBounds": [
+      78,
+      0,
+      1343,
+      350
+    ],
+    "differentPixels": 54443,
+    "differenceFraction": 0.0816697268625192
+  },
+  {
+    "file": "upgrades-1440.png",
+    "beforeSize": [
+      1344,
+      2531
+    ],
+    "afterSize": [
+      1344,
+      2531
+    ],
+    "differenceBounds": [
+      1,
+      17,
+      739,
+      953
+    ],
+    "differentPixels": 597542,
+    "differenceFraction": 0.17566167616789902
+  },
+  {
+    "file": "drivers-390.png",
+    "beforeSize": [
+      354,
+      924
+    ],
+    "afterSize": [
+      354,
+      924
+    ],
+    "differenceBounds": [
+      3,
+      1,
+      353,
+      788
+    ],
+    "differentPixels": 22169,
+    "differenceFraction": 0.06777520972436227
+  }
+]

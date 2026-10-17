@@ -54,3 +54,7 @@ ASSISTANT_ORIGIN=http://127.0.0.1:3000
 ## 启用授权 — 2026-10-16
 
 用户明确回复“帮我启用一下”。已设置本机计费确认，不改模型或共享额度。检查仅报告密钥存在性：项目与当前进程均未配置 OPENAI_API_KEY，未请求或复制其他项目的凭据。仍需通过安全配置提供密钥。
+
+### 2026-10-17 configuration update
+
+`OPENAI_MODEL` now controls the server-side model, defaulting to `gpt-6-luna` when empty. `pnpm ai:check` gates a read-only GET model query on both a key and billing confirmation. Actual run: missing key, billing already confirmed, no provider requests, generation untested. The interface remains unconnected. Existing historical model attribution and the saved shared budget are preserved; no real acceptance generation was attempted. See verification.md.

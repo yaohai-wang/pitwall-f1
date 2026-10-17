@@ -1,0 +1,37 @@
+$ playwright test
+
+Running 36 tests using 1 worker
+
+(node:39379) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/assistant.spec.ts:14:5 › assistant entries share the panel, opening is free, focus returns and layout fits (13.2s)
+  ✓   2 tests/assistant.spec.ts:30:5 › actual API rejects forged scope/session/versions and unsupported seasons without model calls (12.2s)
+  -   3 tests/assistant.spec.ts:45:5 › actual daily cap stops generation without altering the shared budget
+  ✓   4 tests/assistant.spec.ts:51:5 › validated response rendering, source links and retry (explicit browser transport fixtures) (7.4s)
+  ✘   5 tests/assistant.spec.ts:58:5 › cancel and navigation isolate in-flight answers and new scopes clear conversation (1.1m)
+(node:39598) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   6 tests/assistant.spec.ts:66:5 › web scope is honest when search is not configured and preserves the shared model budget (53.7s)
+  ✘   7 tests/assistant.spec.ts:85:5 › web answer UI distinguishes publication/retrieval dates in both languages and mobile (transport fixtures) (4.0m)
+(node:39951) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   8 tests/fixes.spec.ts:6:5 › latest GP winner uses event team, ignores sprint and current membership (117ms)
+  ✘   9 tests/fixes.spec.ts:7:5 › real intro skip, one session, replay and car entry (1.1m)
+(node:40107) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  10 tests/fixes.spec.ts:8:5 › reduced motion, deep links and language switch do not replay (1.3m)
+(node:40360) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  11 tests/fixes.spec.ts:10:5 › intro art never borrows another team and frames share canvas anchors (1.0s)
+  ✓  12 tests/fixes.spec.ts:12:5 › verified scoring boundaries and race then qualifying countback (387ms)
+  ✘  13 tests/fixes.spec.ts:13:5 › rules categories stay active and survive both language switches (1.1m)
+(node:40530) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  14 tests/fixes.spec.ts:15:5 › model availability check gates network and never exposes a key (437ms)
+  ✘  15 tests/real.spec.ts:7:5 › every recorded driver has a verified portrait and the original poster layout (1.1m)
+(node:40645) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  16 tests/real.spec.ts:8:5 › upgrade evidence, no-update declarations and language filters remain distinct (1.1m)
+(node:40844) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[ELIFECYCLE] Test failed. See above for more details.

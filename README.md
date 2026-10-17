@@ -83,3 +83,13 @@ Desktop 的依赖曾被 iCloud 转换为 dataless 占位文件。`node_modules` 
 - `pnpm exec playwright test tests/assistant.spec.ts`：页面与 API 回归。
 
 配置与边界：[setup](docs/ai-assistant/setup.md)、[architecture](docs/ai-assistant/architecture.md)、[verification](docs/ai-assistant/verification.md)。新增问答的真实生成验证仍受当日共享上限限制；Token 验证成功不等同于新问答已完成真实模型联调。
+
+### 2026-10-17 local fixes
+
+Real `/zh` and `/en` now show the latest confirmed Grand Prix winner intro; `/home` remains the gallery. Intro replays from the existing footer link. The current Red Bull winner has an original 2D SVG pack; unknown team/season packs use a labeled neutral fallback. Session, skip, deep-link and reduced-motion behavior are retained.
+
+`/[locale]/rules?category=grandPrix|sprint|shortened|tiebreak` is a standalone rules page using the same `data/rules/2026.json` as the local forecast. Exact race countback ties use qualifying evidence next; missing evidence stays unresolved. Source/version and known qualifying gaps: `docs/RULES_2026_VERIFICATION.md`.
+
+`OPENAI_MODEL=` defaults to `gpt-6-luna`. `pnpm ai:check` checks the key, billing confirmation and then read-only model visibility. It never generates an answer or resets the shared 8/day budget. With no `OPENAI_API_KEY`, exit 1 / `missing_key` is expected and the assistant remains unconnected.
+
+Local execution and actual verification evidence: [2026-10-17 fix report](docs/FIX_REPORT_2026-10-17.md), including the remaining desktop photo screenshot difference.

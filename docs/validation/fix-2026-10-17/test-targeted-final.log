@@ -1,0 +1,14 @@
+
+Running 7 tests using 1 worker
+
+(node:42862) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/fixes.spec.ts:6:5 › latest GP winner uses event team, ignores sprint and current membership (273ms)
+  ✓  2 tests/fixes.spec.ts:7:5 › real intro skip, one session, replay and car entry (26.1s)
+  ✓  3 tests/fixes.spec.ts:8:5 › reduced motion, deep links and language switch do not replay (15.7s)
+  ✓  4 tests/fixes.spec.ts:10:5 › intro art never borrows another team and frames share canvas anchors (757ms)
+  ✓  5 tests/fixes.spec.ts:12:5 › verified scoring boundaries and race then qualifying countback (464ms)
+  ✓  6 tests/fixes.spec.ts:13:5 › rules categories stay active and survive both language switches (19.6s)
+  ✓  7 tests/fixes.spec.ts:15:5 › model availability check gates network and never exposes a key (136ms)
+
+  7 passed (1.3m)

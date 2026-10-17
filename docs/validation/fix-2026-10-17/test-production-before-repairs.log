@@ -1,0 +1,180 @@
+$ playwright test
+
+Running 36 tests using 1 worker
+
+(node:41147) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/assistant.spec.ts:14:5 › assistant entries share the panel, opening is free, focus returns and layout fits (5.3s)
+  ✓   2 tests/assistant.spec.ts:30:5 › actual API rejects forged scope/session/versions and unsupported seasons without model calls (2.9s)
+  -   3 tests/assistant.spec.ts:45:5 › actual daily cap stops generation without altering the shared budget
+  ✓   4 tests/assistant.spec.ts:51:5 › validated response rendering, source links and retry (explicit browser transport fixtures) (2.8s)
+  ✓   5 tests/assistant.spec.ts:58:5 › cancel and navigation isolate in-flight answers and new scopes clear conversation (4.1s)
+  ✓   6 tests/assistant.spec.ts:66:5 › web scope is honest when search is not configured and preserves the shared model budget (3.4s)
+  ✓   7 tests/assistant.spec.ts:85:5 › web answer UI distinguishes publication/retrieval dates in both languages and mobile (transport fixtures) (6.1s)
+  ✓   8 tests/fixes.spec.ts:6:5 › latest GP winner uses event team, ignores sprint and current membership (26ms)
+  ✓   9 tests/fixes.spec.ts:7:5 › real intro skip, one session, replay and car entry (11.6s)
+  ✓  10 tests/fixes.spec.ts:8:5 › reduced motion, deep links and language switch do not replay (6.5s)
+  ✓  11 tests/fixes.spec.ts:10:5 › intro art never borrows another team and frames share canvas anchors (977ms)
+  ✓  12 tests/fixes.spec.ts:12:5 › verified scoring boundaries and race then qualifying countback (782ms)
+  ✘  13 tests/fixes.spec.ts:13:5 › rules categories stay active and survive both language switches (17.4s)
+(node:41301) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  14 tests/fixes.spec.ts:15:5 › model availability check gates network and never exposes a key (352ms)
+  ✓  15 tests/real.spec.ts:7:5 › every recorded driver has a verified portrait and the original poster layout (2.8s)
+  ✓  16 tests/real.spec.ts:8:5 › upgrade evidence, no-update declarations and language filters remain distinct (3.3s)
+  ✓  17 tests/real.spec.ts:9:5 › portrait failure retains a named fallback inside the same poster (1.5s)
+  ✓  18 tests/real.spec.ts:10:5 › live pages show complete source standings and official team images (2.0s)
+  ✓  19 tests/real.spec.ts:11:5 › race filters and language switches preserve the real source scope (1.2s)
+  ✓  20 tests/real.spec.ts:12:5 › prediction has full fields, reproducibility, probability mass and safe tie handling (245ms)
+  ✓  21 tests/real.spec.ts:13:5 › championship is experimental and source-linked, no fabricated historical chart (989ms)
+  ✓  22 tests/real.spec.ts:14:5 › mobile real pages fit viewport and unknown teams are unavailable (3.2s)
+  ✓  23 tests/real.spec.ts:15:5 › official image outage produces explicit unavailable state, never demo car (2.3s)
+  ✘  24 tests/real.spec.ts:16:5 › cached Workers AI commentary renders bilingual without additional calls or exposed tokens (13.1s)
+(node:41366) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  25 tests/real.spec.ts:17:5 › all verified locations pulse together and labels preserve filters with reduced motion (7.4s)
+  ✓  26 tests/real.spec.ts:40:5 › unavailable technical photo removes spatial markers but keeps verified briefing (3.2s)
+  ✓  27 tests/real.spec.ts:47:5 › race package AI and reviewed detail analyses follow event and language without provider calls (3.2s)
+  ✘  28 tests/real.spec.ts:65:5 › paddock stories are independent of race classifications and team-filtered (13.4s)
+(node:41430) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  29 tests/real.spec.ts:81:5 › new news, results and upgrade analysis fit narrow screens (2.9s)
+  ✘  30 tests/real.spec.ts:85:5 › seven component labels remain separate and reachable on mobile (2.1s)
+(node:41456) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  31 tests/real.spec.ts:93:5 › real UI uses one language across names, prose and navigation while preserving filters (4.7s)
+  ✓  32 tests/ui-audit.spec.ts:3:5 › mobile navigation supports keyboard entry, Escape, outside dismissal and language changes (2.8s)
+  ✓  33 tests/ui-audit.spec.ts:20:5 › team tabs, contextual upgrades and locale preserve filters through history and refresh (4.0s)
+  ✓  34 tests/ui-audit.spec.ts:37:5 › document titles identify team section and actual driver in both languages (6.9s)
+  ✓  35 tests/ui-audit.spec.ts:46:5 › poster links have visible keyboard focus and comfortable source targets without changing statistics (12.7s)
+  ✓  36 tests/ui-audit.spec.ts:59:5 › representative team and driver pages fit desktop tablet and mobile with loaded portraits (28.3s)
+
+
+  1) tests/fixes.spec.ts:13:5 › rules categories stay active and survive both language switches ────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      11 |
+      12 | test('verified scoring boundaries and race then qualifying countback',async()=>{const {pointsForDistance,rules}=await import('../src/lib/live/rules');const {titleWinner,predict}=await import('../src/lib/live/model');expect(pointsForDistance(false,.2499,2)).toEqual([6,4,3,2,1]);expect(pointsForDistance(false,.25,2)[0]).toBe(13);expect(pointsForDistance(false,.5,2)[0]).toBe(19);expect(pointsForDistance(false,.75,2)).toEqual(rules.grandPrix);expect(pointsForDistance(false,1,2)).toEqual(rules.grandPrix);expect(pointsForDistance(false,1,1)).toEqual([]);expect(pointsForDistance(true,.4999,2)).toEqual([]);expect(pointsForDistance(true,.5,2)).toEqual(rules.sprint);expect(titleWinner([30,30,10],[[1,2],[1,2],[9]],[[1,0],[1,1],[2]])).toBe(1);expect(titleWinner([30,30],[[2],[1]],[[0],[9]])).toBe(0);expect(titleWinner([30,30],[[1],[1]],[[1],[1]])).toBeNull();expect(titleWinner([30,30],[[1],[1]])).toBeNull();expect(predict(await load(),10,17).ruleVersion).toBe(rules.ruleVersion);});
+    > 13 | test('rules categories stay active and survive both language switches',async({page})=>{for(const locale of ['zh','en']){await page.goto(`/${locale}/rules`);for(const cat of ['grandPrix','sprint','shortened','tiebreak']){const link=page.locator(`.rules-nav a[href$="category=${cat}"]`);await link.click();await expect(page).toHaveURL(new RegExp(`/${locale}/rules\\?category=${cat}`));await expect(link).toHaveAttribute('aria-current','page');await expect(page.locator('.rules-paper')).toContainText('2026');await page.getByRole('link',{name:locale==='zh'?'切换到英文':'Switch to Chinese',exact:true}).click();await expect(page).toHaveURL(new RegExp(`/${locale==='zh'?'en':'zh'}/rules\\?category=${cat}`));await expect(page.locator('.rules-nav a.active')).toHaveAttribute('href',new RegExp(`category=${cat}$`));await page.goto(`/${locale}/rules?category=${cat}`);}}await page.setViewportSize({width:390,height:844});await page.goto('/zh/rules?category=shortened');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.goto('/zh/home');await expect(page.locator('.action-dock>a').nth(3)).toHaveAttribute('href','/zh/rules');});
+         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ^
+      14 |
+      15 | test('model availability check gates network and never exposes a key',async()=>{const {checkModel}=await import('../scripts/openai-model-check.mjs');let calls=0;const fetcher=async()=>{calls++;return new Response(JSON.stringify({id:'gpt-6-luna'}),{status:200});};expect((await checkModel({key:'',billingConfirmed:true,model:'gpt-6-luna',fetcher})).status).toBe('missing_key');expect((await checkModel({key:'test-only',billingConfirmed:false,model:'gpt-6-luna',fetcher})).status).toBe('billing_not_confirmed');expect(calls).toBe(0);expect((await checkModel({key:'test-only',billingConfirmed:true,model:'gpt-6-luna',fetcher})).status).toBe('model_available');for(const [http,status] of [[401,'invalid_key'],[403,'access_denied'],[404,'model_unavailable'],[429,'rate_limited']] as const){const result=await checkModel({key:'test-only',billingConfirmed:true,model:'gpt-6-luna',fetcher:async()=>new Response('',{status:http})});expect(result.status).toBe(status);expect(JSON.stringify(result)).not.toContain('test-only');}});
+      16 |
+        at /Users/youkaiou/Desktop/F1/tests/fixes.spec.ts:13:1040
+
+    Error Context: test-results/fixes-rules-categories-sta-a2704-vive-both-language-switches/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/fixes-rules-categories-sta-a2704-vive-both-language-switches/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/fixes-rules-categories-sta-a2704-vive-both-language-switches/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/real.spec.ts:16:5 › cached Workers AI commentary renders bilingual without additional calls or exposed tokens 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.ai-credit')
+    Expected substring: "历史模型解读"
+    Timeout: 12000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toContainText" locator('.ai-credit') with timeout 12000ms
+      - waiting for locator('.ai-credit')
+
+
+      14 | test('mobile real pages fit viewport and unknown teams are unavailable',async({page,request})=>{await page.setViewportSize({width:390,height:844});for(const route of ['/zh/home','/zh/teams/ferrari','/zh/teams/ferrari/results?round=1','/zh/championship','/en/standings']){await page.goto(route);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);}const invalid=await request.get('/zh/teams/unknown-team');expect(await invalid.text()).toContain('404');});
+      15 | test('official image outage produces explicit unavailable state, never demo car',async({page})=>{await page.route('**/media.formula1.com/**',route=>route.abort());await page.goto('/zh/teams/ferrari');await expect(page.locator('.official-car-missing')).toBeVisible();await expect(page.locator('img[src="/art/car-side.webp"]')).toHaveCount(0);});
+    > 16 | test('cached Workers AI commentary renders bilingual without additional calls or exposed tokens',async({page})=>{const before=await readFile('data/live/ai/budget.json','utf8');await page.goto('/zh/championship');await expect(page.locator('.ai-credit')).toContainText('历史模型解读');await expect(page.locator('.ai-observation')).toHaveCount(1);await page.getByRole('link',{name:'切换到英文'}).click();await expect(page).toHaveURL(/\/en\/championship/);await expect(page.locator('.ai-observation')).toHaveCount(1);await expect(page.locator('.ai-observation')).toContainText('Leading driver');const env=await readFile('.env.local','utf8');const secret=env.match(/^CLOUDFLARE_API_TOKEN=(.+)$/m)?.[1];const html=await page.content();expect(!!secret&&html.includes(secret)).toBe(false);expect(await readFile('data/live/ai/budget.json','utf8')).toBe(before);});
+         |                                                                                                                                                                                                                                                              ^
+      17 | test('all verified locations pulse together and labels preserve filters with reduced motion',async({page})=>{
+      18 |  await page.goto('/zh/teams/audi/upgrades?race=2&part=frontWing',{waitUntil:'domcontentloaded'});
+      19 |  await expect.poll(()=>page.locator('.technical-car-photo').evaluate(e=>(e as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+        at /Users/youkaiou/Desktop/F1/tests/real.spec.ts:16:254
+
+    Error Context: test-results/real-cached-Workers-AI-com-4736b-nal-calls-or-exposed-tokens/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/real-cached-Workers-AI-com-4736b-nal-calls-or-exposed-tokens/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/real-cached-Workers-AI-com-4736b-nal-calls-or-exposed-tokens/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/real.spec.ts:65:5 › paddock stories are independent of race classifications and team-filtered 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.paddock-news-card h3')
+    Expected substring: "帕尔默"
+    Received string:    "哈斯签下卡马拉，明年接替奥康"
+    Timeout: 12000ms
+
+    Call log:
+      - Expect "toContainText" locator('.paddock-news-card h3') with timeout 12000ms
+      - waiting for locator('.paddock-news-card h3')
+        28 × locator resolved to <h3>哈斯签下卡马拉，明年接替奥康</h3>
+           - unexpected value "哈斯签下卡马拉，明年接替奥康"
+
+
+      67 |  await expect(page.locator('.paddock-news')).toBeVisible();
+      68 |  await expect(page.locator('.real-race-card')).toHaveCount(0);
+    > 69 |  await expect(page.locator('.paddock-news-card h3')).toContainText('帕尔默');
+         |                                                      ^
+      70 |  await expect(page.locator('.paddock-news-card')).toHaveAttribute('href',/www.formula1.com\/en\/latest\/article\//);
+      71 |  await page.getByRole('link',{name:'查看比赛赛果'}).click();
+      72 |  await expect(page).toHaveURL('/zh/teams/ferrari/results');
+        at /Users/youkaiou/Desktop/F1/tests/real.spec.ts:69:54
+
+    Error Context: test-results/real-paddock-stories-are-i-4f6eb-fications-and-team-filtered/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/real-paddock-stories-are-i-4f6eb-fications-and-team-filtered/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/real-paddock-stories-are-i-4f6eb-fications-and-team-filtered/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/real.spec.ts:85:5 › seven component labels remain separate and reachable on mobile ──────
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 44
+    Received:    0
+
+      88 |  await expect(page.locator('.upgrade-callout')).toHaveCount(7);
+      89 |  const boxes=await page.locator('.upgrade-callout').evaluateAll(es=>es.map(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height};}));
+    > 90 |  for(let i=0;i<boxes.length;i++){const a=boxes[i];expect(a.x).toBeGreaterThanOrEqual(0);expect(a.x+a.w).toBeLessThanOrEqual(390);expect(a.h).toBeGreaterThanOrEqual(44);for(let j=i+1;j<boxes.length;j++){const b=boxes[j];expect(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y).toBe(false);}}
+         |                                                                                                                                              ^
+      91 | });
+      92 |
+      93 | test('real UI uses one language across names, prose and navigation while preserving filters',async({page})=>{
+        at /Users/youkaiou/Desktop/F1/tests/real.spec.ts:90:142
+
+    Error Context: test-results/real-seven-component-label-7a660-ate-and-reachable-on-mobile/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/real-seven-component-label-7a660-ate-and-reachable-on-mobile/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/real-seven-component-label-7a660-ate-and-reachable-on-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    tests/fixes.spec.ts:13:5 › rules categories stay active and survive both language switches ─────
+    tests/real.spec.ts:16:5 › cached Workers AI commentary renders bilingual without additional calls or exposed tokens 
+    tests/real.spec.ts:65:5 › paddock stories are independent of race classifications and team-filtered 
+    tests/real.spec.ts:85:5 › seven component labels remain separate and reachable on mobile ───────
+  1 skipped
+  31 passed (3.4m)
+[ELIFECYCLE] Test failed. See above for more details.
