@@ -1,0 +1,118 @@
+{
+  "checks": [
+    "All 15 overview videos decode with correct dimensions and nonzero durations",
+    "All 15 key-frame posters return HTTP 200",
+    "All 10 candidates render English without document overflow at 1440px",
+    "All 10 candidates render English without document overflow at 390px",
+    "Rapid fluid enable requests create only one canvas; enabling reduced motion removes it",
+    "Reduced motion keeps the gallery spotlight static"
+  ],
+  "videos": [
+    {
+      "src": "/media/a1-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 5.44,
+      "error": null
+    },
+    {
+      "src": "/media/a1-mobile.webm",
+      "width": 390,
+      "height": 844,
+      "duration": 4.92,
+      "error": null
+    },
+    {
+      "src": "/media/a2-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 4.92,
+      "error": null
+    },
+    {
+      "src": "/media/a2-mobile.webm",
+      "width": 390,
+      "height": 844,
+      "duration": 4.44,
+      "error": null
+    },
+    {
+      "src": "/media/a3-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 5.44,
+      "error": null
+    },
+    {
+      "src": "/media/a3-mobile.webm",
+      "width": 390,
+      "height": 844,
+      "duration": 4.44,
+      "error": null
+    },
+    {
+      "src": "/media/cursor-off-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 4.48,
+      "error": null
+    },
+    {
+      "src": "/media/cursor-on-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 4.68,
+      "error": null
+    },
+    {
+      "src": "/media/b1-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 3.68,
+      "error": null
+    },
+    {
+      "src": "/media/b2-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 5.04,
+      "error": null
+    },
+    {
+      "src": "/media/b3-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 4.44,
+      "error": null
+    },
+    {
+      "src": "/media/b4-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 3.92,
+      "error": null
+    },
+    {
+      "src": "/media/b5-lights-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 5.2,
+      "error": null
+    },
+    {
+      "src": "/media/b5-bar-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 5.24,
+      "error": null
+    },
+    {
+      "src": "/media/b6-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 3.52,
+      "error": null
+    }
+  ],
+  "errors": []
+}
