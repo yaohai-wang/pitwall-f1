@@ -86,7 +86,7 @@ Desktop 的依赖曾被 iCloud 转换为 dataless 占位文件。`node_modules` 
 
 ### 2026-10-17 local fixes
 
-Real `/zh` and `/en` now show the latest confirmed Grand Prix winner intro; `/home` remains the gallery. Intro replays from the existing footer link. The current Red Bull winner has an original 2D SVG pack; unknown team/season packs use a labeled neutral fallback. Session, skip, deep-link and reduced-motion behavior are retained.
+Real `/zh` and `/en` now show the latest confirmed Grand Prix winner intro; `/home` remains the gallery. Intro replays from the existing footer link. Following the user’s 2026-10-17 replacement decision, the current Red Bull winner uses its unchanged official 2026 transparent side image, with arrival → braking → stop. Unmeasured teams/seasons and failed images use text only; DEMO artwork stays separate. Session, skip, deep-link and reduced-motion behavior are retained.
 
 `/[locale]/rules?category=grandPrix|sprint|shortened|tiebreak` is a standalone rules page using the same `data/rules/2026.json` as the local forecast. Exact race countback ties use qualifying evidence next; missing evidence stays unresolved. Source/version and known qualifying gaps: `docs/RULES_2026_VERIFICATION.md`.
 
