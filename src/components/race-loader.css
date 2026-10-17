@@ -1,0 +1,12 @@
+/* B5: indeterminate loading only; no fabricated progress or added wait. */
+.race-loader{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:25px;min-height:45svh;padding:35px 20px;color:#bbc8d4;font:10px/1.6 monospace;letter-spacing:1.5px}
+.race-lights{display:inline-flex;gap:15px;padding:20px 28px;border:1px solid #ffffff12;border-radius:3px;background:#060c12;flex:none}
+.race-lights i{display:block;width:26px;height:26px;border-radius:50%;background:#321c20;box-shadow:inset 0 1px 4px #000;animation:pitwall-lamp 3s infinite;animation-delay:calc(var(--lamp)*.3s)}
+@keyframes pitwall-lamp{0%,9%{background:#321c20;box-shadow:0 0 0 #ed474400}12%,65%{background:#f2564c;box-shadow:0 0 18px #ec3d4150}76%,100%{background:#321c20;box-shadow:0 0 0 #ed474400}}
+.race-loader.compact{min-height:0;padding:0;align-items:flex-start;gap:13px;font-size:9px}
+.race-lights.compact{gap:8px;padding:9px 12px}.race-lights.compact i{width:9px;height:9px}
+.assistant-state .race-lights{display:flex;width:max-content;margin-bottom:12px}
+.real-intro-loading{position:absolute;left:7.2%;bottom:10.2%;z-index:6}
+@media(max-width:700px){.real-intro-loading{left:23px;bottom:12%}.race-lights{gap:12px;padding:17px 20px}.race-lights i{width:24px;height:24px}}
+@media(prefers-reduced-motion:reduce){.race-lights i{animation:none;background:#be514c;box-shadow:none}}
+html[data-motion=off] .race-lights i{animation:none;background:#be514c;box-shadow:none}

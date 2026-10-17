@@ -6,6 +6,7 @@ import {useLocale,useTranslations} from 'next-intl';
 import gsap from 'gsap';
 import {ArrowRight,ArrowUpRight} from 'lucide-react';
 import {Brand} from './Shell';
+import RaceLoader from './RaceLoader';
 import {teams} from '@/config/team-themes';
 import {getIntroArt,type IntroArt} from '@/config/art-manifest';
 import portraits from '@/config/driver-portraits.json';
@@ -116,6 +117,7 @@ export default function RealIntro({winner,art=getIntroArt(2026),driverLabel,capt
     <p className="real-team"><i aria-hidden="true"/>{winner?`${locale==='zh'?contenderName(winner.driverId,driverLabel??winner.driverId,locale)+' · ':''}${teamName(winner.teamId,locale)} · ${winner.raceDate.replaceAll('-','.')}`:locale==='zh'?'赛季故事，由此开始':'THE SEASON STARTS HERE'}</p>
     <button className="real-enter" disabled={!ready} onClick={enter}><span>{t('enter')}<ArrowRight size={17}/></span></button>
    </section>
+   {state==='loading'&&<div className="real-intro-loading"><RaceLoader locale={locale} compact label={locale==='zh'?'正在载入开场…':'Loading the intro…'}/></div>}
    <noscript><a href={`/${locale}/home`}>{t('enter')} →</a></noscript>
   </main><footer className="real-intro-footer"><span>PITWALL / {winner?.season??2026}</span><Link href={`/${locale}/methodology`}>{locale==='zh'?'素材与赛事来源':'IMAGERY & RACE SOURCES'} ↗</Link></footer><div className="real-wipe" aria-hidden="true"/>
  </div>;
