@@ -63,3 +63,6 @@ html[data-motion=off] *,html[data-motion=off] *:before,html[data-motion=off] *:a
 @media(max-width:600px){.site-header{gap:8px}.header-tools{gap:3px}.locale-switch a{min-width:36px}.site-header .menu-toggle{width:44px}.team-tabs a{min-height:44px}}
 
 .intro-frame-canvas{display:block;position:relative;width:100%;aspect-ratio:1086/500}.intro-frame-canvas>.intro-frame{width:100%;height:auto}
+/* Reused rulebook: allow its scrollable table to shrink inside the mobile grid. */
+.real-page .rules-paper,.real-page .rules-nav,.real-page .rules-nav a{min-width:0}
+.real-page .rules-paper .rule-source{flex-wrap:wrap;overflow-wrap:anywhere}

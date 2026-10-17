@@ -21,6 +21,6 @@ const source=`https://api.jolpi.ca/ergast/f1/${data.season}/qualifying/`;if(!dat
 data.qualifyingFetchedAt=new Date().toISOString();
 const prediction=predict(data,50000,20261013);const hash=createHash('sha256').update(JSON.stringify({...data,fetchedAt:null})).digest('hex');
 await mkdir(dir,{recursive:true});await writeFile(new URL(`${previous.hash}.json`,dir),JSON.stringify({hash:previous.hash,season:data.season,round:data.round,prediction:previous.prediction}));
-await writeFile(new URL('snapshot.tmp',file),JSON.stringify({...previous,data,prediction,hash}));await rename(new URL('snapshot.tmp',file),file);
+await writeFile(new URL('snapshot.tmp',file),JSON.stringify({...previous,data,prediction,hash,historicalForecast:previous.historicalForecast??{hash:previous.hash,modelVersion:previous.prediction.modelVersion,sourceId:previous.data.sourceId,asOf:previous.data.asOf}}));await rename(new URL('snapshot.tmp',file),file);
 await writeFile(new URL(`${hash}.json`,dir),JSON.stringify({hash,season:data.season,round:data.round,prediction}));
 console.log(JSON.stringify({rounds:data.qualifying.length,missing,ruleVersion:prediction.ruleVersion,unresolvedDrivers:prediction.unresolvedDrivers,unresolvedConstructors:prediction.unresolvedConstructors,aiCalls:0}));

@@ -77,7 +77,7 @@
     },
     {
       "minFraction": 0.75,
-      "maxFraction": 1.000001,
+      "maxFraction": 1,
       "points": [
         25,
         18,
@@ -131,8 +131,8 @@
       },
       "article": "A2.2.1(a–d), A2.2.2",
       "text": {
-        "zh": "正赛按领跑者完成距离分档。所有分档均须满足连续两圈且无安全车或虚拟安全车条件；不满足则零分。区间下界包含、上界不包含。冲刺另按 50% 门槛判断。",
-        "en": "Race distance bands are lower-inclusive and upper-exclusive. All require two consecutive leader laps without SC/VSC; otherwise zero. Sprint uses its own 50% threshold."
+        "zh": "正赛按领跑者完成距离分档。所有分档均须满足连续两圈且无安全车或虚拟安全车条件；不满足则零分。区间下界包含、上界不包含（最后一档含 100%）。冲刺另按 50% 门槛判断。",
+        "en": "Bands include the lower boundary; the upper boundary belongs to the next band (100% is included). All require two consecutive leader laps without SC/VSC; otherwise zero. Sprint uses its own 50% threshold."
       }
     },
     {
