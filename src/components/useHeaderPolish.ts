@@ -16,8 +16,9 @@ export function useHeaderPolish(header:RefObject<HTMLElement|null>,nav:RefObject
   const pointer=()=>{document.documentElement.dataset.input='pointer';};
   const click=(event:MouseEvent)=>{if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;const link=(event.target as Element).closest<HTMLAnchorElement>('a');if(link&&navigation.contains(link))move(link,event.detail===0);};
   move(navigation.querySelector<HTMLElement>('a.active'),indicator.style.opacity!=='1');scroll();
-  const observer=new ResizeObserver(update);observer.observe(navigation);
-  document.fonts.ready.then(()=>{if(!disposed)update();});
+  let size=`${navigation.clientWidth}:${navigation.clientHeight}`;
+  const observer=new ResizeObserver(()=>{const next=`${navigation.clientWidth}:${navigation.clientHeight}`;if(next!==size){size=next;update();}});observer.observe(navigation);
+  if(document.fonts.status==='loading')document.fonts.ready.then(()=>{if(!disposed)update();});
   window.addEventListener('scroll',scroll,{passive:true});window.addEventListener('keydown',keyboard,true);window.addEventListener('pointerdown',pointer,true);window.addEventListener('pitwall-motion',update);window.addEventListener('storage',update);reduced.addEventListener('change',update);desktop.addEventListener('change',update);navigation.addEventListener('click',click);
   return()=>{disposed=true;cancelAnimationFrame(frame);observer.disconnect();gsap.killTweensOf(indicator);window.removeEventListener('scroll',scroll);window.removeEventListener('keydown',keyboard,true);window.removeEventListener('pointerdown',pointer,true);window.removeEventListener('pitwall-motion',update);window.removeEventListener('storage',update);reduced.removeEventListener('change',update);desktop.removeEventListener('change',update);navigation.removeEventListener('click',click);};
  },[header,nav,route,enabled]);

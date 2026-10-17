@@ -27,7 +27,7 @@
 .real-copy .real-team{top:48.3%;display:flex;align-items:center;gap:12px;font:10px/1.6 monospace;letter-spacing:1px;color:#93a5bc;max-width:60%}.real-team i{width:28px;height:2px;background:var(--intro-team);flex:none}
 .real-copy .real-enter{bottom:10.2%;width:230px;min-height:50px;padding:1px;border:0;border-radius:2px;overflow:hidden;isolation:isolate;pointer-events:auto;background:#506481;color:#e5ebef;transition:transform 150ms cubic-bezier(.23,1,.32,1)}
 .real-enter:before{content:'';position:absolute;width:240%;aspect-ratio:1;left:-70%;top:50%;margin-top:-120%;background:conic-gradient(transparent 60%,var(--intro-team) 85%,#e6f3ff 93%,transparent);animation:entry-border 5s linear infinite;z-index:-1}
-.real-enter>span{display:flex;align-items:center;justify-content:space-between;gap:30px;min-height:48px;padding:12px 22px;background:#0a1119;font-size:11px;letter-spacing:.12em;border-radius:1px}
+.real-enter>span{margin:0;display:flex;align-items:center;justify-content:space-between;gap:30px;min-height:48px;padding:12px 22px;background:#0a1119;font-size:11px;letter-spacing:.12em;border-radius:1px}
 @keyframes entry-border{to{transform:rotate(360deg)}}
 .real-enter:active{transform:scale(.97)}.real-enter:focus-visible{outline:2px solid #e5efff;outline-offset:5px}.real-enter:disabled:before{animation-play-state:paused}
 .real-intro-footer{position:absolute;z-index:6;bottom:27px;left:4vw;right:4vw;display:flex;justify-content:space-between;font:8px/1.5 monospace;letter-spacing:1.2px;color:#798d9e}.real-intro-footer a{padding-block:10px}

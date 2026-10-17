@@ -90,3 +90,10 @@ test('selected polish respects mobile, reduced motion and the original upgrade c
  await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);expect(await page.locator('.upgrade-layout').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length)).toBe(1);
  await page.goto('/zh/home');await page.getByRole('button',{name:'菜单',exact:true}).click();await expect(page.locator('.main-nav')).toBeVisible();await page.keyboard.press('Escape');await expect(page.locator('.main-nav')).not.toBeVisible();
 });
+test('B3 pointer navigation keeps interpolating after the route changes',async({page})=>{
+ await page.goto('/en/home');await expect(page.locator('.nav-indicator')).toBeVisible();
+ const target=page.locator('.main-nav a[href="/en/standings?type=drivers"]');
+ const samples=page.evaluate(()=>new Promise<{x:number;path:string}[]>(resolve=>{const values:{x:number;path:string}[]=[];const start=performance.now();function tick(){values.push({x:document.querySelector('.nav-indicator')!.getBoundingClientRect().x,path:location.pathname});if(performance.now()-start<700)requestAnimationFrame(tick);else resolve(values);}requestAnimationFrame(tick);}));
+ await target.click();const frames=await samples;const final=frames.at(-1)!.x;
+ expect(frames.some(frame=>frame.path.endsWith('/standings')&&Math.abs(frame.x-final)>3)).toBe(true);
+});
