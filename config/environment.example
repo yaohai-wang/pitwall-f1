@@ -3,7 +3,6 @@ F1_SEASON=2026
 # Copy to .env.local. Never put credentials in NEXT_PUBLIC_* variables.
 CLOUDFLARE_ACCOUNT_ID=
 CLOUDFLARE_API_TOKEN=
-# Set true only after confirming this account uses Workers Free (not Paid).
 CLOUDFLARE_WORKERS_FREE_CONFIRMED=false
 # Cloudflare credentials are retained for historical diagnostics only; no generation fallback.
 # All new generation uses gpt-6-luna; existing shared 8/day usage is preserved.
@@ -20,4 +19,6 @@ ASSISTANT_WEB_ENABLED=true
 OPENAI_API_KEY=
 # Set true only after the owner accepts separately billed API usage.
 OPENAI_BILLING_CONFIRMED=false
-# Model is pinned in src/lib/ai/config.mjs: gpt-6-luna.
+# Server-side model; empty uses gpt-6-luna.
+OPENAI_MODEL=
+# CLOUDFLARE_* retained for historical diagnostics only; no generation fallback.

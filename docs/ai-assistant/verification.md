@@ -74,3 +74,9 @@
 只读连接检查确认 Token active。浏览器打开「智能助手」，签名上下文接口 200、configured=true；随后完成一次真实免费模型问答，chat HTTP 200、status=supported，返回来源 team-mercedes。答复中的 578 分、第一名和 11 胜与已保存快照逐项吻合；面板保留快照时间及非实时提示。共享当日计数从 4 增至 5，blocked=false；未重置预算，没有额外模型重试。浏览器页面异常为零。
 
 证据：`../assistant-restoration-check-2026-10-16.json` 与 `../screenshots/assistant-restored-2026-10-16/mercedes-zh.png`。这完成了原本地问答的一次真实生成联调，不能代替生产多实例、线上免费额度及域名验收。8787 的 AI 仍未启用；上线前必须迁移完整功能，不能再把该预览称为原站全部功能已恢复。
+
+## 2026-10-17 configuration-only check
+
+`pnpm ai:check` returned exit 1 with `status:missing_key`, `keyPresent:false`, `billingConfirmed:true`, `configured:false`, `model:gpt-6-luna`, `modelAvailable:null`, `networkCalls:0`, `generationTested:false`. This is the expected incomplete-connection state. No real answer was generated, no provider availability claimed, no AI budget file written/reset. Filling a valid server-side key remains necessary; billing is already authorized. After filling it, run the read-only model check, then the one authorized real page answer within the shared 8/day allowance.
+
+The checker follows [OpenAI Retrieve model](https://developers.openai.com/api/reference/resources/models/methods/retrieve), retrieved 2026-10-17: GET `/v1/models/{model}`. This checks account visibility, not successful Responses/web-search generation. `OPENAI_MODEL` selects the requested server model, default `gpt-6-luna`. Mock tests exercise gates and HTTP failure states without real network requests.
