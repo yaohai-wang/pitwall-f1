@@ -1,0 +1,82 @@
+[
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "bounds": {
+      "x": 216,
+      "y": 324,
+      "width": 1008,
+      "height": 221.6875
+    },
+    "details": {
+      "state": "ready",
+      "car": "official",
+      "images": [
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+          "natural": [
+            3392,
+            746
+          ]
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+          "natural": [
+            3392,
+            746
+          ]
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+          "natural": [
+            3392,
+            746
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "bounds": {
+      "x": 15.59375,
+      "y": 329.15625,
+      "width": 358.796875,
+      "height": 78.90625
+    },
+    "details": {
+      "state": "ready",
+      "car": "official",
+      "images": [
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+          "natural": [
+            3392,
+            746
+          ]
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+          "natural": [
+            3392,
+            746
+          ]
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+          "natural": [
+            3392,
+            746
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    "errors": []
+  }
+]
