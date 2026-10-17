@@ -1,4 +1,5 @@
 import Rules from './Rules';
+import './dock-polish.css';
 import {PageAssistant} from '../assistant/Assistant';
 import {resolveAssistantPage,enabled} from '@/lib/assistant/context';
 import {localizedSnapshot,teamName,teamAbbreviation,baseName,roundName,displayTime} from '@/lib/live/locale';
