@@ -32,3 +32,27 @@ The A1 SVG pack from commit `68d310f` was rejected and removed following the use
 The existing eight DEMO rasters are preserved. Their alpha bounds (alpha > 40) are measured in `demoFrameBounds` and mapped by `demoFrameRegistration` to width 800, center x=543 and ground y=410 on the same render canvas. This corrects scale/baseline drift without editing original pixels. Source clipping at the canvas edge remains an artistic limitation; registration does not reconstruct missing pixels. Parked painting remains a separate DEMO illustration.
 
 Earlier statements above about no official assets and gallery hue variants apply to the original DEMO build only. Real mode uses remote official references documented in OFFICIAL_ASSETS.md; the real intro also uses its verified official remote reference.
+
+## 2026-10-17 independent UI refresh studies (phase one)
+
+Scope: `design/prototypes/ui-refresh-2026-10-17/` only; no candidate is imported into the formal website. The user explicitly requested real official car images and portraits for this study, superseding original-art defaults for these prototypes. No new raster illustration, generated car, hand-drawn person, 3D scene or model is used.
+
+| Material | Actual source | Use / handling |
+| --- | --- | --- |
+| Champion car | `src/config/official-assets.json`, Red Bull 2026 `carUrl`; [official team page](https://www.formula1.com/en/teams/red-bull-racing) | Existing remote 3392×746 transparent official image. Nose stays right. No horizontal flip, livery recoloring, download, or rehosting. |
+| Champion portrait | `src/config/driver-portraits.json`, `max_verstappen`; [official driver page](https://www.formula1.com/en/drivers/max-verstappen) | Existing remote 2026 transparent 720×2069 portrait. CSS crop, fade and restrained desaturation/tone only. Portrait sits behind car. |
+| B1 car strips / B2 posters | Existing official assets for the real snapshot's 11 constructors; Verstappen and Hadjar's configured 2026 portraits | Remote source references, original years retained in prototype data and poster credits. Current team pairing comes from the latest race result, not historical constructor membership. |
+| Race labels and standings | `data/live/snapshot.json`, as of `2026-10-11T12:00:00Z` | Latest completed current-season GP: Singapore, round 17, Max Verstappen / Red Bull. No data refresh or fictional statistics. Shared DEMO theme file contributes colors/names only. |
+| Typeface | Existing Barlow Condensed font / `public/fonts/OFL.txt` | Existing SIL OFL asset, no new font dependency. |
+| GSAP | Existing installed GSAP 3.15.0, `node_modules/gsap/dist/gsap.min.js` | Existing runtime served locally; package declares [Standard no-charge license](https://gsap.com/standard-license/). No paid or membership components added. |
+| Fluid cursor, grain, lights and borders | Original prototype JavaScript, GLSL and CSS | Independently implemented 2D advection, pressure projection and dye. Procedural noise and lighting are surface effects, not car/person artwork. |
+| Review media | `docs/screenshots/ui-refresh-prototypes/` | Actual local browser recordings and key-frame screenshots of the studies; these are review evidence, not interface backgrounds. |
+
+Visual references only; **no component source code was copied or ported**:
+
+- [Aceternity Spotlight](https://ui.aceternity.com/components/spotlight), [Lamp](https://ui.aceternity.com/components/lamp-effect), [Moving Border](https://ui.aceternity.com/components/moving-border), [Focus Cards](https://ui.aceternity.com/components/focus-cards), [Card Spotlight](https://ui.aceternity.com/components/card-spotlight), [Hover Border Gradient](https://ui.aceternity.com/components/hover-border-gradient), [Text Generate](https://ui.aceternity.com/components/text-generate-effect): public demos used as visual direction. No license claim is made for uncopied source; no Pro/member content used.
+- [MotionSites public sections](https://motionsites.org/sections): visual hierarchy reference for A3 and B3. No template or paid prompt used.
+- [Uiverse](https://uiverse.io/): button/loader visual direction. No individual element source copied.
+- [React Bits Splash Cursor](https://reactbits.dev/animations/splash-cursor): visual reference. Its [actual license](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md) is MIT **with Commons Clause v1.0**, not unqualified MIT. This study does not copy or port its implementation; `fluid.js` is independently written.
+
+Official media remain subject to their owners' rights; configured remote references do not establish a redistribution license. This phase stays local. Full data/source limitations remain in the existing official-source documentation and the prototype overview.

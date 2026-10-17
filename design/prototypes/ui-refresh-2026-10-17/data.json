@@ -288,29 +288,6 @@
         "imageSeason": 2026,
         "checkedAt": "2026-10-14T01:25:40.725Z"
       }
-    },
-    {
-      "driverId": "lawson",
-      "permanentNumber": "30",
-      "code": "LAW",
-      "url": "http://en.wikipedia.org/wiki/Liam_Lawson",
-      "givenName": "Liam",
-      "familyName": "Lawson",
-      "dateOfBirth": "2002-02-11",
-      "nationality": "New Zealander",
-      "zh": "劳森",
-      "rank": "9",
-      "points": "75",
-      "wins": "0",
-      "podiums": 0,
-      "portrait": {
-        "name": "Liam Lawson",
-        "imageUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
-        "originalUrl": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
-        "sourceUrl": "https://www.formula1.com/en/drivers/liam-lawson",
-        "imageSeason": 2026,
-        "checkedAt": "2026-10-14T01:25:41.365Z"
-      }
     }
   ]
 }

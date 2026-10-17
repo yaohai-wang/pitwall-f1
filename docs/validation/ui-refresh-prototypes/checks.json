@@ -1,0 +1,272 @@
+{
+  "checks": [
+    {
+      "name": "A1: real champion, left→right, right nose dip, foreground car, no flip",
+      "samples": [
+        {
+          "time": 0.1,
+          "x": -1371.59,
+          "angle": 0,
+          "left": -1213.1875,
+          "right": -90
+        },
+        {
+          "time": 0.8,
+          "x": -255.779,
+          "angle": 0,
+          "left": -97.37265014648438,
+          "right": 1025.8148498535156
+        },
+        {
+          "time": 1.65,
+          "x": -1.1846,
+          "angle": 0.3097999077369824,
+          "left": 156.75648498535156,
+          "right": 1281.263198852539
+        },
+        {
+          "time": 1.75,
+          "x": -0.234,
+          "angle": 0.2777000502093608,
+          "left": 157.7550811767578,
+          "right": 1282.1265411376953
+        },
+        {
+          "time": 3.8,
+          "x": 0,
+          "angle": 0,
+          "left": 158.40625,
+          "right": 1281.59375
+        }
+      ],
+      "layering": {
+        "car": 7,
+        "portrait": 3,
+        "tint": "none",
+        "carTransform": "none"
+      }
+    },
+    {
+      "name": "A2: real champion, left→right, right nose dip, foreground car, no flip",
+      "samples": [
+        {
+          "time": 0.1,
+          "x": -1386,
+          "angle": 0,
+          "left": -1242,
+          "right": -90
+        },
+        {
+          "time": 0.8,
+          "x": -258.465,
+          "angle": 0,
+          "left": -114.46539306640625,
+          "right": 1037.5346069335938
+        },
+        {
+          "time": 1.65,
+          "x": -1.197,
+          "angle": 0.3097999077369824,
+          "left": 142.32591247558594,
+          "right": 1295.678939819336
+        },
+        {
+          "time": 1.75,
+          "x": -0.2364,
+          "angle": 0.2777000502093608,
+          "left": 143.33572387695312,
+          "right": 1296.5500793457031
+        },
+        {
+          "time": 3.8,
+          "x": 0,
+          "angle": 0,
+          "left": 144,
+          "right": 1296
+        }
+      ],
+      "layering": {
+        "car": 7,
+        "portrait": 3,
+        "tint": "none",
+        "carTransform": "none"
+      }
+    },
+    {
+      "name": "A3: real champion, left→right, right nose dip, foreground car, no flip",
+      "samples": [
+        {
+          "time": 0.1,
+          "x": -1443.59,
+          "angle": 0,
+          "left": -1328.390625,
+          "right": -90
+        },
+        {
+          "time": 0.8,
+          "x": -269.204,
+          "angle": 0,
+          "left": -154.00888061523438,
+          "right": 1084.3817443847656
+        },
+        {
+          "time": 1.65,
+          "x": -1.2467,
+          "angle": 0.3097999077369824,
+          "left": 113.43574523925781,
+          "right": 1353.2808380126953
+        },
+        {
+          "time": 1.75,
+          "x": -0.2463,
+          "angle": 0.2777000502093608,
+          "left": 114.48904418945312,
+          "right": 1354.1850891113281
+        },
+        {
+          "time": 3.8,
+          "x": 0,
+          "angle": 0,
+          "left": 115.1953125,
+          "right": 1353.5859375
+        }
+      ],
+      "layering": {
+        "car": 7,
+        "portrait": 3,
+        "tint": "none",
+        "carTransform": "none"
+      }
+    },
+    {
+      "name": "Entry button keyboard activation stays in independent prototypes"
+    },
+    {
+      "name": "English race-winner label"
+    },
+    {
+      "name": "Fluid shader compiles, toggles on/off and removes canvas",
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.700000000000273,
+      "sampleFrames": 90
+    },
+    {
+      "name": "B1 keyboard focus expands strip and selection reads actual standings"
+    },
+    {
+      "name": "B2 two original poster cards, 2D rotation ≤4°",
+      "angle": 2.7000024835162493
+    },
+    {
+      "name": "B3 glass-on-scroll and active underline follow internal navigation"
+    },
+    {
+      "name": "B4 keyboard feedback and selection"
+    },
+    {
+      "name": "B5-lights: ready without desktop overflow"
+    },
+    {
+      "name": "B5-bar: ready without desktop overflow"
+    },
+    {
+      "name": "B6: ready without desktop overflow"
+    },
+    {
+      "name": "A1: 390px layout, no document overflow, larger car and fluid disabled"
+    },
+    {
+      "name": "A2: 390px layout, no document overflow, larger car and fluid disabled"
+    },
+    {
+      "name": "A3: 390px layout, no document overflow, larger car and fluid disabled"
+    },
+    {
+      "name": "B1: 390px layout, no document overflow"
+    },
+    {
+      "name": "B2: 390px layout, no document overflow"
+    },
+    {
+      "name": "B3: 390px layout, no document overflow"
+    },
+    {
+      "name": "B4: 390px layout, no document overflow"
+    },
+    {
+      "name": "B5-lights: 390px layout, no document overflow"
+    },
+    {
+      "name": "B5-bar: 390px layout, no document overflow"
+    },
+    {
+      "name": "B6: 390px layout, no document overflow"
+    },
+    {
+      "name": "A1: reduced motion has no running animation"
+    },
+    {
+      "name": "A2: reduced motion has no running animation"
+    },
+    {
+      "name": "A3: reduced motion has no running animation"
+    },
+    {
+      "name": "B2: reduced motion has no running animation"
+    },
+    {
+      "name": "B5-lights: reduced motion has no running animation"
+    },
+    {
+      "name": "B5-bar: reduced motion has no running animation"
+    },
+    {
+      "name": "B6: reduced motion has no running animation"
+    },
+    {
+      "name": "Overview contains all 12 choices and 15 videos"
+    },
+    {
+      "name": "Local server only exposes allowlisted prototype/media files"
+    },
+    {
+      "name": "All formal source, public assets and data hashes unchanged",
+      "files": 162
+    }
+  ],
+  "errors": [],
+  "assets": [
+    {
+      "url": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+      "loaded": true
+    },
+    {
+      "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+      "loaded": true
+    },
+    {
+      "url": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+      "loaded": true
+    },
+    {
+      "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+      "loaded": true
+    },
+    {
+      "url": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+      "loaded": true
+    },
+    {
+      "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+      "loaded": true
+    }
+  ],
+  "performance": [
+    {
+      "scenario": "A1 fluid enabled, headless Chromium",
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.700000000000273,
+      "sampleFrames": 90
+    }
+  ]
+}
