@@ -15,6 +15,7 @@ import assets from '@/config/official-assets.json';
 import OfficialCar from './OfficialCar';
 import Gallery from '../Gallery';
 import DriverPortrait from './DriverPortrait';
+import PosterSurface from './PosterSurface';
 import portraits from '@/config/driver-portraits.json';
 import LiveUpgradeExplorer from './LiveUpgradeExplorer';
 import {getUpgrades} from '@/lib/live/upgrades';
@@ -36,7 +37,7 @@ function Provenance({data,locale,stale}:{data:LiveData;locale:Locale;stale:boole
 function DriverCard({d,data,locale,teamId}:{d:DriverStanding;data:LiveData;locale:Locale;teamId:string}) {
  const t=theme(teamId),name=driverName(d.Driver),asset=(portraits as Record<string,{imageSeason:number;sourceUrl:string}>)[d.Driver.driverId];
  const podiums=data.races.reduce((n,r)=>n+(r.Results?.some(x=>x.Driver.driverId===d.Driver.driverId&&Number(x.position)<=3)?1:0),0);
- return <div className="driver-card real-driver-card" style={{'--team':t.color} as CSSProperties}><Link href={`/${locale}/drivers/${d.Driver.driverId}`} className="driver-art"><span className="driver-number">{d.Driver.permanentNumber}</span><DriverPortrait id={d.Driver.driverId} name={name} locale={locale}/><div><small>{d.Constructors.at(-1)?.name.toUpperCase()}</small><h2>{locale==='en'&&<>{d.Driver.givenName}<br/></>}<strong>{d.Driver.familyName}</strong></h2></div><ArrowUpRight/></Link><div className="driver-stats">{[[words(locale,'排名','POSITION'),d.position],[words(locale,'积分','POINTS'),d.points],[words(locale,'胜场','WINS'),d.wins],[words(locale,'领奖台','PODIUMS'),podiums]].map(([label,value])=><div key={label}><span>{label}</span><strong>{value}</strong></div>)}</div><span className="driver-link"><Link href={`/${locale}/drivers/${d.Driver.driverId}`}>{words(locale,'车手档案','Driver profile')} ↗</Link>{asset&&<a href={asset.sourceUrl} target="_blank" rel="noreferrer">{words(locale,'一级方程式','F1')} · {asset.imageSeason} {words(locale,'照片','photo')} ↗</a>}</span></div>;
+ return <PosterSurface color={t.color}><Link href={`/${locale}/drivers/${d.Driver.driverId}`} className="driver-art"><span className="driver-number">{d.Driver.permanentNumber}</span><DriverPortrait id={d.Driver.driverId} name={name} locale={locale}/><div><small>{d.Constructors.at(-1)?.name.toUpperCase()}</small><h2>{locale==='en'&&<>{d.Driver.givenName}<br/></>}<strong>{d.Driver.familyName}</strong></h2></div><ArrowUpRight/></Link><div className="driver-stats">{[[words(locale,'排名','POSITION'),d.position],[words(locale,'积分','POINTS'),d.points],[words(locale,'胜场','WINS'),d.wins],[words(locale,'领奖台','PODIUMS'),podiums]].map(([label,value])=><div key={label}><span>{label}</span><strong>{value}</strong></div>)}</div><span className="driver-link"><Link href={`/${locale}/drivers/${d.Driver.driverId}`}>{words(locale,'车手档案','Driver profile')} ↗</Link>{asset&&<a href={asset.sourceUrl} target="_blank" rel="noreferrer">{words(locale,'一级方程式','F1')} · {asset.imageSeason} {words(locale,'照片','photo')} ↗</a>}</span></PosterSurface>;
 }
 
 function Stats({items}:{items:[string,string|number][]}){return <div className="live-stats">{items.map(([label,value])=><div key={label}><span>{label}</span><strong>{value}</strong></div>)}</div>;}
