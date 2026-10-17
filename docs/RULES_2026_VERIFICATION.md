@@ -1,0 +1,11 @@
+# 2026 rules verification — 2026-10-17
+
+Checked the FIA [current regulations index](https://www.fia.com/regulations/category/110), [Section A issue 03](https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_provisions_-_iss_03_-_2026-06-25.pdf) (document date 2026-06-25; index publication 2026-10-01) and [Section B issue 09](https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf) (2026-10-01). Retrieval date: 2026-10-17 Japan time.
+
+The requested points/countback provisions are in **Section A**, not Section B: A2.2.1 (race distance bands and uninterrupted green laps), A2.2.2 (sprint), A2.2.3 (event dead heat), A2.1.4(c)(i–iv) (race then qualifying countback). The current Section B supplies session procedures. Page citations identify the actual governing section rather than mislabeling clauses as sporting Section B.
+
+`data/rules/2026.json` is shared by the rule page and local model. Historical official points remain the source's values; future model events assume full distance. The distance selector covers verified thresholds but is not a weather/red-flag simulation. Future qualifying ranks use the same experimental ranking sampler, independently of race ranks, only when historical qualifying evidence is complete. Constructor countback accumulates each entry under its constructor at that event. Exact residual ties are unresolved.
+
+Jolpica's first-round qualifying response contains 19 entries; Verstappen, Sainz and Stroll are absent relative to the race entries. Round 14 is also missing Bearman and Stroll. Absence is not inferred as a qualifying position. The data-only migration stores available results and explicit gaps, keeps all pre-existing race/standings fields, and preserves the previous forecast in history. With any historical qualifying gap, qualifying countback cannot pick a champion: simulations tied after race countback remain unresolved. No missing outcome is invented. Original generated forecasts retain their original ruleVersion and dates.
+
+The migration does not import AI modules, invoke a generation endpoint, or write AI budgets. `scripts/sync-live.mjs` now collects qualifying data for future normal syncs; it was not run in this task because it also contains an AI-sync step.
