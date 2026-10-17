@@ -1,0 +1,8 @@
+
+Running 1 test using 1 worker
+
+(node:53797) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/fixes.spec.ts:55:5 › A3 portrait failure preserves the official car and usable entry (1.4s)
+
+  1 passed (3.8s)

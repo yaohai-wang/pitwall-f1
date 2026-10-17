@@ -56,3 +56,13 @@ Visual references only; **no component source code was copied or ported**:
 - [React Bits Splash Cursor](https://reactbits.dev/animations/splash-cursor): visual reference. Its [actual license](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md) is MIT **with Commons Clause v1.0**, not unqualified MIT. This study does not copy or port its implementation; `fluid.js` is independently written.
 
 Official media remain subject to their owners' rights; configured remote references do not establish a redistribution license. This phase stays local. Full data/source limitations remain in the existing official-source documentation and the prototype overview.
+
+## 2026-10-17 selected UI integration (phase two)
+
+The user selected A3, the refined entrance, cursor OFF, B5 five lights, then explicitly added B1/B2/B3/B4/B6. These selected effects now run in the local formal website. The archived phase-one studies remain independent and unchanged.
+
+- A3 reads the shared latest-GP winner and existing official intro/portrait manifests. The current saved result is Singapore 2026-10-11, Max Verstappen / Red Bull. The portrait stays behind the unchanged, nose-right car. Motion goes left to right; braking rotates the right nose downward. No horizontal flip, new image generation, image download or rehosting. The former image reflection is removed; the contact shadow is a radial fade without a rectangle.
+- Existing prototype CSS/GSAP designs were adapted into scoped project components. B2 uses only planar rotation, bounded to ±2.5°. No 3D library, Framer Motion, new dependency, copied third-party component or paid template was added. Reference/license disclosures above still apply.
+- Fluid cursor code remains in the archived study only and is not imported into the formal website. The thin-bar B5 alternative is not imported.
+- B6 wraps actual heading text in word spans while preserving a complete accessible heading label, layout and emphasis. System reduced motion and the saved site motion preference stop these decorative effects; keyboard navigation skips heading and indicator interpolation.
+- `docs/screenshots/ui-refresh-integrated/` contains actual localhost production-build review recordings and screenshots. The B5 assistant-pending recording explicitly uses browser transport interception because the real API key is absent. It makes no model call and demonstrates no generated answer.

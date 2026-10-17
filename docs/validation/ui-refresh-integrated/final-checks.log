@@ -1,0 +1,52 @@
+
+Running 7 tests using 1 worker
+
+(node:53613) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/fixes.spec.ts:42:5 › A3 uses official winner portrait behind the forward-facing car and no fluid runtime (6.6s)
+  ✘  2 tests/fixes.spec.ts:55:5 › A3 portrait failure preserves the official car and usable entry (17.0s)
+(node:53679) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  3 tests/fixes.spec.ts:60:5 › B1 B2 B4 preserve layout and links while pointer effects reset on exit and motion off (3.7s)
+  ✓  4 tests/fixes.spec.ts:72:5 › B3 navigation remains sticky and the active line follows keyboard navigation (1.3s)
+  ✓  5 tests/fixes.spec.ts:79:5 › B5 displays five lamps only while intro assets are pending and stops for reduced motion (814ms)
+  ✓  6 tests/fixes.spec.ts:86:5 › selected polish respects mobile, reduced motion and the original upgrade columns (1.0s)
+  ✓  7 tests/fixes.spec.ts:93:5 › B3 pointer navigation keeps interpolating after the route changes (1.4s)
+
+
+  1) tests/fixes.spec.ts:55:5 › A3 portrait failure preserves the official car and usable entry ────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.real-car')
+    Expected: visible
+    Timeout: 12000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" locator('.real-car') with timeout 12000ms
+      - waiting for locator('.real-car')
+
+
+      55 | test('A3 portrait failure preserves the official car and usable entry',async({page})=>{
+      56 |  await page.route('**/2026redbullracingmaxver01right.webp',route=>route.abort());
+    > 57 |  await page.goto('/en?static=1');await expect(page.locator('.real-enter')).toBeEnabled();await expect(page.locator('.real-champion-portrait')).toHaveCount(0);await expect(page.locator('.real-car')).toBeVisible();
+         |                                                                                                                                                                                                       ^
+      58 |  await expect(page.getByRole('heading',{level:1})).toContainText('Max Verstappen');
+      59 | });
+      60 | test('B1 B2 B4 preserve layout and links while pointer effects reset on exit and motion off',async({page})=>{
+        at /Users/youkaiou/Desktop/F1/tests/fixes.spec.ts:57:199
+
+    Error Context: test-results/fixes-A3-portrait-failure--006a2-ficial-car-and-usable-entry/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/fixes-A3-portrait-failure--006a2-ficial-car-and-usable-entry/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace test-results/fixes-A3-portrait-failure--006a2-ficial-car-and-usable-entry/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/fixes.spec.ts:55:5 › A3 portrait failure preserves the official car and usable entry ─────
+  6 passed (37.0s)

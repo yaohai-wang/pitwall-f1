@@ -1,0 +1,155 @@
+{
+  "media": [
+    {
+      "url": "http://127.0.0.1:4174/a3-desktop.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 6.48,
+      "readyState": 4,
+      "error": null,
+      "currentTime": 0.155374
+    },
+    {
+      "url": "http://127.0.0.1:4174/a3-mobile.webm",
+      "width": 390,
+      "height": 844,
+      "duration": 6.16,
+      "readyState": 4,
+      "error": null,
+      "currentTime": 0.172942
+    },
+    {
+      "url": "http://127.0.0.1:4174/b1-gallery.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 4.36,
+      "readyState": 4,
+      "error": null,
+      "currentTime": 0.167035
+    },
+    {
+      "url": "http://127.0.0.1:4174/b2-posters.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 5.08,
+      "readyState": 4,
+      "error": null,
+      "currentTime": 0.170461
+    },
+    {
+      "url": "http://127.0.0.1:4174/b3-navigation.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 4.04,
+      "readyState": 4,
+      "error": null,
+      "currentTime": 0.169356
+    },
+    {
+      "url": "http://127.0.0.1:4174/b4-entrances.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 4.04,
+      "readyState": 4,
+      "error": null,
+      "currentTime": 0.171054
+    },
+    {
+      "url": "http://127.0.0.1:4174/b5-loading-ui-fixture.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 4.28,
+      "readyState": 4,
+      "error": null,
+      "currentTime": 0.172205
+    },
+    {
+      "url": "http://127.0.0.1:4174/b6-titles.webm",
+      "width": 1440,
+      "height": 900,
+      "duration": 2.64,
+      "readyState": 4,
+      "error": null,
+      "currentTime": 0.169044
+    }
+  ],
+  "ui": [
+    {
+      "locale": "en",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "state": "ready",
+      "entry": {
+        "x": 103.671875,
+        "y": 758.203125,
+        "width": 230,
+        "height": 50,
+        "top": 758.203125,
+        "right": 333.671875,
+        "bottom": 808.203125,
+        "left": 103.671875
+      },
+      "hasCursorCanvas": false
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "state": "ready",
+      "entry": {
+        "x": 55.28125,
+        "y": 869.5625,
+        "width": 230,
+        "height": 50,
+        "top": 869.5625,
+        "right": 285.28125,
+        "bottom": 919.5625,
+        "left": 55.28125
+      },
+      "hasCursorCanvas": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "state": "ready",
+      "entry": {
+        "x": 23,
+        "y": 695.734375,
+        "width": 220,
+        "height": 47,
+        "top": 695.734375,
+        "right": 243,
+        "bottom": 742.734375,
+        "left": 23
+      },
+      "hasCursorCanvas": false
+    },
+    {
+      "locale": "zh",
+      "width": 320,
+      "height": 700,
+      "overflow": false,
+      "state": "ready",
+      "entry": {
+        "x": 23,
+        "y": 569,
+        "width": 220,
+        "height": 47,
+        "top": 569,
+        "right": 243,
+        "bottom": 616,
+        "left": 23
+      },
+      "hasCursorCanvas": false
+    }
+  ],
+  "disconnected": "Luna 尚未接通，请配置 OpenAI 密钥并确认 API 计费。",
+  "budgetHash": "66c8d22b181a2392c2d98144f39734d113d6922f355f4c00f8df18bad00e7524",
+  "budgetUnchanged": true,
+  "dataConfigArtAndUpgradeFilesUnchanged": true,
+  "unexpectedChangedFiles": ""
+}
