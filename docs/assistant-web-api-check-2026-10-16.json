@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checkedAt": "2026-10-16T07:03:17.854Z",
+  "checks": 12,
+  "searchCalls": 5,
+  "modelCalls": 3,
+  "transport": "isolated fixtures, no live search or model requests",
+  "productionFilesWritten": false
+}

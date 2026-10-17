@@ -1,0 +1,22 @@
+{
+  "provider": "Cloudflare Workers AI",
+  "model": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "configured": true,
+  "freePlanConfirmed": true,
+  "tokenStatus": "active",
+  "generationTested": false,
+  "budget": {
+    "day": "2026-10-15",
+    "localDailyLimit": 4,
+    "attempts": 4,
+    "blocked": false,
+    "remaining": 0,
+    "resetsAt": "2026-10-16T00:00:00.000Z"
+  },
+  "accountNeuronsRemaining": null,
+  "cache": {
+    "championship": true,
+    "upgradeStatus": "cached",
+    "upgradeCount": 28
+  }
+}

@@ -1,0 +1,5 @@
+export type UpgradePart='frontWing'|'floor'|'sidepod'|'rearWing'|'suspension'|'cooling'|'bodywork';
+export type UpgradeLocation=UpgradePart|'frontWingEndplate'|'frontBrake'|'rearBrake'|'halo'|'nose'|'mirror'|'diffuser'|'rearImpact';
+export interface UpgradeDocument {id:string;round:string;raceName:string;url:string;indexUrl:string;publishedLabel:string;fetchedAt:string;hash:string;localPath:string;reviewedHash?:string}
+export interface UpgradeEntry {id:string;documentId:string;sourceHash:string;teamId:string;round:string;part:UpgradePart;location?:UpgradeLocation;page:number;title:{zh:string;en:string};changes:{zh:string;en:string};purpose:{zh:string;en:string};reviewedAt:string;gain:null}
+export interface UpgradeSnapshot {schemaVersion:1;season:number;checkedAt:string|null;documents:UpgradeDocument[];entries:UpgradeEntry[];noUpdates:{teamId:string;round:string;documentId:string;sourceHash:string;page:number}[];checks:{round:string;raceName:string;checkedAt:string;status:'available'|'not-published'|'error';error?:string}[]}

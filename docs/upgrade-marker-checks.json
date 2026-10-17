@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-10-14T08:04:46.514Z",
+  "results": [
+    {
+      "team": "mclaren",
+      "race": 17,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 1,
+      "overflow": false
+    },
+    {
+      "team": "ferrari",
+      "race": 2,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 1,
+      "overflow": false
+    },
+    {
+      "team": "audi",
+      "race": 2,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 2,
+      "overflow": false
+    },
+    {
+      "team": "cadillac",
+      "race": 2,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 2,
+      "overflow": false
+    },
+    {
+      "team": "racing-bulls",
+      "race": 2,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 1,
+      "overflow": false
+    },
+    {
+      "team": "red-bull",
+      "race": 17,
+      "naturalWidth": 3199,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 2,
+      "overflow": false
+    },
+    {
+      "team": "aston-martin",
+      "race": 2,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 0,
+      "overflow": false
+    },
+    {
+      "team": "mercedes",
+      "race": 17,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 2,
+      "overflow": false
+    },
+    {
+      "team": "williams",
+      "race": 2,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 0,
+      "overflow": false
+    },
+    {
+      "team": "haas",
+      "race": 2,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 1,
+      "overflow": false
+    },
+    {
+      "team": "alpine",
+      "race": 2,
+      "naturalWidth": 3200,
+      "naturalHeight": 1800,
+      "displayRatio": 1.7789203084832905,
+      "verifiedMarkers": 0,
+      "overflow": false
+    },
+    {
+      "mobile": "audi",
+      "overflow": false,
+      "labels": [
+        "Front wing",
+        "Nose"
+      ]
+    }
+  ]
+}

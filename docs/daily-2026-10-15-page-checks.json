@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-10-15T01:33:45.528Z",
+  "checks": [
+    {
+      "locale": "zh",
+      "width": 1440,
+      "team": "ferrari",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "team": "red-bull",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "team": "aston-martin",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "team": "ferrari",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "team": "red-bull",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "team": "aston-martin",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "team": "ferrari",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "team": "red-bull",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "team": "aston-martin",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "team": "ferrari",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "team": "red-bull",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "team": "aston-martin",
+      "analysis": true,
+      "overflow": false
+    },
+    {
+      "locale": "zh",
+      "news": true
+    },
+    {
+      "locale": "en",
+      "news": true
+    }
+  ],
+  "errors": [],
+  "providerCallsDuringBrowsing": 0
+}

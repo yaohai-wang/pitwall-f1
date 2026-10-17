@@ -1,0 +1,35 @@
+$ playwright test
+
+Running 27 tests using 1 worker
+
+(node:54153) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/assistant.spec.ts:13:5 › assistant entries share the panel, opening is free, focus returns and layout fits (4.0s)
+  ✓   2 tests/assistant.spec.ts:29:5 › actual API rejects forged scope/session/versions and unsupported seasons without model calls (3.3s)
+  ✓   3 tests/assistant.spec.ts:44:5 › actual daily cap stops generation without altering the shared budget (2.9s)
+  ✓   4 tests/assistant.spec.ts:50:5 › validated response rendering, source links and retry (explicit browser transport fixtures) (2.4s)
+  ✓   5 tests/assistant.spec.ts:57:5 › cancel and navigation isolate in-flight answers and new scopes clear conversation (3.1s)
+  ✓   6 tests/real.spec.ts:7:5 › every recorded driver has a verified portrait and the original poster layout (1.8s)
+  ✓   7 tests/real.spec.ts:8:5 › upgrade evidence, no-update declarations and language filters remain distinct (3.8s)
+  ✓   8 tests/real.spec.ts:9:5 › portrait failure retains a named fallback inside the same poster (1.8s)
+  ✓   9 tests/real.spec.ts:10:5 › live pages show complete source standings and official team images (5.0s)
+  ✓  10 tests/real.spec.ts:11:5 › race filters and language switches preserve the real source scope (3.3s)
+  ✓  11 tests/real.spec.ts:12:5 › prediction has full fields, reproducibility, probability mass and safe tie handling (615ms)
+  ✓  12 tests/real.spec.ts:13:5 › championship is experimental and source-linked, no fabricated historical chart (1.0s)
+  ✓  13 tests/real.spec.ts:14:5 › mobile real pages fit viewport and unknown teams are unavailable (5.1s)
+  ✓  14 tests/real.spec.ts:15:5 › official image outage produces explicit unavailable state, never demo car (2.2s)
+  ✓  15 tests/real.spec.ts:16:5 › cached Workers AI commentary renders bilingual without additional calls or exposed tokens (2.0s)
+  ✓  16 tests/real.spec.ts:17:5 › all verified locations pulse together and labels preserve filters with reduced motion (5.7s)
+  ✓  17 tests/real.spec.ts:40:5 › unavailable technical photo removes spatial markers but keeps verified briefing (12.5s)
+  ✓  18 tests/real.spec.ts:47:5 › race package AI and reviewed detail analyses follow event and language without provider calls (17.7s)
+  ✓  19 tests/real.spec.ts:65:5 › paddock stories are independent of race classifications and team-filtered (8.6s)
+  ✓  20 tests/real.spec.ts:81:5 › new news, results and upgrade analysis fit narrow screens (18.5s)
+  ✓  21 tests/real.spec.ts:85:5 › seven component labels remain separate and reachable on mobile (10.9s)
+  ✘  22 tests/real.spec.ts:93:5 › real UI uses one language across names, prose and navigation while preserving filters (11.2s)
+(node:54323) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  23 tests/ui-audit.spec.ts:3:5 › mobile navigation supports keyboard entry, Escape, outside dismissal and language changes (51.5s)
+  ✘  24 tests/ui-audit.spec.ts:20:5 › team tabs, contextual upgrades and locale preserve filters through history and refresh (1.1m)
+(node:54596) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[ELIFECYCLE] Test failed. See above for more details.

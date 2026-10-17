@@ -1,0 +1,47 @@
+{
+  "name": "pitwall-intelligence",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "playwright test",
+    "data:sync": "node --env-file-if-exists=.env.local --experimental-strip-types scripts/sync-live.mjs",
+    "data:watch": "node --env-file-if-exists=.env.local --experimental-strip-types scripts/sync-live.mjs --watch",
+    "ai:sync": "node --env-file-if-exists=.env.local scripts/sync-ai.mjs",
+    "upgrades:sync": "node scripts/sync-upgrades.mjs",
+    "upgrades:validate": "node scripts/validate-upgrades.mjs",
+    "portraits:sync": "node scripts/sync-driver-portraits.mjs",
+    "upgrades:ai": "node --env-file-if-exists=.env.local --experimental-strip-types scripts/sync-upgrade-ai.mjs",
+    "upgrades:ai:test": "node --experimental-strip-types scripts/test-upgrade-ai.mjs",
+    "news:sync": "node scripts/sync-news.mjs",
+    "news:validate": "node scripts/validate-news.mjs",
+    "ai:check": "node --env-file-if-exists=.env.local scripts/check-openai.mjs",
+    "assistant:test": "node scripts/test-assistant.mjs",
+    "assistant:web:test": "node scripts/test-assistant-web-api.mjs"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "next-intl": "^4.0.0",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.468.0",
+    "recharts": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.0.0",
+    "@playwright/test": "^1.56.0",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/postcss": "^4.0.0"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {aiPayload,analysisKey,validateAnalysis} from './workers-ai.mjs';
+const snapshot=JSON.parse(await readFile(new URL('../data/live/snapshot.json',import.meta.url),'utf8'));
+const sourceId=snapshot.data.sourceId;
+const valid={headline:{zh:'积分领先优势',en:'A points advantage'},observations:[{kind:'inference',sourceIds:[sourceId],zh:'模型认为现有积分优势有利于领跑者，但结果依赖假设。',en:'The existing points advantage favours the leader under the model assumptions.'}],limitations:{zh:'模型未涵盖天气变化。',en:'Weather is not modelled.'}};
+assert.deepEqual(validateAnalysis(valid,sourceId),valid);
+assert.doesNotThrow(()=>validateAnalysis({...valid,headline:{zh:'F1预测',en:'F1 forecast'}},sourceId));
+assert.throws(()=>validateAnalysis({...valid,observations:[{...valid.observations[0],en:'Wins in all simulations'}]},sourceId));
+assert.throws(()=>validateAnalysis({...valid,headline:{zh:'胜率 99%',en:'99% win'}},sourceId));
+assert.throws(()=>validateAnalysis({...valid,observations:[{...valid.observations[0],sourceIds:['invented-source']}]},sourceId));
+assert.throws(()=>validateAnalysis({...valid,observations:[{...valid.observations[0],kind:'fact'}]},sourceId));
+assert.throws(()=>validateAnalysis({...valid,headline:{zh:'<script>',en:'<script>'}},sourceId));
+assert.equal(aiPayload(snapshot).max_tokens,1200);assert.equal(analysisKey(snapshot),analysisKey(structuredClone(snapshot)));assert.notEqual(analysisKey(snapshot),analysisKey({...snapshot,hash:'new-source'}));assert.equal(aiPayload(snapshot).response_format.type,'json_schema');
+console.log('AI adapter: valid output, unsafe output, numeric claims, evidence, cache identity and request limits passed. No network calls.');

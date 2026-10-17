@@ -1,0 +1,42 @@
+[
+  {
+    "path": "src/components/Shell.tsx",
+    "before": "a056e439fbbd7009a5bbf3f92fee941a166a7e7c29899b3cffa80e68dd4e985a",
+    "after": "8b45bf16a82f57618671012a2db1b70e7d9930047827371f8ba4f4e3fd9f553b"
+  },
+  {
+    "path": "src/components/live/RealPages.tsx",
+    "before": "12126e6f5994236e84b5e0768bd465e4406c410ba9205990b5d6d345ac5e9acc",
+    "after": "ce787a06ac4360c8107a5adc667978a96cca06a3ae3b8c02b571979d7ca63568"
+  },
+  {
+    "path": "src/components/live/live.css",
+    "before": "98e7d5238cb1bcedb80acb8d28c07583f919f3707225842e4106530315d45d1f",
+    "after": "c5b7863e7cdbfd75747bd74ba19839396e4efeca8684a69a212c4e680756871c"
+  },
+  {
+    "path": "src/app/globals.css",
+    "before": "a08d94e703203bbe5fb0df7631f8df89760a9b988d14f60ae85aec4fccb274cb",
+    "after": "37058a1a1968cc7b073d2765de976627aec6862f2bcc5978a0d08df55d19c50f"
+  },
+  {
+    "path": "src/app/[locale]/[[...path]]/page.tsx",
+    "before": "50a6714f7192762bc9348dd54464bd50106cb8753459bdc88a1ba51e2d1c87b8",
+    "after": "0108e461ce238e966e13bc8dd045c9329522e00ec5fecb29ac67c59c71530abc"
+  },
+  {
+    "path": "messages/zh.json",
+    "before": "f88cee2ce380aae3fc2cecd4b620f243b577d68465052fc51d1a0f7b2c6aa966",
+    "after": "ca62e082f63a7db68afd97f05390a5476cec2beebeb69a7686b30109c4b90e3e"
+  },
+  {
+    "path": "messages/en.json",
+    "before": "2529d762b628519c1035b6f706e62784719d0c3d454957275e237a090cc15531",
+    "after": "b8b9ded8e732e06e5bef4ae6875ccecf352e188d403402f4f2cec23baec1aa10"
+  },
+  {
+    "path": "playwright.config.ts",
+    "before": "229a484c528e1583ec92b5c4a3ae4e83520ba78e4bac09643024f9dda6637403",
+    "after": "ed540c4856c05713afa33197fb3fdee34913dea93adb5149dce62c47d8cd3cc4"
+  }
+]

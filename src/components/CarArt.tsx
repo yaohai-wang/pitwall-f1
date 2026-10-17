@@ -1,0 +1,4 @@
+'use client';
+import {useState,useEffect,useRef} from 'react';
+import {getCarAsset} from '@/config/art-manifest';
+export default function CarArt({teamId='ferrari',hue=0,className='',priority=false}:{teamId?:string;hue?:number;className?:string;priority?:boolean}){const asset=getCarAsset('DEMO',teamId);const [failed,setFailed]=useState(false);const ref=useRef<HTMLImageElement>(null);useEffect(()=>{if(ref.current?.complete&&ref.current.naturalWidth===0)setFailed(true);},[]);return <img ref={ref} className={'car-art '+className} src={failed?asset.fallback:asset.src} onError={()=>setFailed(true)} alt="Original illustrated concept racing car" width={2172} height={724} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':'auto'} style={{filter:`hue-rotate(${hue}deg) saturate(.76) brightness(.92) contrast(.96) drop-shadow(0 8px 7px #020a0e80)`}}/>;}

@@ -1,0 +1,79 @@
+{
+  "mclaren": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/mclaren/2025mclarenlogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/mclaren",
+    "checkedAt": "2026-10-13T14:39:59.237Z"
+  },
+  "mercedes": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/mercedes/2025mercedeslogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/mercedes",
+    "checkedAt": "2026-10-13T14:40:00.833Z"
+  },
+  "red-bull": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/redbullracing/2025redbullracinglogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+    "checkedAt": "2026-10-13T14:40:02.351Z"
+  },
+  "ferrari": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/ferrari/2025ferrarilogolight.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/ferrari",
+    "checkedAt": "2026-10-13T14:40:03.037Z"
+  },
+  "williams": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/williams/2025williamslogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/williams",
+    "checkedAt": "2026-10-13T14:40:06.270Z"
+  },
+  "racing-bulls": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/racingbulls/2025racingbullslogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/racing-bulls",
+    "checkedAt": "2026-10-13T14:40:07.051Z"
+  },
+  "aston-martin": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/astonmartin/2025astonmartinlogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/aston-martin",
+    "checkedAt": "2026-10-13T14:40:08.059Z"
+  },
+  "haas": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/haas/2025haaslogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/haas",
+    "checkedAt": "2026-10-13T14:40:08.665Z"
+  },
+  "audi": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/audi",
+    "checkedAt": "2026-10-13T14:40:09.072Z"
+  },
+  "alpine": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2025/alpine/2025alpinelogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/alpine",
+    "checkedAt": "2026-10-13T14:40:09.718Z"
+  },
+  "cadillac": {
+    "season": 2026,
+    "carUrl": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp",
+    "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/cadillac",
+    "checkedAt": "2026-10-13T14:40:10.354Z"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "checks": [
+    {
+      "path": "/zh/home",
+      "width": 1440,
+      "overflow": false,
+      "images": [
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp",
+          "loaded": true
+        }
+      ],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/teams/ferrari",
+      "width": 1440,
+      "overflow": false,
+      "images": [
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+          "loaded": true
+        }
+      ],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/teams/ferrari/news",
+      "width": 1440,
+      "overflow": false,
+      "images": [],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/championship",
+      "width": 1440,
+      "overflow": false,
+      "images": [],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/standings",
+      "width": 1440,
+      "overflow": false,
+      "images": [],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/home",
+      "width": 390,
+      "overflow": false,
+      "images": [
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/haas/2026haascarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/audi/2026audicarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/williams/2026williamscarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp",
+          "loaded": true
+        },
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaccarright.webp",
+          "loaded": true
+        }
+      ],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/teams/ferrari",
+      "width": 390,
+      "overflow": false,
+      "images": [
+        {
+          "src": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp",
+          "loaded": true
+        }
+      ],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/teams/ferrari/news",
+      "width": 390,
+      "overflow": false,
+      "images": [],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/championship",
+      "width": 390,
+      "overflow": false,
+      "images": [],
+      "demo": "2026"
+    },
+    {
+      "path": "/zh/standings",
+      "width": 390,
+      "overflow": false,
+      "images": [],
+      "demo": "2026"
+    }
+  ],
+  "errors": []
+}

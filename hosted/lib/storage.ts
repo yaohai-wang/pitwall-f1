@@ -1,0 +1,36 @@
+import {env} from 'cloudflare:workers';
+import {createHash} from 'node:crypto';
+import {cache} from 'react';
+import initial from '@/data/initial-data.json';
+export type DataSet=Record<string,unknown>;
+export const seed:DataSet=initial;
+export const digest=(value:unknown)=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
+const manifestFor=(data:DataSet)=>Object.fromEntries(Object.entries(data).map(([key,value])=>[key,digest(value)]));
+export const seedVersion=digest(manifestFor(seed));
+export function database(){if(!env.DB)throw Error('Database unavailable');return env.DB;}
+export async function loadCurrent(){
+ const db=database();
+ const p=await db.prepare('SELECT p.version,p.manifest,p.created_at FROM live_pointer l JOIN publications p ON p.version=l.version WHERE l.id=?').bind('live').first<{version:string;manifest:string;created_at:string}>();
+ if(!p)return {version:seedVersion,data:structuredClone(seed),updatedAt:null as string|null};
+ const rows=await db.prepare('SELECT j.key,b.body FROM json_each(?) j JOIN data_blobs b ON b.hash=j.value').bind(p.manifest).all<{key:string;body:string}>();
+ if(rows.results.length!==Object.keys(JSON.parse(p.manifest)).length)throw Error('Incomplete publication');
+ return {version:p.version,data:Object.fromEntries(rows.results.map(r=>[r.key,JSON.parse(r.body)])) as DataSet,updatedAt:p.created_at};
+}
+export const current=cache(loadCurrent);
+export async function readFile(file:string,encoding?:string){void encoding;const key=file.replaceAll('\\','/').split('data/live/').at(-1)!;const s=await current();let value=s.data[key];if(key.startsWith('history/'))value=(s.data['history.json'] as {hash:string}[])?.find(x=>key==='history/'+x.hash+'.json');if(value===undefined)throw Error('Missing saved data');return JSON.stringify(value);}
+export async function readdir(){const s=await current();return ((s.data['history.json']??[]) as {hash:string}[]).map(x=>x.hash+'.json');}
+// Immutable revisions + compare-and-swap preserve newer writers and previous valid data.
+export async function publish(data:DataSet,expectedVersion:string,reviewer:string){
+ const old=await loadCurrent();if(old.version!==expectedVersion)throw Error('conflict');
+ const manifest=manifestFor(data),version=digest(manifest),now=new Date().toISOString(),db=database();
+ if(version===old.version&&old.updatedAt)return {version,updatedAt:old.updatedAt};
+ const inserts=[];
+ for(const [key,value] of Object.entries(data)){const body=JSON.stringify(value);if(new TextEncoder().encode(body).length>1500000)throw Error('dataset_too_large');inserts.push(db.prepare('INSERT OR IGNORE INTO data_blobs(hash,body,created_at) VALUES(?,?,?)').bind(manifest[key],body,now));}
+ for(let i=0;i<inserts.length;i+=25)await db.batch(inserts.slice(i,i+25));
+ const results=await db.batch([
+ db.prepare('INSERT OR IGNORE INTO publications(version,manifest,reviewer,created_at) VALUES(?,?,?,?)').bind(version,JSON.stringify(manifest),reviewer,now),
+ db.prepare('INSERT INTO live_pointer(id,version) VALUES(?,?) ON CONFLICT(id) DO UPDATE SET version=excluded.version WHERE live_pointer.version=?').bind('live',version,expectedVersion)]);
+ if(results[1].meta.changes!==1)throw Error('conflict');return {version,updatedAt:now};
+}
+export async function acquireJob(name:string,seconds=600){const now=Math.floor(Date.now()/1000),token=crypto.randomUUID();const r=await database().prepare('INSERT INTO job_leases(name,token,expires) VALUES(?,?,?) ON CONFLICT(name) DO UPDATE SET token=excluded.token,expires=excluded.expires WHERE job_leases.expires<?').bind(name,token,now+seconds,now).run();return r.meta.changes===1?token:null;}
+export async function releaseJob(name:string,token:string){await database().prepare('DELETE FROM job_leases WHERE name=? AND token=?').bind(name,token).run();}

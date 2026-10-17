@@ -1,0 +1,27 @@
+{
+  "browser": "153.0.8010.12",
+  "statuses": [
+    {
+      "path": "/zh/home",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/ferrari/upgrades?part=floor",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "path": "/en/championship",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "path": "/en/news",
+      "status": 200,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "failures": []
+}

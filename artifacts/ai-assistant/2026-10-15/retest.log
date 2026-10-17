@@ -1,0 +1,17 @@
+
+Running 10 tests using 1 worker
+
+(node:55061) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/assistant.spec.ts:13:5 › assistant entries share the panel, opening is free, focus returns and layout fits (4.1s)
+  ✓   2 tests/assistant.spec.ts:29:5 › actual API rejects forged scope/session/versions and unsupported seasons without model calls (1.7s)
+  ✓   3 tests/assistant.spec.ts:44:5 › actual daily cap stops generation without altering the shared budget (1.7s)
+  ✓   4 tests/assistant.spec.ts:50:5 › validated response rendering, source links and retry (explicit browser transport fixtures) (2.1s)
+  ✓   5 tests/assistant.spec.ts:57:5 › cancel and navigation isolate in-flight answers and new scopes clear conversation (2.8s)
+  ✓   6 tests/real.spec.ts:93:5 › real UI uses one language across names, prose and navigation while preserving filters (6.7s)
+  ✓   7 tests/ui-audit.spec.ts:20:5 › team tabs, contextual upgrades and locale preserve filters through history and refresh (3.0s)
+  ✓   8 tests/ui-audit.spec.ts:37:5 › document titles identify team section and actual driver in both languages (2.8s)
+  ✓   9 tests/ui-audit.spec.ts:46:5 › poster links have visible keyboard focus and comfortable source targets without changing statistics (1.5s)
+  ✓  10 tests/ui-audit.spec.ts:59:5 › representative team and driver pages fit desktop tablet and mobile with loaded portraits (9.4s)
+
+  10 passed (41.3s)

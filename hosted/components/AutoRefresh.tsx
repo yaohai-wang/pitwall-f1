@@ -1,0 +1,4 @@
+'use client';
+import {useEffect,useRef} from 'react';
+import {useRouter} from 'next/navigation';
+export default function AutoRefresh(){const router=useRouter(),version=useRef<string|null>(null);useEffect(()=>{let stopped=false,loading=false;const check=async()=>{if(stopped||loading||document.visibilityState!=='visible')return;loading=true;try{const r=await fetch('/api/data-version',{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!r.ok)return;const v=await r.json() as {version?:string};if(stopped||typeof v.version!=='string')return;if(version.current&&version.current!==v.version)router.refresh();version.current=v.version;}catch{}finally{loading=false;}};void check();const timer=setInterval(check,60000);document.addEventListener('visibilitychange',check);return()=>{stopped=true;clearInterval(timer);document.removeEventListener('visibilitychange',check);};},[router]);return null;}

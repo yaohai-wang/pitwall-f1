@@ -1,0 +1,194 @@
+[
+  {
+    "locale": "zh",
+    "route": "home",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "news",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "teams/ferrari/news",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "standings?type=drivers",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "standings?type=constructors",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "teams/ferrari",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "teams/ferrari/drivers",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "drivers/tsunoda",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "championship?type=drivers",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "championship?type=constructors",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "teams/mercedes/upgrades?race=17&part=frontWing",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "teams/ferrari/upgrades?race=2&part=bodywork",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "teams/aston-martin/upgrades?race=11&part=floor",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "results?round=1",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "calendar",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "zh",
+    "route": "methodology",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "home",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "news",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "teams/ferrari/news",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "standings?type=drivers",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "standings?type=constructors",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "teams/ferrari",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "teams/ferrari/drivers",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "drivers/tsunoda",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "championship?type=drivers",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "championship?type=constructors",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "teams/mercedes/upgrades?race=17&part=frontWing",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "teams/ferrari/upgrades?race=2&part=bodywork",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "teams/aston-martin/upgrades?race=11&part=floor",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "results?round=1",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "calendar",
+    "lines": [],
+    "overflow": false
+  },
+  {
+    "locale": "en",
+    "route": "methodology",
+    "lines": [],
+    "overflow": false
+  }
+]

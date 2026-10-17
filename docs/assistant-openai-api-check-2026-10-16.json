@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-10-16T07:19:35.717Z",
+  "checks": 18,
+  "model": "gpt-6-luna",
+  "provider": "OpenAI",
+  "realProviderCalls": 0,
+  "transport": "mocked",
+  "checksPassed": true
+}

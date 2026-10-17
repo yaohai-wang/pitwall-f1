@@ -1,0 +1,13 @@
+{
+  "season": "DEMO",
+  "teamId": "neutral-concept",
+  "status": "original-illustrative",
+  "source": "Built-in imagegen; original SVG fallback",
+  "sourceDate": "2026-10-13",
+  "thirdPartyLogos": false,
+  "actualTeamLivery": false,
+  "parked": {"path":"car-side.webp","width":2172,"height":724,"groundBaseline":0.82,"anchor":[0.5,0.82]},
+  "frames": {"pathPattern":"frames/frame-{0..7}.webp","count":8,"width":768,"height":256,"totalTimelineSeconds":3.2,"layout":"2 columns, 4 rows, left-to-right then top-to-bottom","registration":"regular grid; generated silhouette consistency remains provisional"},
+  "hotspots": {"viewBox":[0,0,100,100],"sourceAspectRatio":3,"coordinateSource":"src/config/art-manifest.ts"},
+  "licenseNotes":"Original generated project illustrations. No representation of official team licensing or technical accuracy."
+}

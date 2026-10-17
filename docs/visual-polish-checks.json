@@ -1,0 +1,84 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "filters": [
+        {
+          "label": "赛季",
+          "align": "center",
+          "paddingLeft": "34px",
+          "paddingRight": "34px"
+        },
+        {
+          "label": "分站",
+          "align": "center",
+          "paddingLeft": "34px",
+          "paddingRight": "34px"
+        },
+        {
+          "label": "升级包",
+          "align": "center",
+          "paddingLeft": "34px",
+          "paddingRight": "34px"
+        }
+      ],
+      "badgeVisible": true
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "filters": [
+        {
+          "label": "赛季",
+          "align": "center",
+          "paddingLeft": "34px",
+          "paddingRight": "34px"
+        },
+        {
+          "label": "分站",
+          "align": "center",
+          "paddingLeft": "34px",
+          "paddingRight": "34px"
+        },
+        {
+          "label": "升级包",
+          "align": "center",
+          "paddingLeft": "34px",
+          "paddingRight": "34px"
+        }
+      ],
+      "badgeVisible": true
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "filters": [
+        {
+          "label": "赛季",
+          "align": "center",
+          "paddingLeft": "22px",
+          "paddingRight": "22px"
+        },
+        {
+          "label": "分站",
+          "align": "center",
+          "paddingLeft": "22px",
+          "paddingRight": "22px"
+        },
+        {
+          "label": "升级包",
+          "align": "center",
+          "paddingLeft": "22px",
+          "paddingRight": "22px"
+        }
+      ],
+      "badgeVisible": true
+    },
+    {
+      "width": 390,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

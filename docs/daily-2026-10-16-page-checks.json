@@ -1,0 +1,241 @@
+{
+  "checkedAt": "2026-10-16T04:59:11.675Z",
+  "checks": [
+    {
+      "path": "/zh/teams/mclaren/upgrades?race=16&part=bodywork",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 1440,
+      "reviewedEffects": 4,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/mercedes/upgrades?race=16&part=suspension",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/mercedes/upgrades?race=16&part=cooling",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/mercedes/upgrades?race=16&part=bodywork",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/red-bull/upgrades?race=16&part=floor",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/ferrari/upgrades?race=16&part=floor",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/racing-bulls/upgrades?race=16&part=frontWing",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/racing-bulls/upgrades?race=16&part=rearWing",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/haas/upgrades?race=16&part=bodywork",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/alpine/upgrades?race=16&part=cooling",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/williams/upgrades?race=16&part=floor",
+      "width": 1440,
+      "reviewedEffects": 0,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/haas/news",
+      "width": 1440,
+      "articles": 2,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/williams/news",
+      "width": 1440,
+      "articles": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/mercedes/news",
+      "width": 1440,
+      "articles": 2,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/mclaren/upgrades?race=16&part=bodywork",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 1440,
+      "reviewedEffects": 4,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/mercedes/upgrades?race=16&part=suspension",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/mercedes/upgrades?race=16&part=cooling",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/mercedes/upgrades?race=16&part=bodywork",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/red-bull/upgrades?race=16&part=floor",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/ferrari/upgrades?race=16&part=floor",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/racing-bulls/upgrades?race=16&part=frontWing",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/racing-bulls/upgrades?race=16&part=rearWing",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/haas/upgrades?race=16&part=bodywork",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/alpine/upgrades?race=16&part=cooling",
+      "width": 1440,
+      "reviewedEffects": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/williams/upgrades?race=16&part=floor",
+      "width": 1440,
+      "reviewedEffects": 0,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/haas/news",
+      "width": 1440,
+      "articles": 2,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/williams/news",
+      "width": 1440,
+      "articles": 1,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/mercedes/news",
+      "width": 1440,
+      "articles": 2,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 390,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/zh/teams/haas/news",
+      "width": 390,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 390,
+      "mixedLanguage": false,
+      "overflow": false
+    },
+    {
+      "path": "/en/teams/haas/news",
+      "width": 390,
+      "mixedLanguage": false,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "budgetUnchanged": true
+}

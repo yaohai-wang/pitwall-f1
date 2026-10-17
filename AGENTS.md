@@ -1,0 +1,36 @@
+# PITWALL INTELLIGENCE
+
+- Read docs/PRODUCT_SPEC.md for the product contract; current scope includes real 2026 data, official livery references and local statistical forecasts, local only.
+- Use original 2D illustrations and 2D motion. No 3D libraries, models, or screenshot-as-interface.
+- All pages must support zh/en, mobile, keyboard access, and reduced motion.
+- Keep fixed DEMO fixtures separate from real data. Never fabricate verified results, reporting, probabilities, or upgrade gains.
+- Use shared season/team configuration and repository contracts. Query parameters preserve filters.
+- Asset provenance, limitations and actual validation evidence belong in docs/.
+- No paid services, public deployment, remote pushes, or secrets without explicit authorization.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+## Visual refinement preferences
+
+- Keep routine pages free of repeated AI/demo warnings. Use one compact visible DEMO link and put full provenance/limits in the relevant source disclosure or methodology page.
+- Center native filter values with equal horizontal padding and an independently positioned chevron; preserve keyboard/native-select behavior.
+- Blend separate 2D car/background layers using restrained color grading, contact shadows and shared surface grain. Keep hotspot coordinates tied to the unmodified image canvas.
+
+- On 2026-10-16 the user selected OpenAI and pinned ALL new website AI generation to `gpt-6-luna` (page/web Q&A, race commentary, upgrade analysis). This supersedes the earlier Cloudflare model choice. Numerical probabilities remain local. Keep historical analysis attribution intact. API key and explicit API billing confirmation are required before real calls; do not buy plans or reset the shared 8/day budget. Preserve real/demo isolation and timestamps.
+
+- User reaffirmed on 2026-10-14: preserve the original strip gallery, poster driver cards and two-column component explorer when integrating real data. Do not replace them with a new card dashboard or redesign routine pages.
+- Official driver portraits belong inside the original cards; retain source and image year, including archive portraits. Daily upgrade maintenance is data-only: follow docs/UPGRADE_MONITOR.md and never restyle pages as part of the scheduled update.
+
+- User authorized public deployment and online data updates on 2026-10-16, and explicitly selected `f1.youkai-ou.com`. Preserve the main site `youkai-ou.com`. This authorization does not authorize a new paid subscription; see docs/CLOUD_DEPLOYMENT.md for the actual deployment state and remaining gates.
+
+- User requested public internet retrieval for the F1 assistant on 2026-10-16. Preserve the existing panel/design; web search is a separately signed scope with citations and distinct publication/retrieval dates. Use OpenAI native web search with Luna after billing confirmation; no Tavily key is required. Never silently substitute local snapshots for web results. See docs/ai-assistant/web-search.md for configuration and actual verification status.
+
+- On 2026-10-16 the user explicitly confirmed enabling Luna after disclosure of API billing and the shared 8/day limit. Billing authorization is granted; do not ask again. A valid server-side API key remains necessary. No subscription purchase or limit reset is authorized.

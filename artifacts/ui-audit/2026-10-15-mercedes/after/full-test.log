@@ -1,0 +1,30 @@
+$ playwright test --output artifacts/ui-audit/2026-10-15-mercedes/full-results
+
+Running 22 tests using 1 worker
+
+(node:51318) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/real.spec.ts:7:5 › every recorded driver has a verified portrait and the original poster layout (3.0s)
+  ✓   2 tests/real.spec.ts:8:5 › upgrade evidence, no-update declarations and language filters remain distinct (7.5s)
+  ✓   3 tests/real.spec.ts:9:5 › portrait failure retains a named fallback inside the same poster (3.6s)
+  ✓   4 tests/real.spec.ts:10:5 › live pages show complete source standings and official team images (7.4s)
+  ✓   5 tests/real.spec.ts:11:5 › race filters and language switches preserve the real source scope (5.2s)
+  ✓   6 tests/real.spec.ts:12:5 › prediction has full fields, reproducibility, probability mass and safe tie handling (539ms)
+  ✓   7 tests/real.spec.ts:13:5 › championship is experimental and source-linked, no fabricated historical chart (5.7s)
+  ✓   8 tests/real.spec.ts:14:5 › mobile real pages fit viewport and unknown teams are unavailable (5.0s)
+  ✓   9 tests/real.spec.ts:15:5 › official image outage produces explicit unavailable state, never demo car (6.0s)
+  ✓  10 tests/real.spec.ts:16:5 › cached Workers AI commentary renders bilingual without additional calls or exposed tokens (7.0s)
+  ✓  11 tests/real.spec.ts:17:5 › all verified locations pulse together and labels preserve filters with reduced motion (4.8s)
+  ✓  12 tests/real.spec.ts:40:5 › unavailable technical photo removes spatial markers but keeps verified briefing (2.5s)
+  ✓  13 tests/real.spec.ts:47:5 › race package AI and reviewed detail analyses follow event and language without provider calls (4.7s)
+  ✓  14 tests/real.spec.ts:65:5 › paddock stories are independent of race classifications and team-filtered (7.6s)
+  ✓  15 tests/real.spec.ts:81:5 › new news, results and upgrade analysis fit narrow screens (7.0s)
+  ✓  16 tests/real.spec.ts:85:5 › seven component labels remain separate and reachable on mobile (8.9s)
+  ✓  17 tests/real.spec.ts:93:5 › real UI uses one language across names, prose and navigation while preserving filters (24.1s)
+  ✓  18 tests/ui-audit.spec.ts:3:5 › mobile navigation supports keyboard entry, Escape, outside dismissal and language changes (3.7s)
+  ✓  19 tests/ui-audit.spec.ts:20:5 › team tabs, contextual upgrades and locale preserve filters through history and refresh (12.3s)
+  ✓  20 tests/ui-audit.spec.ts:37:5 › document titles identify team section and actual driver in both languages (17.4s)
+  ✓  21 tests/ui-audit.spec.ts:46:5 › poster links have visible keyboard focus and comfortable source targets without changing statistics (2.5s)
+  ✓  22 tests/ui-audit.spec.ts:59:5 › representative team and driver pages fit desktop tablet and mobile with loaded portraits (10.0s)
+
+  22 passed (2.7m)

@@ -1,0 +1,202 @@
+{
+  "records": [
+    {
+      "width": 390,
+      "locale": "zh",
+      "route": "home",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "zh",
+      "route": "teams/ferrari/news",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "zh",
+      "route": "news?team=mclaren&category=team",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "zh",
+      "route": "standings",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "zh",
+      "route": "championship?type=constructors",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "zh",
+      "route": "teams/aston-martin/upgrades?race=11&part=floor",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "zh",
+      "route": "teams/ferrari/drivers",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "route": "home",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "route": "teams/ferrari/news",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "route": "news?team=mclaren&category=team",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "route": "standings",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "route": "championship?type=constructors",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "route": "teams/aston-martin/upgrades?race=11&part=floor",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "route": "teams/ferrari/drivers",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "zh",
+      "route": "home",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "zh",
+      "route": "teams/ferrari/news",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "zh",
+      "route": "news?team=mclaren&category=team",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "zh",
+      "route": "standings",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "zh",
+      "route": "championship?type=constructors",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "zh",
+      "route": "teams/aston-martin/upgrades?race=11&part=floor",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "zh",
+      "route": "teams/ferrari/drivers",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "route": "home",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "route": "teams/ferrari/news",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "route": "news?team=mclaren&category=team",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "route": "standings",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "route": "championship?type=constructors",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "route": "teams/aston-martin/upgrades?race=11&part=floor",
+      "mixed": false,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "route": "teams/ferrari/drivers",
+      "mixed": false,
+      "overflow": false
+    }
+  ],
+  "filterRoundtrip": true,
+  "pageErrors": []
+}

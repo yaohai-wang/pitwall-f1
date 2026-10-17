@@ -1,0 +1,277 @@
+--- before/src/components/Shell.tsx
++++ after/src/components/Shell.tsx
+@@ -2,16 +2,40 @@
+ import Link from 'next/link';
+ import {usePathname,useSearchParams} from 'next/navigation';
+ import {useLocale,useTranslations} from 'next-intl';
+-import {useEffect,useState,useSyncExternalStore} from 'react';
++import {useEffect,useRef,useState,useSyncExternalStore} from 'react';
+ import {ArrowUpRight,CirclePause,CirclePlay,Menu,X} from 'lucide-react';
+ import {switchLocale} from '@/lib/i18n';
+ import type {Locale} from '@/lib/domain';
+ export function Brand(){const zh=useLocale()==='zh';return <span className="brand"><span className="brand-mark" aria-hidden="true"><i/><i/><i/></span><span>{zh?'围场智析':'PITWALL'}<small>{zh?'速度背后的故事':'INTELLIGENCE'}</small></span></span>;}
+-export function Header({intro=false,mode='demo'}:{intro?:boolean;mode?:'real'|'demo'}){const t=useTranslations();const locale=useLocale() as Locale;const pathname=usePathname();const search=useSearchParams();const [menu,setMenu]=useState(false);
+-useEffect(()=>{document.documentElement.lang=locale;document.documentElement.dataset.motion=localStorage.getItem('pitwall-motion')==='off'?'off':'on';localStorage.setItem('pitwall-locale',locale);document.cookie=`pitwall-locale=${locale};path=/;max-age=31536000;SameSite=Lax`;},[locale]);
+-const languageSearch=()=>{const params=new URLSearchParams(search.toString());if(intro){params.delete('replay');params.set('static','1');}return params.size?'?'+params.toString():'';};
+-const items=[['home','/home'],['teams','/teams'],['standings','/standings?type=drivers'],['news','/news'],['upgrades','/teams/ferrari/upgrades'],...(mode==='real'?[['results','/results'],['championship','/championship']]:[])];
+-return <header data-mode={mode} className={'site-header '+(intro?'intro-header':'')}><Link href={`/${locale}/home`} aria-label={locale==='zh'?'围场首页':'PITWALL home'}><Brand/></Link>{!intro&&<nav className={menu?'main-nav open':'main-nav'} aria-label={t('home')}>{items.map(([key,path])=><Link key={key} onClick={()=>setMenu(false)} href={`/${locale}${path}`} className={pathname.endsWith(path.split('?')[0])?'active':''}>{t(key)}</Link>)}</nav>}<div className="header-tools"><Link className="demo-label" href={`/${locale}/methodology`} title={mode==='real'?(locale==='zh'?'真实数据 · 来源与方法':'Race data · Sources and methodology'):t('demoNote')} aria-label={mode==='real'?(locale==='zh'?'2026 赛事数据':'2026 race data'):t('demoNote')}><i/>{mode==='real'?'2026':(locale==='zh'?'演示':'DEMO')}</Link><div className="locale-switch">{(['zh','en'] as const).map(l=><Link key={l} href={switchLocale(pathname,l,languageSearch())} className={l===locale?'active':''} aria-label={locale==='zh'?(l==='zh'?'切换到中文':'切换到英文'):(l==='zh'?'Switch to Chinese':'Switch to English')}>{locale==='zh'?(l==='zh'?'中文':'英文'):(l==='zh'?'Chinese':'English')}</Link>)}</div>{intro?<Link className="skip" href={`/${locale}/home`}>{t('skip')}<ArrowUpRight size={14}/></Link>:<><MotionControl compact/><button className="icon-button menu-toggle" onClick={()=>setMenu(!menu)} aria-label={locale==='zh'?'菜单':'Menu'} aria-expanded={menu}>{menu?<X/>:<Menu/>}</button></>}</div></header>}
++export function Header({intro=false,mode='demo'}:{intro?:boolean;mode?:'real'|'demo'}){
++ const t=useTranslations();const locale=useLocale() as Locale;const pathname=usePathname();const search=useSearchParams();
++ const [menuPath,setMenuPath]=useState<string|null>(null);const menu=menuPath===pathname;
++ const headerRef=useRef<HTMLElement>(null);const menuButton=useRef<HTMLButtonElement>(null);const navRef=useRef<HTMLElement>(null);const keyboardOpen=useRef(false);
++ useEffect(()=>{document.documentElement.lang=locale;document.documentElement.dataset.motion=localStorage.getItem('pitwall-motion')==='off'?'off':'on';localStorage.setItem('pitwall-locale',locale);document.cookie=`pitwall-locale=${locale};path=/;max-age=31536000;SameSite=Lax`;},[locale]);
++ useEffect(()=>{
++  if(!menu)return;
++  if(keyboardOpen.current){navRef.current?.querySelector<HTMLAnchorElement>('a')?.focus();keyboardOpen.current=false;}
++  const dismiss=(event:KeyboardEvent)=>{if(event.key==='Escape'){event.preventDefault();setMenuPath(null);menuButton.current?.focus();}};
++  const outside=(event:PointerEvent)=>{if(!headerRef.current?.contains(event.target as Node))setMenuPath(null);};
++  document.addEventListener('keydown',dismiss);document.addEventListener('pointerdown',outside);
++  return()=>{document.removeEventListener('keydown',dismiss);document.removeEventListener('pointerdown',outside);};
++ },[menu]);
++ const languageSearch=()=>{const params=new URLSearchParams(search.toString());if(intro){params.delete('replay');params.set('static','1');}return params.size?'?'+params.toString():'';};
++ const segments=pathname.split('/').filter(Boolean);const teamId=segments[1]==='teams'?segments[2]:undefined;
++ const upgradesPath=`/teams/${teamId??'ferrari'}/upgrades`;
++ const items=[['home','/home'],['teams','/teams'],['standings','/standings?type=drivers'],['news','/news'],['upgrades',upgradesPath],...(mode==='real'?[['results','/results'],['championship','/championship']]:[])];
++ const currentKey=teamId?(segments[3]==='upgrades'?'upgrades':'teams'):segments[1]==='drivers'?'teams':segments[1];
++ return <header ref={headerRef} onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget))setMenuPath(null);}} data-mode={mode} className={'site-header '+(intro?'intro-header':'')}>
++  <Link href={`/${locale}/home`} aria-label={locale==='zh'?'围场首页':'PITWALL home'}><Brand/></Link>
++  {!intro&&<nav ref={navRef} id="primary-navigation" className={menu?'main-nav open':'main-nav'} aria-label={t('navigation')}>
++   {items.map(([key,path])=><Link key={key} onClick={()=>setMenuPath(null)} href={`/${locale}${path}${key==='upgrades'&&teamId&&search.size?'?'+search.toString():''}`} className={currentKey===key?'active':''} aria-current={currentKey===key?(pathname===`/${locale}${path.split('?')[0]}`?'page':'location'):undefined}>{t(key)}</Link>)}
++  </nav>}
++  <div className="header-tools"><Link className="demo-label" href={`/${locale}/methodology`} title={mode==='real'?(locale==='zh'?'真实数据 · 来源与方法':'Race data · Sources and methodology'):t('demoNote')} aria-label={mode==='real'?(locale==='zh'?'2026 赛事数据':'2026 race data'):t('demoNote')}><i/>{mode==='real'?'2026':(locale==='zh'?'演示':'DEMO')}</Link>
++   <div className="locale-switch">{(['zh','en'] as const).map(l=><Link key={l} onClick={()=>setMenuPath(null)} href={switchLocale(pathname,l,languageSearch())} className={l===locale?'active':''} aria-current={l===locale?'true':undefined} aria-label={locale==='zh'?(l==='zh'?'切换到中文':'切换到英文'):(l==='zh'?'Switch to Chinese':'Switch to English')}>{locale==='zh'?(l==='zh'?'中文':'英文'):(l==='zh'?'Chinese':'English')}</Link>)}</div>
++   {intro?<Link className="skip" href={`/${locale}/home`}>{t('skip')}<ArrowUpRight size={14}/></Link>:<><MotionControl compact/><button ref={menuButton} className="icon-button menu-toggle" onClick={event=>{keyboardOpen.current=event.detail===0;setMenuPath(menu?null:pathname);}} aria-label={t('menu')} aria-controls="primary-navigation" aria-expanded={menu}>{menu?<X/>:<Menu/>}</button></>}
++  </div>
++ </header>;
++}
+ export function Footer({mode='demo'}:{mode?:'real'|'demo'}){const t=useTranslations();const locale=useLocale();return <footer className="site-footer"><div><Brand/><p>{t('copyright')}</p></div><div className="footer-links"><MotionControl/><Link href={`/${locale}/methodology`}>{t('methodology')} ↗</Link>{mode==='demo'&&<Link href={`/${locale}?replay=1`}>{t('replay')} ↗</Link>}<p>{mode==='real'?(locale==='zh'?'真实赛果 · 本地统计预测 · 独立车迷项目':'Race data · Local statistical forecast · Independent fan project'):t('footer')}</p><small>© 2026 {locale==='zh'?'围场智析':'PITWALL INTELLIGENCE'} · {locale==='zh'?(mode==='real'?'赛事数据版':'概念演示版'):(mode==='real'?'RACE DATA EDITION':'CONCEPT EDITION')}</small></div></footer>;}
+ 
+ function subscribeMotion(callback:()=>void){window.addEventListener('pitwall-motion',callback);window.addEventListener('storage',callback);return()=>{window.removeEventListener('pitwall-motion',callback);window.removeEventListener('storage',callback);};}
+--- before/src/components/live/RealPages.tsx
++++ after/src/components/live/RealPages.tsx
+@@ -1,5 +1,6 @@
+ import {localizedSnapshot,teamName,teamAbbreviation,baseName,roundName,displayTime} from '@/lib/live/locale';
+ import Link from 'next/link';
++import {dictionary} from '@/lib/i18n';
+ import {notFound} from 'next/navigation';
+ import type {CSSProperties} from 'react';
+ import {ArrowUpRight,ChevronLeft,Trophy,Flag,ChartNoAxesCombined,CalendarDays,ExternalLink,BookOpen,ArrowDownRight} from 'lucide-react';
+@@ -49,7 +50,7 @@
+ async function Team({data,prediction,locale,id,tab,query}:{data:LiveData;prediction:LiveSnapshot['prediction'];locale:Locale;id:string;tab:string;query:Query}) {
+  const team=data.constructors.find(c=>teamSlug(c.Constructor.constructorId)===id);if(!team)notFound();
+  const t=theme(id),entry=prediction.constructors.find(p=>p.id===team.Constructor.constructorId),current=data.races.at(-1)?.Results?.filter(r=>teamSlug(r.Constructor.constructorId)===id)??[];
+- return <section style={{'--team':t.color} as CSSProperties}><div className="breadcrumb"><Link href={`/${locale}/teams`}><ChevronLeft size={14}/>{words(locale,'全部车队','ALL TEAMS')}</Link><span>/</span>{data.season}</div><div className="team-heading"><div className="team-heading-name"><div className="team-crest">{locale==='zh'?teamAbbreviation(id,locale):t.short}</div><div><span className="eyebrow">{baseName(t.base,locale)}</span><h1>{team.Constructor.name.toUpperCase()}</h1></div></div><span className="team-local-name">{teamName(id,locale)}</span></div><nav className="team-tabs">{[['overview',words(locale,'概览','OVERVIEW')],['upgrades',words(locale,'赛车升级','UPGRADES')],['news',words(locale,'新闻','NEWS')],['results',words(locale,'赛果','RESULTS')],['drivers',words(locale,'车手','DRIVERS')]].map(([key,label])=><Link key={key} className={tab===key?'active':''} href={`/${locale}/teams/${id}${key==='overview'?'':'/'+key}`}>{label}</Link>)}</nav>
++ return <section style={{'--team':t.color} as CSSProperties}><div className="breadcrumb"><Link href={`/${locale}/teams`}><ChevronLeft size={14}/>{words(locale,'全部车队','ALL TEAMS')}</Link><span>/</span>{data.season}</div><div className="team-heading"><div className="team-heading-name"><div className="team-crest">{locale==='zh'?teamAbbreviation(id,locale):t.short}</div><div><span className="eyebrow">{baseName(t.base,locale)}</span><h1>{team.Constructor.name.toUpperCase()}</h1></div></div><span className="team-local-name">{teamName(id,locale)}</span></div><nav className="team-tabs" aria-label={dictionary(locale).teamNavigation}>{[['overview',words(locale,'概览','OVERVIEW')],['upgrades',words(locale,'赛车升级','UPGRADES')],['news',words(locale,'新闻','NEWS')],['results',words(locale,'赛果','RESULTS')],['drivers',words(locale,'车手','DRIVERS')]].map(([key,label])=><Link key={key} className={tab===key?'active':''} aria-current={tab===key?'page':undefined} href={{pathname:`/${locale}/teams/${id}${key==='overview'?'':'/'+key}`,query}}>{label}</Link>)}</nav>
+  {tab==='news'?<PaddockNews locale={locale} teamId={id} query={query}/>:tab==='results'?<RaceResults data={data} locale={locale} teamId={id} query={query}/>:tab==='upgrades'?<><Title eyebrow={words(locale,'解读速度','ANATOMY OF SPEED')} title={words(locale,'赛车升级','CAR UPGRADES')} subtitle={words(locale,'赛车升级','Car upgrades')}/><UpgradeExplorerWithAI teamId={id} locale={locale} schedule={data.schedule} round={data.round}/></>:tab==='drivers'?<><Title eyebrow={words(locale,'速度背后的车手','THE PEOPLE BEHIND THE PACE')} title={words(locale,'驾驶舱内。','IN THE COCKPIT.')} subtitle={words(locale,`当前阵容 · 第 ${data.round} 站`,`Current lineup · R${data.round}`)}/><div className="driver-grid">{current.map(r=>{const d=data.drivers.find(x=>x.Driver.driverId===r.Driver.driverId);return d?<DriverCard key={r.Driver.driverId} d={d} data={data} locale={locale} teamId={id}/>:null;})}</div></>:<><section className="team-hero live-team-hero"><div className="team-hero-word">{locale==='zh'?teamAbbreviation(id,locale):t.short}</div><div className="team-hero-label"><span>{words(locale,'分秒之间，','THE PURSUIT')}<br/>{words(locale,'不断','OF EVERY')}<br/><em>{words(locale,'求索。','FRACTION.')}</em></span><p>{words(locale,'每一个细节，都有追问的价值。','Every detail deserves a closer look.')}</p></div><OfficialCar teamId={id} locale={locale} priority/><a className="art-label" href={official(id)?.sourceUrl} target="_blank" rel="noreferrer">{words(locale,'一级方程式','Formula 1')} · {words(locale,'官方赛车素材','Official car imagery')} ↗</a><span className="hero-index">{data.season} / 01</span></section><div className="team-statbar">{[[words(locale,'排名','POSITION'),team.position],[words(locale,'积分','POINTS'),team.points],[words(locale,'胜场','WINS'),team.wins],[words(locale,'冠军预测','FORECAST'),entry?number(entry.probability)+'%':'—']].map(([label,value])=><div key={label}><span>{label}</span><strong>{value}</strong></div>)}<Link href={`/${locale}/championship?type=constructors`}>{words(locale,'冠军预测','Championship forecast')}<ArrowUpRight size={18}/></Link></div><div className="team-summary">{[['upgrades',words(locale,'01 / 技术研发','01 / DEVELOPMENT'),words(locale,'赛车升级','CAR UPGRADES'),words(locale,'逐站追踪国际汽联申报与部件改动','FIA submissions and component changes by race')],['news',words(locale,'02 / 围场动态','02 / PADDOCK'),words(locale,'围场新闻','PADDOCK NEWS'),words(locale,'车手、研发、阵容与车队动态','Drivers, development, lineups and team stories')],['drivers',words(locale,'03 / 驾驶舱内','03 / IN THE COCKPIT'),words(locale,'车手阵容','THE DRIVERS'),current.map(r=>driverName(r.Driver)).join(' / ')]].map(([route,eyebrow,title,detail])=><Link key={route} href={`/${locale}/teams/${id}/${route}`}><span>{eyebrow}</span><h2>{title}</h2><p>{detail}</p><ArrowUpRight/></Link>)}</div></>}
+  </section>;
+ }
+--- before/src/components/live/live.css
++++ after/src/components/live/live.css
+@@ -13,7 +13,7 @@
+ .real-driver-card .driver-art h2{font:500 42px/1 Barlow,Arial,sans-serif;margin:12px 0 0;position:relative}
+ .real-driver-card .driver-art h2 strong{font:800 64px/.95 Barlow,Arial,sans-serif;overflow-wrap:anywhere}
+ .real-driver-card .driver-art>div{z-index:2;text-shadow:0 2px 20px #031418}
+-.real-driver-card .driver-art:after{content:'';position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#071b24e8);pointer-events:none}
++.real-driver-card .driver-art:after{content:'';position:absolute;inset:35% 0 0;width:auto;height:auto;transform:none;background:linear-gradient(transparent,#071b24e8);pointer-events:none}
+ .driver-portrait{position:absolute;height:100%;width:100%;inset:0;object-fit:contain;object-position:center bottom}
+ .driver-table-name{display:inline-flex;align-items:center;gap:12px}
+ .portrait-avatar{width:34px;height:34px;object-fit:cover;object-position:center 15%;border-radius:50%;background:#17323a;flex:none}
+@@ -91,3 +91,15 @@
+ .site-header[data-mode="real"] .main-nav.open{position:absolute;display:flex;flex-wrap:wrap;left:0;right:0;top:100%;margin:0;background:#10262d;border-bottom:1px solid var(--line);padding:14px 22px;gap:4px 20px;justify-content:flex-start}
+ .site-header[data-mode="real"] .main-nav.open a{min-height:44px;font-size:12px}
+ }
++
++/* Preserve the poster composition while keeping its links readable and reachable. */
++.real-driver-card .driver-art:focus-visible{outline-offset:-3px}
++.real-driver-card .driver-art>svg{z-index:3}
++.real-driver-card .driver-link{padding:0 20px;flex-wrap:wrap;gap:0 12px}
++.real-driver-card .driver-link>a{display:inline-flex;align-items:center;min-height:44px;font-size:12px}
++.real-driver-card .driver-link>a:last-child{font-size:11px}
++.real-driver-card .driver-stats span{font-size:11px;letter-spacing:.03em}
++.real-driver-card .driver-stats>div{min-width:0}
++.real-driver-card:focus-within{border-color:var(--team)}
++@media(hover:hover) and (pointer:fine){.real-driver-card .driver-art:hover>div,.real-driver-card .driver-link>a:hover{color:var(--teal)}}
++@media(max-width:600px){.real-driver-card .driver-stats{padding:16px 20px;gap:12px}.real-driver-card .driver-stats span{font-size:10px;letter-spacing:0}}
+--- before/src/app/globals.css
++++ after/src/app/globals.css
+@@ -54,3 +54,10 @@
+ .car-shadow{left:3%;right:0;bottom:13%;height:11%;background:radial-gradient(ellipse,#010909da,transparent 72%);filter:blur(7px);border-radius:0}
+ @media(max-width:800px){.upgrade-filters{gap:18px}.select-control{min-width:112px}.upgrade-filters .filter-label:nth-child(2) .select-control{min-width:180px}}
+ @media(max-width:600px){.upgrade-filters{display:grid;grid-template-columns:85px minmax(0,1.6fr) minmax(76px,1fr);gap:10px}.upgrade-filters .filter-label{min-width:0;gap:6px;width:100%;align-items:center}.filter-label>span:first-child{font-size:10px;line-height:1.4}.upgrade-filters .select-control,.upgrade-filters .filter-label:nth-child(2) .select-control{width:100%;min-width:0}.upgrade-filters .select-control select{height:44px;min-height:44px;line-height:normal;padding:0 22px;font-size:10px}.select-control>svg{right:8px;width:12px}.header-tools>.demo-label{font-size:7px;letter-spacing:.3px;gap:4px}.header-tools{gap:6px}.header-tools .demo-label i{width:3px;height:3px}.intro-header .header-tools{gap:5px}.intro-header .brand{font-size:19px}.intro-header .brand small{font-size:6px;letter-spacing:2px}.intro-header .brand-mark{width:26px}.intro-header .locale-switch a{min-width:24px}}
++
++/* Native disclosure navigation: comfortable targets and an unclipped current-page cue. */
++.site-header .icon-button{min-width:44px}
++.locale-switch a{min-width:44px}
++.main-nav a.active{color:var(--teal)}
++@media(max-width:1100px){.main-nav.open a.active:after{height:2px;bottom:4px}.main-nav.open{max-height:calc(100dvh - 70px);overflow-y:auto}}
++@media(max-width:600px){.site-header{gap:8px}.header-tools{gap:3px}.locale-switch a{min-width:36px}.site-header .menu-toggle{width:44px}.team-tabs a{min-height:44px}}
+--- before/src/app/[locale]/[[...path]]/page.tsx
++++ after/src/app/[locale]/[[...path]]/page.tsx
+@@ -1,8 +1,9 @@
+-import {teamName} from '@/lib/live/locale';
++import {teamName,localizedSnapshot} from '@/lib/live/locale';
++import {driverName} from '@/lib/live/types';
+ import {Suspense} from 'react';
+ import RealPages from '@/components/live/RealPages';
+ import '@/components/live/live.css';
+-import {isRealMode} from '@/lib/live/repository';
++import {isRealMode,getLiveSnapshot} from '@/lib/live/repository';
+ import {notFound} from 'next/navigation';
+ import type {Metadata} from 'next';
+ import type {Locale} from '@/lib/domain';
+@@ -12,7 +13,17 @@
+ import Intro from '@/components/Intro';
+ import {Home,TeamShell,TeamOverview,TeamUpgrades,News,Article,Drivers,DriverProfile,Standings,Championship,Rules,Methodology,type Query} from '@/components/Pages';
+ interface Props{params:Promise<{locale:Locale;path?:string[]}>;searchParams:Promise<Query>}
+-export async function generateMetadata({params}:Props):Promise<Metadata>{const {locale,path=[]}=await params;const t=dictionary(locale==='en'?'en':'zh');const labels:Record<string,string>={home:t.home,teams:t.teams,news:t.news,results:locale==='zh'?'比赛赛果':'Race results',drivers:t.drivers,standings:t.standings,championship:t.championship,rules:t.rules,methodology:t.methodology};return {title:{absolute:(path.length?`${path[1]&&path[0]==='teams'?teamName(path[1],locale,getTeam(path[1])?.name??t.teams):labels[path[0]]??(locale==='zh'?'围场智析':'PITWALL')} · ${isRealMode()?'2026':(locale==='zh'?'演示':'DEMO')}`:(locale==='zh'?'驶入围场故事':'Race into the story'))+` · ${locale==='zh'?'围场智析':'PITWALL'}`},description:locale==='zh'?'围场新闻、各站升级分析、真实赛果与赛季冠军预测。':'Paddock news, race-by-race upgrade analysis, race results and championship forecasts.'};}
++export async function generateMetadata({params}:Props):Promise<Metadata>{
++ const {locale:requested,path=[]}=await params;const locale=requested==='en'?'en':'zh';const t=dictionary(locale);const real=isRealMode();
++ const labels:Record<string,string>={home:t.home,teams:t.teams,overview:t.overview,upgrades:t.upgrades,news:t.news,results:t.results,drivers:t.drivers,standings:t.standings,championship:t.championship,rules:t.rules,methodology:t.methodology};
++ let title=labels[path[0]]??(locale==='zh'?'围场智析':'PITWALL');
++ if(path[0]==='teams'&&path[1])title=`${teamName(path[1],locale,getTeam(path[1])?.name??t.teams)} · ${labels[path[2]??'overview']??t.teams}`;
++ if(path[0]==='drivers'&&path[1]){
++  if(real){const result=await getLiveSnapshot();const driver=result&&localizedSnapshot(result.snapshot,locale).data.drivers.find(d=>d.Driver.driverId===path[1]);if(driver)title=driverName(driver.Driver);}
++  else title=getDriver(path[1])?.name??t.drivers;
++ }
++ return {title:{absolute:(path.length?`${title} · ${real?'2026':(locale==='zh'?'演示':'DEMO')}`:(locale==='zh'?'驶入围场故事':'Race into the story'))+` · ${locale==='zh'?'围场智析':'PITWALL'}`},description:locale==='zh'?'围场新闻、各站升级分析、真实赛果与赛季冠军预测。':'Paddock news, race-by-race upgrade analysis, race results and championship forecasts.'};
++}
+ export default async function Page({params,searchParams}:Props){const {locale,path=[]}=await params;const query=await searchParams;if(locale!=='zh'&&locale!=='en')notFound();const t=dictionary(locale);if(isRealMode())return <><a className="skip-content" href="#main-content">{locale==='zh'?'跳至内容':'Skip to content'}</a><Suspense><Header mode="real"/></Suspense><div id="main-content" tabIndex={-1}><Suspense><RealPages locale={locale} path={path} query={query}/></Suspense></div><Footer mode="real"/></>;if(!path.length)return <Suspense fallback={<a href={`/${locale}/home`}>{t.enter}</a>}><Intro/></Suspense>;let content:React.ReactNode;
+ if((path[0]==='home'||path[0]==='teams')&&path.length===1)content=<Home locale={locale}/>;
+ else if(path[0]==='teams'&&path[1]){const team=getTeam(path[1]);if(!team||path.length>3)notFound();const tab=path[2]??'overview';const child=tab==='overview'?<TeamOverview team={team} locale={locale}/>:tab==='upgrades'?<TeamUpgrades team={team} locale={locale}/>:tab==='news'?<News team={team} locale={locale} query={query}/>:tab==='drivers'?<Drivers team={team} locale={locale}/>:null;if(!child)notFound();content=<TeamShell team={team} locale={locale} tab={tab}>{child}</TeamShell>;}
+--- before/messages/zh.json
++++ after/messages/zh.json
+@@ -1,4 +1,7 @@
+ {
++  "navigation": "主导航",
++  "menu": "菜单",
++  "teamNavigation": "车队导航",
+   "home": "围场首页",
+   "teams": "全部车队",
+   "standings": "积分榜",
+--- before/messages/en.json
++++ after/messages/en.json
+@@ -1,4 +1,7 @@
+ {
++  "navigation": "Primary navigation",
++  "menu": "Menu",
++  "teamNavigation": "Team navigation",
+   "home": "Home",
+   "teams": "Teams",
+   "standings": "Standings",
+--- before/playwright.config.ts
++++ after/playwright.config.ts
+@@ -1,2 +1,2 @@
+ import {defineConfig} from '@playwright/test';
+-export default defineConfig({testDir:'./tests',testMatch:process.env.DATA_MODE==='demo'?'pitwall.spec.ts':'real.spec.ts',timeout:60000,expect:{timeout:12000},fullyParallel:false,workers:1,reporter:[['list'],['html',{open:'never'}]],use:{baseURL:'http://127.0.0.1:3000',viewport:{width:1440,height:900},headless:true,launchOptions:{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE},trace:'retain-on-failure'},webServer:{command:'node node_modules/next/dist/bin/next dev --hostname 127.0.0.1 --port 3000',url:'http://127.0.0.1:3000/zh/home',reuseExistingServer:true,timeout:120000}});
++export default defineConfig({testDir:'./tests',testMatch:process.env.DATA_MODE==='demo'?'pitwall.spec.ts':['real.spec.ts','ui-audit.spec.ts'],timeout:60000,expect:{timeout:12000},fullyParallel:false,workers:1,reporter:[['list'],['html',{open:'never'}]],use:{baseURL:'http://127.0.0.1:3000',viewport:{width:1440,height:900},headless:true,launchOptions:{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE},trace:'retain-on-failure'},webServer:{command:'node node_modules/next/dist/bin/next dev --hostname 127.0.0.1 --port 3000',url:'http://127.0.0.1:3000/zh/home',reuseExistingServer:true,timeout:120000}});
+--- /dev/null
++++ after/tests/ui-audit.spec.ts
+@@ -0,0 +1,70 @@
++import {test,expect} from '@playwright/test';
++
++test('mobile navigation supports keyboard entry, Escape, outside dismissal and language changes',async({page})=>{
++ await page.setViewportSize({width:390,height:844});
++ await page.goto('/zh/teams/mercedes/drivers');
++ const menu=page.getByRole('button',{name:'菜单',exact:true});
++ await menu.focus();await page.keyboard.press('Enter');
++ const nav=page.getByRole('navigation',{name:'主导航',exact:true});
++ await expect(nav.getByRole('link',{name:'围场首页',exact:true})).toBeFocused();
++ await page.keyboard.press('Escape');await expect(menu).toHaveAttribute('aria-expanded','false');await expect(menu).toBeFocused();await expect(nav).toBeHidden();
++ await menu.click();await page.getByRole('heading',{name:'驾驶舱内。'}).click();await expect(menu).toHaveAttribute('aria-expanded','false');
++ await menu.click();await page.getByRole('link',{name:'切换到英文',exact:true}).click();
++ await expect(page).toHaveURL(/\/en\/teams\/mercedes\/drivers$/);await expect(page.getByRole('button',{name:'Menu',exact:true})).toHaveAttribute('aria-expanded','false');
++ await page.getByRole('button',{name:'Menu',exact:true}).click();
++ await page.getByRole('navigation',{name:'Primary navigation',exact:true}).getByRole('link',{name:'Teams',exact:true}).click();
++ await expect(page).toHaveURL(/\/en\/teams$/);await expect(page.locator('.team-strip')).toHaveCount(11);
++ await page.goBack();await expect(page.getByRole('heading',{name:'IN THE COCKPIT.'})).toBeVisible();
++});
++
++test('team tabs, contextual upgrades and locale preserve filters through history and refresh',async({page})=>{
++ await page.goto('/zh/teams/mercedes/upgrades?race=17&part=frontWing');
++ const tabs=page.getByRole('navigation',{name:'车队导航',exact:true});
++ await expect(tabs.getByRole('link',{name:'赛车升级',exact:true})).toHaveAttribute('aria-current','page');
++ await tabs.getByRole('link',{name:'车手',exact:true}).click();
++ await expect(page).toHaveURL(/\/mercedes\/drivers\?race=17&part=frontWing/);
++ await expect(page.getByRole('navigation',{name:'主导航',exact:true}).getByRole('link',{name:'全部车队',exact:true})).toHaveAttribute('aria-current','location');
++ await page.getByRole('navigation',{name:'主导航',exact:true}).getByRole('link',{name:'赛车升级',exact:true}).click();
++ await expect(page).toHaveURL(/\/mercedes\/upgrades\?race=17&part=frontWing/);
++ await expect(page.getByLabel('分站',{exact:true})).toHaveValue('17');await expect(page.locator('.verified-upgrade')).toHaveCount(2);
++ await page.getByRole('link',{name:'切换到英文',exact:true}).click();
++ await expect(page).toHaveURL(/\/en\/teams\/mercedes\/upgrades\?race=17&part=frontWing/);
++ await page.reload();await expect(page.getByLabel('Race',{exact:true})).toHaveValue('17');
++ await page.goBack();await expect(page).toHaveURL(/\/zh\/teams\/mercedes\/upgrades/);
++ await page.goForward();await expect(page.locator('.upgrade-reading')).toContainText('Declared purpose');
++});
++
++test('document titles identify team section and actual driver in both languages',async({page})=>{
++ for(const [locale,team,driver] of [['zh','梅赛德斯','拉塞尔'],['en','Mercedes','George Russell']]){
++  await page.goto(`/${locale}/teams/mercedes/drivers`);await expect(page).toHaveTitle(new RegExp(`${team}.*${locale==='zh'?'当前车手':'Drivers'}`));
++  await page.locator('.driver-art').filter({has:page.getByRole('heading',{name:locale==='zh'?'拉塞尔':'George Russell'})}).click();
++  await expect(page).toHaveURL(new RegExp(`/${locale}/drivers/russell$`));await expect(page).toHaveTitle(new RegExp(driver));
++  await page.locator('.back-link').click();await expect(page.locator('.driver-grid .driver-card')).toHaveCount(2);
++ }
++});
++
++test('poster links have visible keyboard focus and comfortable source targets without changing statistics',async({page})=>{
++ await page.setViewportSize({width:390,height:844});await page.goto('/zh/teams/mercedes/drivers');
++ const poster=page.locator('.driver-art').first();await poster.focus();
++ await expect(poster).toBeFocused();
++ expect(await poster.evaluate(el=>getComputedStyle(el).outlineStyle)).toBe('solid');
++ expect(await poster.evaluate(el=>getComputedStyle(el).outlineOffset)).toBe('-3px');
++ for(const link of await page.locator('.driver-link a').all())expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);
++ const stats=await page.locator('.driver-stats').allTextContents();
++ await page.getByRole('link',{name:'切换到英文',exact:true}).click();
++ expect((await page.locator('.driver-stats').allTextContents()).map(t=>t.match(/\d+/g))).toEqual(stats.map(t=>t.match(/\d+/g)));
++ await page.emulateMedia({reducedMotion:'reduce'});expect(await poster.evaluate(el=>getComputedStyle(el).animationName)).toBe('none');
++});
++
++test('representative team and driver pages fit desktop tablet and mobile with loaded portraits',async({page})=>{
++ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
++ for(const width of [1440,768,390]){
++  await page.setViewportSize({width,height:width===390?844:900});
++  for(const path of ['/zh/teams/mercedes/drivers','/en/teams/ferrari/drivers','/en/drivers/antonelli','/zh/drivers/tsunoda']){
++   await page.goto(path);await expect(page.locator('main')).toBeVisible();
++   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
++   for(const portrait of await page.locator('.driver-portrait').all())await expect.poll(()=>portrait.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
++  }
++ }
++ expect(errors).toEqual([]);
++});
+--- /dev/null
++++ after/scripts/ui-audit-capture.mjs
+@@ -0,0 +1,35 @@
++import {chromium} from '@playwright/test';
++import {existsSync} from 'node:fs';
++import {mkdir,writeFile} from 'node:fs/promises';
++const phase=process.argv[2]??'after';
++if(!['before','after'].includes(phase))throw new Error('Expected before or after');
++const root=`artifacts/ui-audit/2026-10-15-mercedes/${phase}`;
++if(phase==='before'&&existsSync(`${root}/browser-log.json`))throw new Error('The before baseline already exists; preserve it for comparison.');
++await mkdir(root,{recursive:true});
++const browser=await chromium.launch({executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE});
++const page=await browser.newPage();
++const logs={console:[],pageErrors:[],failedRequests:[],httpErrors:[],pages:[],interactions:[]};
++page.on('console',m=>{if(m.type()==='error')logs.console.push(m.text());});
++page.on('pageerror',e=>logs.pageErrors.push(e.message));
++page.on('requestfailed',r=>logs.failedRequests.push({url:r.url(),error:r.failure()?.errorText}));
++page.on('response',r=>{if(r.status()>=400)logs.httpErrors.push({url:r.url(),status:r.status()});});
++async function capture(route,name,width,height,full=true){
++ await page.setViewportSize({width,height});await page.goto(`http://127.0.0.1:3000${route}`);
++ await page.locator('main').waitFor();await page.evaluate(()=>document.fonts.ready);
++ await page.locator('img').evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode().catch(()=>{})));});
++ await page.screenshot({path:`${root}/${name}.png`});
++ if(full)await page.screenshot({path:`${root}/${name}-full.png`,fullPage:true});
++ logs.pages.push({route,width,height,title:await page.title(),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),activeNav:await page.locator('.main-nav .active').allTextContents(),text:await page.locator('main').innerText()});
++}
++for(const [name,w,h] of [['desktop',1440,900],['mobile',390,844],['tablet',768,900]])await capture('/zh/teams/mercedes/drivers',name,w,h);
++await capture('/en/teams/mercedes/drivers','en-mobile',390,844);
++await page.getByRole('button',{name:'Menu',exact:true}).click();await page.screenshot({path:`${root}/mobile-menu.png`});
++await page.keyboard.press('Escape');logs.interactions.push({action:'Escape menu',expanded:await page.getByRole('button',{name:'Menu',exact:true}).getAttribute('aria-expanded')});
++await capture('/zh/drivers/russell','driver-profile',1440,900);
++await capture('/zh/teams/mercedes','team-overview',1440,900,false);
++await capture('/zh/teams/mercedes/upgrades?race=17&part=frontWing','upgrades',1440,900,false);
++await capture('/zh/championship','ai',390,844,false);
++await page.locator('.workers-insight').scrollIntoViewIfNeeded();await page.screenshot({path:`${root}/ai-commentary.png`});
++await writeFile(`${root}/browser-log.json`,JSON.stringify(logs,null,2));
++console.log(JSON.stringify({pages:logs.pages.map(r=>({route:r.route,width:r.width,height:r.height,title:r.title,overflow:r.overflow,activeNav:r.activeNav})),errors:logs.console,requests:logs.failedRequests,interactions:logs.interactions},null,2));
++await browser.close();

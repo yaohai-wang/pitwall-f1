@@ -1,0 +1,14 @@
+{
+  "$schema":"node_modules/wrangler/config-schema.json",
+  "name":"pitwall-f1",
+  "account_id":"f5c941e8407c2fb31aef20b32bcbc0f2",
+  "main":"./worker.ts",
+  "compatibility_date":"2026-05-15",
+  "compatibility_flags":["nodejs_compat"],
+  "workers_dev":true,
+  "preview_urls":false,
+  "vars":{"DATA_MODE":"real","ASSISTANT_ENABLED":"false","ASSISTANT_ORIGIN":"https://f1.youkai-ou.com","CLOUDFLARE_WORKERS_FREE_CONFIRMED":"true"},
+  "d1_databases":[{"binding":"DB","database_name":"pitwall-f1-data","database_id":"00000000-0000-4000-8000-000000000000","migrations_dir":"./drizzle"}],
+  "triggers":{"crons":[]},
+  "observability":{"enabled":true,"head_sampling_rate":0.1}
+}

@@ -1,0 +1,469 @@
+{
+  "mclaren": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9South/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Qualifying/2268737809.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9South/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Qualifying/2268737809.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/mclaren",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:50.833Z",
+    "anchors": {
+      "frontWing": {
+        "x": 37,
+        "y": 81
+      },
+      "floor": {
+        "x": 69,
+        "y": 60
+      },
+      "sidepod": {
+        "x": 69,
+        "y": 50
+      },
+      "rearWing": {
+        "x": 75,
+        "y": 37
+      },
+      "suspension": {
+        "x": 46,
+        "y": 53
+      },
+      "cooling": {
+        "x": 56,
+        "y": 62
+      },
+      "bodywork": {
+        "x": 66,
+        "y": 39
+      },
+      "frontBrake": {
+        "x": 51,
+        "y": 57
+      }
+    }
+  },
+  "ferrari": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_fit,w_3200,h_1800/q_auto/v1740000001/fom-website/2026/China/GettyImages-2266398499.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9North/c_fit,w_3200,h_1800/q_auto/v1740000001/fom-website/2026/China/GettyImages-2266398499.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/ferrari",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:51.517Z",
+    "anchors": {
+      "frontWing": {
+        "x": 27,
+        "y": 72
+      },
+      "floor": {
+        "x": 13,
+        "y": 64
+      },
+      "sidepod": {
+        "x": 17,
+        "y": 50
+      },
+      "rearWing": {
+        "x": 30,
+        "y": 33
+      },
+      "suspension": {
+        "x": 35,
+        "y": 57
+      },
+      "cooling": {
+        "x": 40,
+        "y": 61
+      },
+      "bodywork": {
+        "x": 29,
+        "y": 40
+      },
+      "halo": {
+        "x": 28,
+        "y": 43
+      }
+    }
+  },
+  "audi": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/Formula_1_Testing_in_Bahrain___Day_1/2262310040.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9North/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/Formula_1_Testing_in_Bahrain___Day_1/2262310040.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/audi",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:52.297Z",
+    "anchors": {
+      "frontWing": {
+        "x": 68,
+        "y": 65
+      },
+      "floor": {
+        "x": 27,
+        "y": 63
+      },
+      "sidepod": {
+        "x": 28,
+        "y": 49
+      },
+      "rearWing": {
+        "x": 28,
+        "y": 20
+      },
+      "suspension": {
+        "x": 55,
+        "y": 44
+      },
+      "cooling": {
+        "x": 44,
+        "y": 51
+      },
+      "bodywork": {
+        "x": 47,
+        "y": 25
+      },
+      "nose": {
+        "x": 69,
+        "y": 51
+      }
+    }
+  },
+  "cadillac": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/Formula_1_Testing_in_Bahrain___Day_3/2262604512.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/Formula_1_Testing_in_Bahrain___Day_3/2262604512.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/cadillac",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:52.833Z",
+    "anchors": {
+      "frontWing": {
+        "x": 65,
+        "y": 85
+      },
+      "floor": {
+        "x": 24,
+        "y": 67
+      },
+      "sidepod": {
+        "x": 25,
+        "y": 44
+      },
+      "rearWing": {
+        "x": 31,
+        "y": 21
+      },
+      "suspension": {
+        "x": 59,
+        "y": 61
+      },
+      "cooling": {
+        "x": 40,
+        "y": 65
+      },
+      "bodywork": {
+        "x": 48,
+        "y": 35
+      },
+      "mirror": {
+        "x": 67,
+        "y": 43
+      },
+      "diffuser": {
+        "x": 14,
+        "y": 64,
+        "occluded": true
+      }
+    }
+  },
+  "racing-bulls": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9South/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_China___Sprint__Qualifying/2266421433.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9South/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_China___Sprint__Qualifying/2266421433.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/racing-bulls",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:53.356Z",
+    "anchors": {
+      "frontWing": {
+        "x": 74,
+        "y": 86
+      },
+      "floor": {
+        "x": 34,
+        "y": 88
+      },
+      "sidepod": {
+        "x": 33,
+        "y": 71
+      },
+      "rearWing": {
+        "x": 31,
+        "y": 50
+      },
+      "suspension": {
+        "x": 62,
+        "y": 67
+      },
+      "cooling": {
+        "x": 50,
+        "y": 77
+      },
+      "bodywork": {
+        "x": 52,
+        "y": 55
+      },
+      "rearBrake": {
+        "x": 26,
+        "y": 74
+      }
+    }
+  },
+  "red-bull": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Qualifying/2268728198.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Qualifying/2268728198.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:53.883Z",
+    "anchors": {
+      "frontWing": {
+        "x": 42,
+        "y": 80
+      },
+      "floor": {
+        "x": 73,
+        "y": 70
+      },
+      "sidepod": {
+        "x": 77,
+        "y": 50
+      },
+      "rearWing": {
+        "x": 62,
+        "y": 22
+      },
+      "suspension": {
+        "x": 41,
+        "y": 62
+      },
+      "cooling": {
+        "x": 62,
+        "y": 61
+      },
+      "bodywork": {
+        "x": 50,
+        "y": 34
+      },
+      "rearBrake": {
+        "x": 81,
+        "y": 53
+      }
+    }
+  },
+  "aston-martin": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Qualifying/2268728398.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Qualifying/2268728398.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/aston-martin",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:54.437Z",
+    "anchors": {
+      "frontWing": {
+        "x": 47,
+        "y": 84
+      },
+      "floor": {
+        "x": 77,
+        "y": 71
+      },
+      "sidepod": {
+        "x": 64,
+        "y": 48
+      },
+      "rearWing": {
+        "x": 60,
+        "y": 22
+      },
+      "suspension": {
+        "x": 40,
+        "y": 59
+      },
+      "cooling": {
+        "x": 28,
+        "y": 62
+      },
+      "bodywork": {
+        "x": 52,
+        "y": 33
+      }
+    }
+  },
+  "mercedes": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Practice/2268554779.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan___Practice/2268554779.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/mercedes",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:54.848Z",
+    "anchors": {
+      "frontWing": {
+        "x": 58,
+        "y": 56
+      },
+      "floor": {
+        "x": 23,
+        "y": 53
+      },
+      "sidepod": {
+        "x": 32,
+        "y": 33
+      },
+      "rearWing": {
+        "x": 29,
+        "y": 17
+      },
+      "suspension": {
+        "x": 44,
+        "y": 39
+      },
+      "cooling": {
+        "x": 35,
+        "y": 50
+      },
+      "bodywork": {
+        "x": 43,
+        "y": 22
+      },
+      "frontWingEndplate": {
+        "x": 84,
+        "y": 49
+      }
+    }
+  },
+  "williams": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan/2268874944.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan/2268874944.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/williams",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:55.667Z",
+    "anchors": {
+      "frontWing": {
+        "x": 55,
+        "y": 86
+      },
+      "floor": {
+        "x": 27,
+        "y": 66
+      },
+      "sidepod": {
+        "x": 36,
+        "y": 44
+      },
+      "rearWing": {
+        "x": 39,
+        "y": 10
+      },
+      "suspension": {
+        "x": 43,
+        "y": 59
+      },
+      "cooling": {
+        "x": 35,
+        "y": 65
+      },
+      "bodywork": {
+        "x": 47,
+        "y": 32
+      }
+    }
+  },
+  "haas": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan/2268876176.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Japan/2268876176.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/haas",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:56.150Z",
+    "anchors": {
+      "frontWing": {
+        "x": 65,
+        "y": 83
+      },
+      "floor": {
+        "x": 23,
+        "y": 66
+      },
+      "sidepod": {
+        "x": 38,
+        "y": 42
+      },
+      "rearWing": {
+        "x": 37,
+        "y": 12
+      },
+      "suspension": {
+        "x": 46,
+        "y": 52
+      },
+      "cooling": {
+        "x": 38,
+        "y": 58
+      },
+      "bodywork": {
+        "x": 49,
+        "y": 26
+      },
+      "rearImpact": {
+        "x": 18,
+        "y": 49,
+        "occluded": true
+      }
+    }
+  },
+  "alpine": {
+    "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Australia/2265359570.webp",
+    "originalUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_3200,h_1800/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Australia/2265359570.webp",
+    "sourceUrl": "https://www.formula1.com/en/teams/alpine",
+    "season": 2026,
+    "width": 3200,
+    "height": 1800,
+    "checkedAt": "2026-10-14T01:43:56.551Z",
+    "anchors": {
+      "frontWing": {
+        "x": 43,
+        "y": 77
+      },
+      "floor": {
+        "x": 88,
+        "y": 85
+      },
+      "sidepod": {
+        "x": 69,
+        "y": 45
+      },
+      "rearWing": {
+        "x": 85,
+        "y": 12
+      },
+      "suspension": {
+        "x": 63,
+        "y": 59
+      },
+      "cooling": {
+        "x": 74,
+        "y": 65
+      },
+      "bodywork": {
+        "x": 65,
+        "y": 27
+      }
+    }
+  }
+}

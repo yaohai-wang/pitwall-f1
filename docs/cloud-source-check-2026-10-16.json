@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-10-16T05:41:51.342Z",
+  "report": [
+    {
+      "job": "news",
+      "ok": true,
+      "elapsedMs": 4940,
+      "newsStatus": "ready",
+      "budgetUnchanged": true
+    },
+    {
+      "job": "races",
+      "ok": true,
+      "elapsedMs": 16441,
+      "raceHashChanged": false,
+      "budgetUnchanged": true
+    },
+    {
+      "job": "upgrades",
+      "ok": true,
+      "elapsedMs": 57432,
+      "upgradeErrors": 0,
+      "budgetUnchanged": true
+    }
+  ],
+  "aiCalls": 0
+}

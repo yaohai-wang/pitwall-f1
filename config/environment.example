@@ -1,0 +1,23 @@
+DATA_MODE=real
+F1_SEASON=2026
+# Copy to .env.local. Never put credentials in NEXT_PUBLIC_* variables.
+CLOUDFLARE_ACCOUNT_ID=
+CLOUDFLARE_API_TOKEN=
+# Set true only after confirming this account uses Workers Free (not Paid).
+CLOUDFLARE_WORKERS_FREE_CONFIRMED=false
+# Cloudflare credentials are retained for historical diagnostics only; no generation fallback.
+# All new generation uses gpt-6-luna; existing shared 8/day usage is preserved.
+
+# Public local page Q&A; disabled by default. Uses the same OpenAI credentials and 8/day budget.
+ASSISTANT_ENABLED=false
+# Optional local keyword retrieval over approved standings/news, no embedding API calls.
+ASSISTANT_SITE_ENABLED=false
+# Exact browser origin for CSRF checks; update for an alternative local port.
+ASSISTANT_ORIGIN=http://127.0.0.1:3000
+
+# OpenAI native web search; no Tavily key required.
+ASSISTANT_WEB_ENABLED=true
+OPENAI_API_KEY=
+# Set true only after the owner accepts separately billed API usage.
+OPENAI_BILLING_CONFIRMED=false
+# Model is pinned in src/lib/ai/config.mjs: gpt-6-luna.

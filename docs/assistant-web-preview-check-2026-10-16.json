@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-10-16T07:02:07.048Z",
+  "passed": true,
+  "checks": [
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "teams/mercedes",
+      "contextConfigured": true,
+      "webConfigured": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "teams/mercedes/upgrades?race=16&part=floor",
+      "contextConfigured": true,
+      "webConfigured": false
+    }
+  ],
+  "failures": [],
+  "modelBudgetUnchanged": true,
+  "liveWebSearchPerformed": false,
+  "finalBuildRestartCheck": {
+    "checkedAt": "2026-10-16T07:04:29.123Z",
+    "passed": true,
+    "failures": []
+  }
+}

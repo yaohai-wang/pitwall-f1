@@ -1,0 +1,35 @@
+import {chromium} from '@playwright/test';
+import {existsSync} from 'node:fs';
+import {mkdir,writeFile} from 'node:fs/promises';
+const phase=process.argv[2]??'after';
+if(!['before','after'].includes(phase))throw new Error('Expected before or after');
+const root=`artifacts/ui-audit/2026-10-15-mercedes/${phase}`;
+if(phase==='before'&&existsSync(`${root}/browser-log.json`))throw new Error('The before baseline already exists; preserve it for comparison.');
+await mkdir(root,{recursive:true});
+const browser=await chromium.launch({executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE});
+const page=await browser.newPage();
+const logs={console:[],pageErrors:[],failedRequests:[],httpErrors:[],pages:[],interactions:[]};
+page.on('console',m=>{if(m.type()==='error')logs.console.push(m.text());});
+page.on('pageerror',e=>logs.pageErrors.push(e.message));
+page.on('requestfailed',r=>logs.failedRequests.push({url:r.url(),error:r.failure()?.errorText}));
+page.on('response',r=>{if(r.status()>=400)logs.httpErrors.push({url:r.url(),status:r.status()});});
+async function capture(route,name,width,height,full=true){
+ await page.setViewportSize({width,height});await page.goto(`http://127.0.0.1:3000${route}`);
+ await page.locator('main').waitFor();await page.evaluate(()=>document.fonts.ready);
+ await page.locator('img').evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode().catch(()=>{})));});
+ await page.screenshot({path:`${root}/${name}.png`});
+ if(full)await page.screenshot({path:`${root}/${name}-full.png`,fullPage:true});
+ logs.pages.push({route,width,height,title:await page.title(),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),activeNav:await page.locator('.main-nav .active').allTextContents(),text:await page.locator('main').innerText()});
+}
+for(const [name,w,h] of [['desktop',1440,900],['mobile',390,844],['tablet',768,900]])await capture('/zh/teams/mercedes/drivers',name,w,h);
+await capture('/en/teams/mercedes/drivers','en-mobile',390,844);
+await page.getByRole('button',{name:'Menu',exact:true}).click();await page.screenshot({path:`${root}/mobile-menu.png`});
+await page.keyboard.press('Escape');logs.interactions.push({action:'Escape menu',expanded:await page.getByRole('button',{name:'Menu',exact:true}).getAttribute('aria-expanded')});
+await capture('/zh/drivers/russell','driver-profile',1440,900);
+await capture('/zh/teams/mercedes','team-overview',1440,900,false);
+await capture('/zh/teams/mercedes/upgrades?race=17&part=frontWing','upgrades',1440,900,false);
+await capture('/zh/championship','ai',390,844,false);
+await page.locator('.workers-insight').scrollIntoViewIfNeeded();await page.screenshot({path:`${root}/ai-commentary.png`});
+await writeFile(`${root}/browser-log.json`,JSON.stringify(logs,null,2));
+console.log(JSON.stringify({pages:logs.pages.map(r=>({route:r.route,width:r.width,height:r.height,title:r.title,overflow:r.overflow,activeNav:r.activeNav})),errors:logs.console,requests:logs.failedRequests,interactions:logs.interactions},null,2));
+await browser.close();

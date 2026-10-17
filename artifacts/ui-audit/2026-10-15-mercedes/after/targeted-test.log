@@ -1,0 +1,74 @@
+
+Running 5 tests using 1 worker
+
+(node:50910) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/ui-audit.spec.ts:3:5 › mobile navigation supports keyboard entry, Escape, outside dismissal and language changes (13.6s)
+  ✓  2 tests/ui-audit.spec.ts:20:5 › team tabs, contextual upgrades and locale preserve filters through history and refresh (23.7s)
+  ✓  3 tests/ui-audit.spec.ts:37:5 › document titles identify team section and actual driver in both languages (8.1s)
+  ✓  4 tests/ui-audit.spec.ts:46:5 › poster links have visible keyboard focus and comfortable source targets without changing statistics (4.7s)
+  ✘  5 tests/ui-audit.spec.ts:59:5 › representative team and driver pages fit desktop tablet and mobile with loaded portraits (1.2m)
+
+
+  1) tests/ui-audit.spec.ts:59:5 › representative team and driver pages fit desktop tablet and mobile with loaded portraits 
+
+    Test timeout of 60000ms exceeded.
+
+    Error: page.goto: Test timeout of 60000ms exceeded.
+    Call log:
+      - navigating to "http://127.0.0.1:3000/zh/teams/mercedes/drivers", waiting until "load"
+
+
+      62 |   await page.setViewportSize({width,height:width===390?844:900});
+      63 |   for(const path of ['/zh/teams/mercedes/drivers','/en/teams/ferrari/drivers','/en/drivers/antonelli','/zh/drivers/tsunoda']){
+    > 64 |    await page.goto(path);await expect(page.locator('main')).toBeVisible();
+         |               ^
+      65 |    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+      66 |    for(const portrait of await page.locator('.driver-portrait').all())await expect.poll(()=>portrait.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+      67 |   }
+        at /Users/youkaiou/Desktop/F1/tests/ui-audit.spec.ts:64:15
+
+    Error Context: artifacts/ui-audit/2026-10-15-mercedes/targeted-results/ui-audit-representative-te-7a11c-obile-with-loaded-portraits/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    artifacts/ui-audit/2026-10-15-mercedes/targeted-results/ui-audit-representative-te-7a11c-obile-with-loaded-portraits/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace artifacts/ui-audit/2026-10-15-mercedes/targeted-results/ui-audit-representative-te-7a11c-obile-with-loaded-portraits/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/ui-audit.spec.ts:59:5 › representative team and driver pages fit desktop tablet and mobile with loaded portraits 
+  4 passed (3.3m)
+───────
+
+  2) tests/ui-audit.spec.ts:20:5 › team tabs, contextual upgrades and locale preserve filters through history and refresh 
+
+    Test was interrupted.
+
+    Error: apiRequestContext._wrapApiCall: ENOENT: no such file or directory, copyfile '/Users/youkaiou/Desktop/F1/artifacts/ui-audit/2026-10-15-mercedes/targeted-results/.playwright-artifacts-1/traces/b1f5fdeb991d5e404bae-5bfa33e53846c9ef2a53-recording1.network' -> '/Users/youkaiou/Desktop/F1/artifacts/ui-audit/2026-10-15-mercedes/targeted-results/.playwright-artifacts-1/traces/b1f5fdeb991d5e404bae-5bfa33e53846c9ef2a53-recording1-pwnetcopy-1.network'
+
+    Error: browserContext._wrapApiCall: ENOENT: no such file or directory, open '/Users/youkaiou/Desktop/F1/artifacts/ui-audit/2026-10-15-mercedes/targeted-results/.playwright-artifacts-1/traces/b1f5fdeb991d5e404bae-5bfa33e53846c9ef2a53.network'
+
+    Error: page.goto: net::ERR_ABORTED at http://127.0.0.1:3000/zh/teams/mercedes/upgrades?race=17&part=frontWing
+    Call log:
+      - navigating to "http://127.0.0.1:3000/zh/teams/mercedes/upgrades?race=17&part=frontWing", waiting until "load"
+
+
+      19 |
+      20 | test('team tabs, contextual upgrades and locale preserve filters through history and refresh',async({page})=>{
+    > 21 |  await page.goto('/zh/teams/mercedes/upgrades?race=17&part=frontWing');
+         |             ^
+      22 |  const tabs=page.getByRole('navigation',{name:'车队导航',exact:true});
+      23 |  await expect(tabs.getByRole('link',{name:'赛车升级',exact:true})).toHaveAttribute('aria-current','page');
+      24 |  await tabs.getByRole('link',{name:'车手',exact:true}).click();
+        at /Users/youkaiou/Desktop/F1/tests/ui-audit.spec.ts:21:13
+
+    Error: ENOENT: no such file or directory, open '/Users/youkaiou/Desktop/F1/artifacts/ui-audit/2026-10-15-mercedes/targeted-results/.playwright-artifacts-1/18d42e69abc960fcd3c2fa58d125673d.zip'
+
+  1 failed
+    tests/ui-audit.spec.ts:3:5 › mobile navigation supports keyboard entry, Escape, outside dismissal and language changes 
+  1 interrupted
+    tests/ui-audit.spec.ts:20:5 › team tabs, contextual upgrades and locale preserve filters through history and refresh 
+  3 did not run

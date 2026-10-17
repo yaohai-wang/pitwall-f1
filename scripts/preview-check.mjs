@@ -1,0 +1,16 @@
+import {chromium} from '@playwright/test';
+const browser=await chromium.launch({headless:true,executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE});
+const page=await browser.newPage({viewport:{width:1440,height:900}});
+page.on('pageerror',e=>console.log('PAGE ERROR',e.message));
+await page.goto('http://127.0.0.1:3000/zh/home');
+await page.waitForLoadState('networkidle');
+await page.screenshot({path:'docs/screenshots/home-desktop.png',fullPage:true});
+await page.goto('http://127.0.0.1:3000/zh?replay=1');
+await page.locator('.intro-scene[data-state="ready"]').waitFor();
+await page.screenshot({path:'docs/screenshots/intro-ready.png'});
+await page.setViewportSize({width:390,height:844});
+await page.goto('http://127.0.0.1:3000/zh/home');
+await page.waitForLoadState('networkidle');
+await page.screenshot({path:'docs/screenshots/home-mobile.png',fullPage:true});
+console.log('Mobile width',await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,viewport:innerWidth})));
+await browser.close();

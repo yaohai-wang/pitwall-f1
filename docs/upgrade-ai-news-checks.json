@@ -1,0 +1,136 @@
+{
+  "checkedAt": "2026-10-14T12:20:01.895Z",
+  "results": [
+    {
+      "url": "/zh/news",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "url": "/zh/teams/ferrari/news",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "url": "/zh/results?round=17",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "url": "/en/teams/mclaren/upgrades?race=6&part=cooling",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "url": "/zh/teams/mclaren/upgrades?race=17&part=cooling",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "url": "/zh/news",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "url": "/zh/teams/ferrari/news",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "url": "/zh/results?round=17",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "url": "/en/teams/mclaren/upgrades?race=6&part=cooling",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "url": "/zh/teams/mclaren/upgrades?race=17&part=cooling",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "url": "/zh/news",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "url": "/zh/teams/ferrari/news",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "url": "/zh/results?round=17",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "url": "/en/teams/mclaren/upgrades?race=6&part=cooling",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "url": "/zh/teams/mclaren/upgrades?race=17&part=cooling",
+      "width": 390,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "newsTeamOptions": 12,
+  "sevenMarkerLayout": {
+    "labels": [
+      {
+        "text": "Brakes & cooling",
+        "x": 39,
+        "y": 626.921875,
+        "w": 72,
+        "h": 44
+      },
+      {
+        "text": "Suspension",
+        "x": 52.3046875,
+        "y": 778.125,
+        "w": 72.046875,
+        "h": 44
+      },
+      {
+        "text": "Front wing",
+        "x": 121.484375,
+        "y": 626.921875,
+        "w": 67.03125,
+        "h": 44
+      },
+      {
+        "text": "Bodywork",
+        "x": 162.7421875,
+        "y": 778.125,
+        "w": 64.515625,
+        "h": 44
+      },
+      {
+        "text": "Rear wing",
+        "x": 202.234375,
+        "y": 626.921875,
+        "w": 65.53125,
+        "h": 44
+      },
+      {
+        "text": "Sidepod",
+        "x": 272.640625,
+        "y": 778.125,
+        "w": 58.03125,
+        "h": 44
+      },
+      {
+        "text": "Floor",
+        "x": 292.2421875,
+        "y": 626.921875,
+        "w": 45.515625,
+        "h": 44
+      }
+    ],
+    "overlap": false
+  }
+}

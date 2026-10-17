@@ -1,0 +1,92 @@
+{
+  "pages": [
+    {
+      "route": "/zh/teams/mercedes/drivers",
+      "width": 1440,
+      "height": 900,
+      "title": "梅赛德斯 · 当前车手 · 2026 · 围场智析",
+      "overflow": false,
+      "activeNav": [
+        "全部车队"
+      ]
+    },
+    {
+      "route": "/zh/teams/mercedes/drivers",
+      "width": 390,
+      "height": 844,
+      "title": "梅赛德斯 · 当前车手 · 2026 · 围场智析",
+      "overflow": false,
+      "activeNav": [
+        "全部车队"
+      ]
+    },
+    {
+      "route": "/zh/teams/mercedes/drivers",
+      "width": 768,
+      "height": 900,
+      "title": "梅赛德斯 · 当前车手 · 2026 · 围场智析",
+      "overflow": false,
+      "activeNav": [
+        "全部车队"
+      ]
+    },
+    {
+      "route": "/en/teams/mercedes/drivers",
+      "width": 390,
+      "height": 844,
+      "title": "Mercedes · Drivers · 2026 · PITWALL",
+      "overflow": false,
+      "activeNav": [
+        "Teams"
+      ]
+    },
+    {
+      "route": "/zh/drivers/russell",
+      "width": 1440,
+      "height": 900,
+      "title": "拉塞尔 · 2026 · 围场智析",
+      "overflow": false,
+      "activeNav": [
+        "全部车队"
+      ]
+    },
+    {
+      "route": "/zh/teams/mercedes",
+      "width": 1440,
+      "height": 900,
+      "title": "梅赛德斯 · 车队概览 · 2026 · 围场智析",
+      "overflow": false,
+      "activeNav": [
+        "全部车队"
+      ]
+    },
+    {
+      "route": "/zh/teams/mercedes/upgrades?race=17&part=frontWing",
+      "width": 1440,
+      "height": 900,
+      "title": "梅赛德斯 · 赛车升级 · 2026 · 围场智析",
+      "overflow": false,
+      "activeNav": [
+        "赛车升级"
+      ]
+    },
+    {
+      "route": "/zh/championship",
+      "width": 390,
+      "height": 844,
+      "title": "世界冠军预测 · 2026 · 围场智析",
+      "overflow": false,
+      "activeNav": [
+        "世界冠军预测"
+      ]
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "interactions": [
+    {
+      "action": "Escape menu",
+      "expanded": "false"
+    }
+  ]
+}
