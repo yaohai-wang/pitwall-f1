@@ -82,3 +82,14 @@
 The checker follows [OpenAI Retrieve model](https://developers.openai.com/api/reference/resources/models/methods/retrieve), retrieved 2026-10-17: GET `/v1/models/{model}`. This checks account visibility, not successful Responses/web-search generation. `OPENAI_MODEL` selects the requested server model, default `gpt-6-luna`. Mock tests exercise gates and HTTP failure states without real network requests.
 
 填写 key 后需要重启本地生产服务，使新环境变量生效，再运行只读 `ai:check` 和已授权的一次真实页面问答验收。计费确认已经授予，不需要重新确认。
+
+
+## OpenAI Luna 真实接通 — 2026-10-17 日本时间 22:15
+
+用户明确授权代填其提供的密钥。仅修改本地 `.env.local`，保留其他配置，文件权限 0600 且被 Git 忽略。重启 3000 后，`pnpm ai:check` 返回 `model_available`，当前账户可访问 `gpt-6-luna`；计费确认保持 true。此记录取代前文未填写密钥时的接入状态。
+
+经真实浏览器页面（无 transport mock）分别发送本页、联网问题各一次，两次本地接口均返回 HTTP 200 / `supported`。本页结果为梅赛德斯第 1、578 分、11 胜，与快照对应字段一致，附 1 个积分来源。联网实际完成搜索，附 2 个梅赛德斯官网来源和 2 条正文引用；检索日期在折叠内，缺少发布日期时未猜测或替代。浏览器页面错误为 0。仅验证这两次返回，不能推广为所有问题的事实准确性或特定站点命中保证。
+
+实际消耗 2 次，2026-10-17 UTC 当日预算为 attempts=2、blocked=false，剩余 6 次；此前磁盘记录属于 2026-10-16，由既有逻辑正常换日，没有手动重置或重试。未更改 requestOpenAI、签名上下文、引用校验和预算规则。16 个客户端 JS 文件扫描未发现密钥。
+
+记录：[openai-live-2026-10-17.json](openai-live-2026-10-17.json)、[openai-local-config-check-2026-10-17.json](openai-local-config-check-2026-10-17.json)。真实截图：[本页桌面](../screenshots/ai-connected-2026-10-17/page_only-1440.png)、[本页手机](../screenshots/ai-connected-2026-10-17/page_only-390.png)、[联网桌面](../screenshots/ai-connected-2026-10-17/web-1440.png)、[联网手机](../screenshots/ai-connected-2026-10-17/web-390.png)。密钥不在记录或截图中。

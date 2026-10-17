@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-10-17T13:15:01.309Z",
+  "model": "gpt-6-luna",
+  "transport": "real browser → local signed API → OpenAI Responses",
+  "maxGenerationAttempts": 2,
+  "budgetBefore": {
+    "day": "2026-10-16",
+    "attempts": 8,
+    "blocked": false
+  },
+  "checks": [
+    {
+      "scope": "page_only",
+      "question": "本页梅赛德斯车队的积分、排名和胜场分别是多少？",
+      "httpStatus": 200,
+      "status": "supported",
+      "answer": "本页所示的 2026 赛季数据中，梅赛德斯排名第 1，积分 578 分，胜场 11 场。",
+      "sources": [
+        {
+          "id": "team-mercedes",
+          "title": "梅赛德斯",
+          "url": "https://api.jolpi.ca/ergast/f1/2026/constructorStandings/",
+          "dataAsOf": "2026-10-11T12:00:00Z"
+        }
+      ],
+      "citations": [],
+      "warnings": [
+        "参考已保存快照，不能确认实时状态。"
+      ],
+      "answerVisible": true,
+      "sourcesCollapsed": true,
+      "sourceLinks": [
+        "https://api.jolpi.ca/ergast/f1/2026/constructorStandings/"
+      ]
+    },
+    {
+      "scope": "web",
+      "question": "请查找 Formula 1 官网的梅赛德斯车队介绍，简述车队信息并引用官网来源。",
+      "httpStatus": 200,
+      "status": "supported",
+      "answer": "梅赛德斯车队官网介绍摘要：\n\n- **全称：** Mercedes-AMG PETRONAS Formula One Team，是梅赛德斯-AMG 的厂队，参加国际汽联世界一级方程式锦标赛。\n- **基地：** 英国布拉克利和布里克斯沃思；官网称车队由超过 1,000 名成员组成。\n- **车手：** 乔治·拉塞尔和安德烈亚·基米·安东内利。\n- **成绩概况：** 车队官网介绍，梅赛德斯曾在 2014—2020 年连续七年同时夺得车手与车队冠军，并于 2021 年取得第八个车队总冠军。([mercedesamgf1.com](https://www.mercedesamgf1.com/about?utm_source=openai))\n\n以上车手与基地信息依据官网当前页面；车队成绩为官网所述的历史纪录。([mercedesamgf1.com](https://www.mercedesamgf1.com/drivers?utm_source=openai))",
+      "sources": [
+        {
+          "id": "web-c2730698ef199fe2",
+          "title": "About Mercedes - Mercedes-AMG PETRONAS F1 Team",
+          "url": "https://www.mercedesamgf1.com/about?utm_source=openai",
+          "retrievedAt": "2026-10-17T13:15:15.496Z",
+          "dataAsOf": ""
+        },
+        {
+          "id": "web-eba82d966ea1841e",
+          "title": "Drivers - Mercedes-AMG PETRONAS F1 Team",
+          "url": "https://www.mercedesamgf1.com/drivers?utm_source=openai",
+          "retrievedAt": "2026-10-17T13:15:15.496Z",
+          "dataAsOf": ""
+        }
+      ],
+      "citations": [
+        {
+          "start": 246,
+          "end": 322,
+          "sourceId": "web-c2730698ef199fe2"
+        },
+        {
+          "start": 357,
+          "end": 435,
+          "sourceId": "web-eba82d966ea1841e"
+        }
+      ],
+      "search": {
+        "provider": "OpenAI",
+        "query": "请查找 Formula 1 官网的梅赛德斯车队介绍，简述车队信息并引用官网来源。",
+        "searchedAt": "2026-10-17T13:15:15.496Z"
+      },
+      "warnings": [
+        "依据本次公开网页检索生成。检索时间不代表报道时间；传闻、观点和预测请结合引用来源判断。"
+      ],
+      "answerVisible": true,
+      "sourcesCollapsed": true,
+      "sourceLinks": [
+        "https://www.mercedesamgf1.com/about?utm_source=openai",
+        "https://www.mercedesamgf1.com/drivers?utm_source=openai"
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "configured": true,
+  "webConfigured": true,
+  "attemptsUsed": 2,
+  "budgetAfter": {
+    "day": "2026-10-17",
+    "attempts": 2,
+    "blocked": false
+  }
+}

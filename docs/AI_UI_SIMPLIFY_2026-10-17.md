@@ -31,11 +31,26 @@
 
 ## OpenAI 接入状态
 
+### 首次界面验收（密钥写入前）
+
 本地检查结果：`OPENAI_API_KEY` **没有**；`pnpm ai:check` 返回 `missing_key`，`billingConfirmed: true`、`configured: false`、`networkCalls: 0`。模型配置保持 `gpt-6-luna` / Responses API。尚不能确认账户模型访问或真实回答可用，本轮真实生成调用为 **0**，没有重置或写入每日预算。
 
 已打开 [OpenAI 密钥管理页](https://platform.openai.com/api-keys)。聊天中披露的凭据未回显、未写入文件或提交；建议撤销后，由用户将新密钥填入 `.env.local`。填写后需重启 3000、运行 `pnpm ai:check`，再按本轮已授权范围验证本页与联网各一次，总计最多两次，不另行消耗额度。
 
 官方接口参考：[Luna 模型](https://developers.openai.com/api/docs/models/gpt-6-luna)、[API 快速开始](https://developers.openai.com/api/docs/quickstart)。官方文档与模拟流程检查不替代本账户的真实接入验收。
+
+### 后续真实接通 — 日本时间 22:15
+
+用户随后明确授权代填密钥。已仅写入被 Git 忽略的 `.env.local`（权限 `0600`），重启 3000；未将密钥写入源码、文档、截图或提交。只读 `pnpm ai:check` 返回 `model_available`、`keyPresent: true`、`billingConfirmed: true`、`configured: true`。
+
+实际通过浏览器发送两次，均为 HTTP 200 / `supported`：
+
+- **本页模式**：回答梅赛德斯第 1、578 分、11 胜，与保存快照一致；来源折叠中显示积分原始地址和数据时间。
+- **联网模式**：实际完成 OpenAI 原生搜索，返回梅赛德斯官网两处来源、两条正文引用；来源折叠包含检索时间，未提供发布日期时如实标注。此次命中了车队官网，并非问题字面指定的 Formula 1 官网，不能据此承诺检索总能严格命中特定站点。
+
+本轮实际使用 **2 次**，当日剩余 **6/8**，`blocked: false`。之前磁盘记录为上一 UTC 日的 8 次；新日由原有请求逻辑正常换日计数，没有手动清零、改写预算或自动重试。密钥配置后的真实联调记录优先于上方“首次界面验收”状态。
+
+浏览器脚本错误为 0；检查 16 个客户端脚本，密钥匹配数为 0。证据：[真实请求与来源](ai-assistant/openai-live-2026-10-17.json)、[本地配置检查](ai-assistant/openai-local-config-check-2026-10-17.json)、[本页截图](screenshots/ai-connected-2026-10-17/page_only-390.png)、[联网截图](screenshots/ai-connected-2026-10-17/web-390.png)。同目录保存了两种模式的 1440 和 390 宽度截图，共四张。
 
 ## 查看结果
 
