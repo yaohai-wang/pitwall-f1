@@ -3,6 +3,7 @@ import {Children,cloneElement,isValidElement,useEffect,useRef,type ReactNode} fr
 import {useLocale} from 'next-intl';
 import gsap from 'gsap';
 import './heading-polish.css';
+function headingText(children:ReactNode):string{return Children.toArray(children).map(child=>typeof child==='string'||typeof child==='number'?String(child):isValidElement<{children?:ReactNode}>(child)?child.type==='br'?' ':headingText(child.props.children):'').join('');}
 function words(children:ReactNode,locale:string):ReactNode{
  const segmenter=new Intl.Segmenter(locale,{granularity:'word'});
  return Children.map(children,child=>{
@@ -12,7 +13,7 @@ function words(children:ReactNode,locale:string):ReactNode{
  });
 }
 export default function RevealHeading({children,className}:{children:ReactNode;className?:string}){
- const locale=useLocale(),root=useRef<HTMLHeadingElement>(null);
+ const locale=useLocale(),root=useRef<HTMLHeadingElement>(null),text=headingText(children);
  useEffect(()=>{
   const node=root.current;if(!node)return;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -23,6 +24,6 @@ export default function RevealHeading({children,className}:{children:ReactNode;c
   const settle=()=>{if(disabled())animation?.progress(1);};
   reduced.addEventListener('change',settle);window.addEventListener('pitwall-motion',settle);window.addEventListener('storage',settle);
   return()=>{animation?.kill();gsap.set(targets,{clearProps:'opacity,filter,transform'});reduced.removeEventListener('change',settle);window.removeEventListener('pitwall-motion',settle);window.removeEventListener('storage',settle);};
- },[locale]);
- return <h1 ref={root} className={className}>{words(children,locale)}</h1>;
+ },[locale,text]);
+ return <h1 ref={root} className={className} aria-label={text}>{words(children,locale)}</h1>;
 }

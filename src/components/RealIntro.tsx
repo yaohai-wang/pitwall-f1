@@ -100,7 +100,7 @@ export default function RealIntro({winner,art=getIntroArt(2026),driverLabel,capt
   <div className="real-grain" aria-hidden="true"/><div className="real-horizon" aria-hidden="true"/>
   <main className="real-stage">
    <div className="real-ghost-race" aria-hidden="true">{racePlace}</div>
-   {hasCar&&portrait&&!portraitFailed&&<div className="real-portrait-window"><img className="real-champion-portrait" src={portrait.imageUrl} onError={()=>setPortraitFailed(true)} alt={`${winner?contenderName(winner.driverId,driverLabel??winner.driverId,locale):''} · ${portrait.imageSeason} ${locale==='zh'?'官方画像':'official portrait'}`} width="720" height="2069"/></div>}
+   {hasCar&&portrait&&!portraitFailed&&<div className="real-portrait-window"><img ref={node=>{if(node?.complete&&node.naturalWidth===0)setPortraitFailed(true);}} className="real-champion-portrait" src={portrait.imageUrl} onError={()=>setPortraitFailed(true)} alt={`${winner?contenderName(winner.driverId,driverLabel??winner.driverId,locale):''} · ${portrait.imageSeason} ${locale==='zh'?'官方画像':'official portrait'}`} width="720" height="2069"/></div>}
    <div className="real-speed-lines" aria-hidden="true"><i className="real-speed"/><i className="real-speed"/><i className="real-speed"/></div>
    {hasCar&&<button className="real-car arrival-car" onClick={enter} disabled={!ready} aria-label={t('enter')}>
     <svg className="real-filter" aria-hidden="true"><defs><filter id={blurId} x="-30%" width="160%"><feGaussianBlur stdDeviation="18 0"/></filter></defs></svg>

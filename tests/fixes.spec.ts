@@ -38,3 +38,55 @@ test('official intro uses original source, proportions and no demo art; site mot
  expect(await page.locator('.real-car').evaluate(el=>getComputedStyle(el).willChange)).toBe('auto');
  await page.locator('.real-enter').focus();await page.keyboard.press('Enter');await expect(page).toHaveURL(/\/en\/home/);
 });
+
+test('A3 uses official winner portrait behind the forward-facing car and no fluid runtime',async({page})=>{
+ const requests:string[]=[];page.on('request',r=>requests.push(r.url()));
+ await page.goto('/en?replay=1');await expect(page.locator('.real-intro')).toHaveAttribute('data-state','ready');
+ await expect(page.locator('.real-kicker')).toContainText('2026 Singapore Grand Prix · RACE WINNER');
+ await expect(page.locator('.real-team')).toContainText('2026.10.11');
+ await expect(page.locator('.real-champion-portrait')).toHaveAttribute('src',/2026redbullracingmaxver01right.webp$/);
+ expect(await page.locator('.real-champion-portrait').evaluate((el:HTMLImageElement)=>el.naturalWidth)).toBeGreaterThan(0);
+ const layers=await page.evaluate(()=>({portrait:+getComputedStyle(document.querySelector('.real-portrait-window')!).zIndex,car:+getComputedStyle(document.querySelector('.real-car')!).zIndex,scale:new DOMMatrix(getComputedStyle(document.querySelector('.real-car')!).transform).a}));
+ expect(layers.car).toBeGreaterThan(layers.portrait);expect(layers.scale).toBeGreaterThan(0);
+ await expect(page.locator('.real-reflection, .real-intro canvas')).toHaveCount(0);expect(requests.some(url=>/fluid\.js|splash/i.test(url))).toBe(false);
+ await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ const car=await page.locator('.real-car').boundingBox(),entry=await page.locator('.real-enter').boundingBox();expect(car!.width).toBeGreaterThan(380);expect(entry!.y).toBeGreaterThan(car!.y+car!.height);
+});
+test('A3 portrait failure preserves the official car and usable entry',async({page})=>{
+ await page.route('**/2026redbullracingmaxver01right.webp',route=>route.abort());
+ await page.goto('/en?static=1');await expect(page.locator('.real-enter')).toBeEnabled();await expect(page.locator('.real-champion-portrait')).toHaveCount(0);await expect(page.locator('.real-car')).toBeVisible();
+ await expect(page.getByRole('heading',{level:1})).toContainText('Max Verstappen');
+});
+test('B1 B2 B4 preserve layout and links while pointer effects reset on exit and motion off',async({page})=>{
+ await page.goto('/en/home');await expect(page.locator('.team-strip')).toHaveCount(11);
+ const strip=page.locator('.team-strip').nth(3);await strip.hover();await expect(strip).toHaveAttribute('data-pointer-lit','true');
+ await expect.poll(()=>page.locator('.team-strip').first().evaluate(el=>getComputedStyle(el).filter)).toContain('blur(0.6px)');
+ const dock=page.locator('.action-dock>a');expect(await dock.count()).toBe(4);await page.keyboard.press('Tab');await dock.first().focus();await expect.poll(()=>dock.first().evaluate(el=>getComputedStyle(el,'::before').opacity)).toBe('1');
+ await expect(dock.nth(3)).toHaveAttribute('href','/en/rules');
+ await page.goto('/en/teams/red-bull/drivers');await expect(page.locator('.driver-card')).toHaveCount(2);
+ const card=page.locator('.polished-poster').first();await card.hover({position:{x:30,y:80}});await expect(card).toHaveAttribute('data-pointer-lit','true');
+ const tilt=await card.evaluate(el=>parseFloat((el as HTMLElement).style.getPropertyValue('--poster-tilt')));expect(Math.abs(tilt)).toBeGreaterThan(0);expect(Math.abs(tilt)).toBeLessThanOrEqual(2.5);
+ await page.mouse.move(0,0);await expect(card).not.toHaveAttribute('data-pointer-lit','true');
+ await card.hover();await page.evaluate(()=>{localStorage.setItem('pitwall-motion','off');document.documentElement.dataset.motion='off';window.dispatchEvent(new Event('pitwall-motion'));});await expect(card).not.toHaveAttribute('data-pointer-lit','true');expect(await card.evaluate(el=>getComputedStyle(el).transform)).toBe('none');
+});
+test('B3 navigation remains sticky and the active line follows keyboard navigation',async({page})=>{
+ await page.goto('/en/home');await page.mouse.wheel(0,450);await expect(page.locator('.site-header')).toHaveAttribute('data-scrolled','true');expect(Math.round((await page.locator('.site-header').boundingBox())!.y)).toBe(0);
+ const target=page.locator('.main-nav a[href="/en/standings?type=drivers"]');await target.focus();await page.keyboard.press('Enter');await expect(page).toHaveURL(/standings\?type=drivers/);await expect(target).toHaveAttribute('aria-current','page');
+ await expect.poll(async()=>{const active=await target.boundingBox(),line=await page.locator('.nav-indicator').boundingBox();return Math.abs(active!.x-line!.x)+Math.abs(active!.width-line!.width);}).toBeLessThan(2);
+ expect(await page.locator('h1').innerText()).toBe('THE STANDINGS.');
+ expect(await page.locator('h1 .reveal-word').evaluateAll(nodes=>nodes.every(el=>getComputedStyle(el).filter==='none'))).toBe(true);
+});
+test('B5 displays five lamps only while intro assets are pending and stops for reduced motion',async({page})=>{
+ let release=()=>{};const held=new Promise<void>(resolve=>{release=resolve;});
+ await page.route('**/2026redbullracingcarright.webp',async route=>{await held;await route.abort();});
+ await page.emulateMedia({reducedMotion:'reduce'});await page.goto('/zh?replay=1',{waitUntil:'domcontentloaded'});
+ await expect(page.locator('.real-intro-loading .race-lights i')).toHaveCount(5);await expect(page.locator('.real-intro-loading')).toContainText('正在载入开场');expect(await page.locator('.race-lights i').first().evaluate(el=>getComputedStyle(el).animationName)).toBe('none');
+ release();await expect(page.locator('.real-intro-loading')).toHaveCount(0);await expect(page.locator('.real-enter')).toBeEnabled();
+});
+test('selected polish respects mobile, reduced motion and the original upgrade columns',async({page})=>{
+ await page.emulateMedia({reducedMotion:'reduce'});await page.goto('/zh/teams/red-bull/upgrades');await expect(page.locator('.upgrade-layout')).toBeVisible();
+ const columns=await page.locator('.upgrade-layout').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length);expect(columns).toBe(2);
+ await expect(page.locator('h1 .reveal-word').first()).toBeVisible();expect(await page.locator('h1 .reveal-word').evaluateAll(nodes=>nodes.every(el=>getComputedStyle(el).filter==='none'&&getComputedStyle(el).opacity==='1'))).toBe(true);
+ await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);expect(await page.locator('.upgrade-layout').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length)).toBe(1);
+ await page.goto('/zh/home');await page.getByRole('button',{name:'菜单',exact:true}).click();await expect(page.locator('.main-nav')).toBeVisible();await page.keyboard.press('Escape');await expect(page.locator('.main-nav')).not.toBeVisible();
+});
