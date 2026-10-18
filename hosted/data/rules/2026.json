@@ -1,0 +1,151 @@
+{
+  "season": 2026,
+  "ruleVersion": "2026-A03-points-qualifying-countback-v2",
+  "status": "verified",
+  "issue": "03",
+  "documentDate": "2026-06-25",
+  "publishedAt": "2026-10-01",
+  "retrievedAt": "2026-10-17",
+  "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_provisions_-_iss_03_-_2026-06-25.pdf",
+  "sportingSourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf",
+  "sportingIssue": "09",
+  "sportingDate": "2026-10-01",
+  "grandPrix": [
+    25,
+    18,
+    15,
+    12,
+    10,
+    8,
+    6,
+    4,
+    2,
+    1
+  ],
+  "sprint": [
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "shortened": [
+    {
+      "minFraction": 0,
+      "maxFraction": 0.25,
+      "points": [
+        6,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "minFraction": 0.25,
+      "maxFraction": 0.5,
+      "points": [
+        13,
+        10,
+        8,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "minFraction": 0.5,
+      "maxFraction": 0.75,
+      "points": [
+        19,
+        14,
+        12,
+        10,
+        8,
+        6,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "minFraction": 0.75,
+      "maxFraction": 1,
+      "points": [
+        25,
+        18,
+        15,
+        12,
+        10,
+        8,
+        6,
+        4,
+        2,
+        1
+      ]
+    }
+  ],
+  "minimumConsecutiveGreenLaps": 2,
+  "sprintMinFraction": 0.5,
+  "tiebreakOrder": [
+    "race",
+    "qualifying"
+  ],
+  "categories": [
+    {
+      "id": "grandPrix",
+      "title": {
+        "zh": "正赛积分",
+        "en": "Grand Prix points"
+      },
+      "article": "A2.2.1(d)",
+      "text": {
+        "zh": "冠军到第十名按下表计分。至少完成连续两圈、期间无安全车或虚拟安全车；领跑者完成计划距离的至少 75%。无最快圈奖励。",
+        "en": "The table applies from 75% distance, subject to two consecutive leader laps without SC/VSC. No fastest-lap bonus."
+      }
+    },
+    {
+      "id": "sprint",
+      "title": {
+        "zh": "冲刺赛积分",
+        "en": "Sprint points"
+      },
+      "article": "A2.2.2",
+      "text": {
+        "zh": "至少达到计划冲刺距离的 50%，且领跑者完成连续两圈、期间无安全车或虚拟安全车，前八名按表计分；未达 50% 不计分。",
+        "en": "The top eight score from 50% distance, subject to two consecutive leader laps without SC/VSC; below 50% awards no points."
+      }
+    },
+    {
+      "id": "shortened",
+      "title": {
+        "zh": "缩短比赛",
+        "en": "Shortened races"
+      },
+      "article": "A2.2.1(a–d), A2.2.2",
+      "text": {
+        "zh": "正赛按领跑者完成距离分档。所有分档均须满足连续两圈且无安全车或虚拟安全车条件；不满足则零分。区间下界包含、上界不包含（最后一档含 100%）。冲刺另按 50% 门槛判断。",
+        "en": "Bands include the lower boundary; the upper boundary belongs to the next band (100% is included). All require two consecutive leader laps without SC/VSC; otherwise zero. Sprint uses its own 50% threshold."
+      }
+    },
+    {
+      "id": "tiebreak",
+      "title": {
+        "zh": "同分决胜",
+        "en": "Tiebreaks"
+      },
+      "article": "A2.1.4(c)(i–iv), A2.2.3",
+      "text": {
+        "zh": "赛季同分先比较正赛第一名次数，再依次比较第二名、第三名等；仍同分，以同样方式比较赛季排位赛成绩。车队汇总当场所属两辆赛车的成绩。资料不足或全部比较后仍相同记为未决。单场并列名次的奖金与积分合并均分。",
+        "en": "Season ties use race finish counts, then qualifying position counts. Constructor counts aggregate their entries. Missing evidence or an exact remaining tie stays unresolved. Event dead heats share the combined points equally."
+      }
+    }
+  ]
+}
