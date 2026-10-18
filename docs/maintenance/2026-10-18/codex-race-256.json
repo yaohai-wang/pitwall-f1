@@ -1,0 +1,53 @@
+{
+  "key": "640dc3eea205014d3c90c8538662d9a16043096e69e6d8f1e79403934301297d",
+  "model": "codex-reviewed",
+  "author": "Codex",
+  "promptVersion": "race-explanation-v2",
+  "snapshotHash": "a0fe580181a4380cf135f30d2ffea34cfa4ac718939df5e28d60f54aa0edf6c6",
+  "modelVersion": "recency-rank-monte-carlo-v3-typed",
+  "simulations": 256,
+  "sourceId": "jolpica-2026-r17",
+  "generatedAt": "2026-10-18T04:53:24.389Z",
+  "output": {
+    "headline": {
+      "zh": "积分领先很清晰，冠军仍需看剩余比赛",
+      "en": "The points lead is clear; the remaining races still matter"
+    },
+    "observations": [
+      {
+        "kind": "inference",
+        "zh": "安东内利和梅赛德斯在这份已保存快照中领先。现有积分优势与近期成绩，使模型倾向领先者。",
+        "en": "Antonelli and Mercedes lead this saved snapshot. Their points advantage and recent results make the model favour the leaders.",
+        "sourceIds": [
+          "jolpica-2026-r17"
+        ]
+      },
+      {
+        "kind": "inference",
+        "zh": "追赶者的机会应结合剩余赛程和模拟积分区间理解。模拟频率不能替代按赛事规则作出的数学锁定判定。",
+        "en": "The challengers should be assessed alongside the remaining schedule and simulated points ranges. Simulation frequency does not replace mathematical title-clinching checks under the scoring rules.",
+        "sourceIds": [
+          "jolpica-2026-r17"
+        ]
+      },
+      {
+        "kind": "inference",
+        "zh": "模型延续近期表现与既有参赛阵容。可靠性变化或竞争格局转折，可能使实际结果偏离当前分布。",
+        "en": "The model extends recent form and the existing entry list. Changes in reliability or competitive balance could move actual outcomes away from this distribution.",
+        "sourceIds": [
+          "jolpica-2026-r17"
+        ]
+      }
+    ],
+    "limitations": {
+      "zh": "样本规模已缩减以适应免费运行限制。概率是有限次模拟的频率，端点频率不代表真实事件必然发生或不可能发生；积分区间也不涵盖全部模型不确定性。",
+      "en": "The sample size was reduced to fit free execution limits. Probabilities are finite simulation frequencies; endpoint frequencies do not establish certainty or impossibility. Points intervals do not capture every form of model uncertainty."
+    }
+  },
+  "review": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T04:53:24.389Z",
+    "outputHash": "c880fee698c5ddf8c2fcd00478e6e56c2e224a3d7e38dc5fdcb725fabf34987c",
+    "note": "Codex 撰写并核对来源 / Written and source-checked by Codex"
+  }
+}
