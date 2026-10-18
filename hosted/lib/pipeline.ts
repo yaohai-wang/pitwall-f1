@@ -1,10 +1,11 @@
 // One small, idempotent stage per Queue delivery. No AI imports or credentials.
+import {cleanupStep} from './retention';
 import {createHash} from 'node:crypto';
 import {prepareModel,simulateBatch,prepareBacktest,simulateBacktest,finishBacktest,combineBacktests,MODEL_VERSION,SIMULATIONS} from './live/model';
-import type {PreparedModel,SimulationBatch,BacktestModel,BacktestBatch} from './live/model';
-import type {LiveData,LiveSnapshot,Prediction,PredictionRow,Race} from './live/types';
+import type {PreparedModel,BacktestModel,BacktestBatch} from './live/model';
+import type {LiveData,Prediction,PredictionRow,Race} from './live/types';
 import rules from '../data/rules/2026.json';
-import {database,seed,seedManifest,seedVersion} from './storage';
+import {database,seed,seedManifest} from './storage';
 import {currentManifest} from './public-data';
 export const FORECAST_BATCH=8,BACKTEST_BATCH=64,DAILY_MESSAGE_LIMIT=1500;
 export interface PipelineTask {run:string;stage:string;index?:number;offset?:number;chunk?:number;started:string;daily?:boolean}
@@ -36,9 +37,10 @@ async function publishArtifacts(t:PipelineTask,expectedSnapshot?:string,allowedK
 }
 export async function pipelineStep(t:PipelineTask):Promise<PipelineTask|null>{
  const i=t.index??0,offset=t.offset??0;
+ if(t.stage==='cleanup')return await cleanupStep(i)?next(t,'cleanup',{index:i+1}):null;
  if(t.stage==='start'){const m=await currentManifest();await put(t.run,'base',{version:m.version,snapshot:m.manifest['snapshot.json']});return next(t,'race-fetch');}
  if(t.stage==='race-fetch'){
-  const data=(await(await fetchSource(`https://api.jolpi.ca/ergast/f1/2026/${endpoints[i]}?limit=100&offset=${offset}&format=json`)).json() as {MRData:Record<string,any>}).MRData;
+  const data=(await(await fetchSource(`https://api.jolpi.ca/ergast/f1/2026/${endpoints[i]}?limit=100&offset=${offset}&format=json`)).json() as {MRData:{series:string;total:string;StandingsTable?:{season:string};RaceTable:{season:string;Races:Race[]}} }).MRData;
   if(data?.series!=='f1'||!Number.isFinite(Number(data.total))||Number(data.total)>10000)throw Error('source_schema');
   const season=data.StandingsTable?.season??data.RaceTable?.season;if(season!=='2026')throw Error('season_mismatch');
   await put(t.run,`page:${i}:${String(offset).padStart(5,'0')}`,data);
@@ -108,7 +110,7 @@ export async function pipelineStep(t:PipelineTask):Promise<PipelineTask|null>{
   const row=await database().prepare("SELECT body FROM pipeline_artifacts WHERE run_id=? AND key='snapshot-body'").bind(t.run).first<{body:string}>();if(!row)throw Error('missing_snapshot');const hash=sha(row.body);
   await database().batch([database().prepare("INSERT OR IGNORE INTO data_blobs(hash,body,created_at) SELECT ?,body,? FROM pipeline_artifacts WHERE run_id=? AND key='snapshot-body'").bind(hash,t.started,t.run),database().prepare("INSERT OR REPLACE INTO pipeline_artifacts(run_id,key,body) VALUES(?,'blob:snapshot.json',?)").bind(t.run,json(hash))]);return next(t,'history');
  }
- if(t.stage==='history'){const [prediction,meta,history]=await Promise.all([get<Prediction>(t.run,'prediction'),get<{hash:string;round:number}>(t.run,'meta'),live<any[]>('history.json')]);const item={hash:meta.hash,season:2026,round:meta.round,prediction};await blob(t.run,'history.json',[item,...history.filter(x=>x.hash!==item.hash||x.prediction.modelVersion!==prediction.modelVersion)].slice(0,10));return next(t,'status');}
+ if(t.stage==='history'){const [prediction,meta,history]=await Promise.all([get<Prediction>(t.run,'prediction'),get<{hash:string;round:number}>(t.run,'meta'),live<{hash:string;season:number;round:number;prediction:Prediction}[]>('history.json')]);const item={hash:meta.hash,season:2026,round:meta.round,prediction};await blob(t.run,'history.json',[item,...history.filter(x=>x.hash!==item.hash||x.prediction.modelVersion!==prediction.modelVersion)].slice(0,10));return next(t,'status');}
  if(t.stage==='status'){await blob(t.run,'status.json',{lastAttempt:t.started,lastSuccess:t.started,error:null});return next(t,'publish');}
  if(t.stage==='publish'){const base=await get<{snapshot:string}>(t.run,'base');await publishArtifacts(t,base.snapshot);return t.daily?next(t,'news-index'):null;}
  return editorialStep(t);

@@ -1,0 +1,18 @@
+{
+  "checks": 10,
+  "openAIRequests": 0,
+  "budgetUnchanged": true,
+  "noChange": {
+    "requests": 1,
+    "elapsedMs": 22.899749999999997,
+    "pdfReads": 0,
+    "writes": 0
+  },
+  "changed": {
+    "source": "mock online authoritative snapshot",
+    "validation": "passed",
+    "published": false
+  },
+  "validatorOutput": "{\"validated\":true,\"races\":23,\"documents\":17,\"entries\":72,\"noUpdateDeclarations\":54,\"pendingReview\":12}\nValidated 72 reviewed item analyses and 187 race/team packages; changed evidence, edited content, invented IDs, numeric gains and unreviewed output are rejected. No network calls.\n{\"valid\":true,\"articles\":17,\"reviewed\":17}\n{\"state\":\"validated_only\",\"files\":76,\"articles\":17,\"entries\":72}",
+  "notes": "Offline fixtures and real repository validation. No online publication or AI call."
+}

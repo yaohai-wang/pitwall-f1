@@ -1,6 +1,8 @@
 import {stageGet as get,stagePut as put,liveFile as live,stageBlob as blob,stageMany as many,publishArtifacts,fetchSource,nextTask as next,sourceHash as hash} from './pipeline';
 import type {PipelineTask} from './pipeline';
-import type {UpgradeSnapshot,UpgradeDocument} from './live/upgrade-types';
+import type {PaddockArticle} from './live/news';
+type NewsCandidate={source:PaddockArticle['source'];sourceHash:string;fetchedAt:string};
+type FiaEvent={race:LiveSnapshot['data']['schedule'][number];eventUrl:string;pdfs:{url:string;publishedLabel:string}[]};
 
 import type {LiveSnapshot} from './live/types';
 const decode=(s:string)=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&#(?:x([\da-f]+)|(\d+));/gi,(_,h,d)=>String.fromCodePoint(parseInt(h??d,h?16:10))).replace(/&lt;/g,'<').replace(/&gt;/g,'>');
@@ -18,8 +20,8 @@ export async function editorialStep(t:PipelineTask):Promise<PipelineTask|null>{c
   await put(t.run,'news-item:'+String(i).padStart(3,'0'),{source,sourceHash:hash(JSON.stringify(source)),fetchedAt:t.started});return i+1<urls.length?{...t,index:i+1}:next(t,'news-merge');
  }
  if(t.stage==='news-merge'){
-  const urls=await get<string[]>(t.run,'news-urls'),old=await live<{checkedAt:string;candidates:any[];failures:unknown[]}>('news-candidates.json'),saved=await live<{checkedAt:string;status:string;articles:any[]}>('news.json'),map=new Map(old.candidates.map(c=>[c.source.url,c]));let changed=false,reviewedChanged=false;
-  const items=await many<any>(t.run,'news-item:');if(items.length!==urls.length)throw Error('missing_news_page');for(const item of items){const prior=map.get(item.source.url);if(prior?.sourceHash===item.sourceHash)continue;map.set(item.source.url,item);changed=true;const article=saved.articles.find(a=>a.source.url===item.source.url);if(article&&article.sourceHash!==item.sourceHash){article.source=item.source;article.sourceHash=item.sourceHash;reviewedChanged=true;}}
+  const urls=await get<string[]>(t.run,'news-urls'),old=await live<{checkedAt:string;candidates:NewsCandidate[];failures:unknown[]}>('news-candidates.json'),saved=await live<{checkedAt:string;status:string;articles:PaddockArticle[]}>('news.json'),map=new Map(old.candidates.map(c=>[c.source.url,c]));let changed=false,reviewedChanged=false;
+  const items=await many<NewsCandidate>(t.run,'news-item:');if(items.length!==urls.length)throw Error('missing_news_page');for(const item of items){const prior=map.get(item.source.url);if(prior?.sourceHash===item.sourceHash)continue;map.set(item.source.url,item);changed=true;const article=saved.articles.find(a=>a.source.url===item.source.url);if(article&&article.sourceHash!==item.sourceHash){article.source=item.source;article.sourceHash=item.sourceHash;reviewedChanged=true;}}
   if(changed)await blob(t.run,'news-candidates.json',{...old,checkedAt:t.started,candidates:[...map.values()],failures:[]});if(reviewedChanged)await blob(t.run,'news.json',{...saved,checkedAt:t.started});return next(t,'news-publish');
  }
  if(t.stage==='news-publish'){await publishArtifacts(t,undefined,['news.json','news-candidates.json']);return null;}
@@ -36,11 +38,11 @@ export async function editorialStep(t:PipelineTask):Promise<PipelineTask|null>{c
   // FIA does not support byte ranges or validators for these PDFs. A complete
   // 4 MB download exceeded Free CPU locally. Cloud discovers listing revisions;
   // Codex downloads/reviews only changed candidates and records the PDF SHA-256.
-  const e=await get<any>(t.run,'fia-event:'+i),old=await live<{events:Record<string,unknown>}>('fia-candidates.json');
+  const e=await get<FiaEvent>(t.run,'fia-event:'+i),old=await live<{events:Record<string,unknown>}>('fia-candidates.json');
   const source={round:e.race.round,raceName:e.race.raceName,eventUrl:e.eventUrl,documents:e.pdfs};
   const sourceHash=hash(JSON.stringify(source)),prior=old.events[e.race.round] as {sourceHash?:string}|undefined;
   if(prior?.sourceHash!==sourceHash){await blob(t.run,'fia-candidates.json',{events:{...old.events,[e.race.round]:{...source,sourceHash,checkedAt:t.started}}});await publishArtifacts(t,undefined,['fia-candidates.json']);}
-  const schedule=await get<unknown[]>(t.run,'fia-schedule');return i+1<schedule.length?next(t,'fia-event',{index:i+1}):null;
+  const schedule=await get<unknown[]>(t.run,'fia-schedule');return i+1<schedule.length?next(t,'fia-event',{index:i+1}):next(t,'cleanup');
  }
  throw Error('unknown_pipeline_stage');
 }

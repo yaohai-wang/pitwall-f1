@@ -1,9 +1,11 @@
 import {authorized,boundedData} from '@/lib/admin';
-import {loadCurrent,publish} from '@/lib/storage';
+import {database,loadCurrent,publish} from '@/lib/storage';
+import {currentManifest} from '@/lib/public-data';
 import {validatePublication} from '@/lib/validate-publication';
 
 export async function GET(request:Request){
   if(!authorized(request))return new Response(null,{status:401});
+  if(new URL(request.url).searchParams.get('summary')==='1'){const current=await currentManifest();const failure=await database().prepare("SELECT run_id,error FROM pipeline_tasks WHERE state='failed' ORDER BY created_at DESC LIMIT 1").first();return Response.json({...current,failure},{headers:{'Cache-Control':'no-store'}});}
   return Response.json(await loadCurrent(),{headers:{'Cache-Control':'no-store'}});
 }
 export async function POST(request:Request){

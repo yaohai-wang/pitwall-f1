@@ -1,6 +1,6 @@
 import {database,seedManifest,seedVersion} from './storage';
 import {env} from 'cloudflare:workers';
-export const publicKey=(key:string)=>['snapshot.json','status.json','news.json','upgrades.json','upgrade-packages.json','history.json'].includes(key)||/^ai\/(upgrades\/)?[a-f0-9]{64}\.json$/.test(key);
+export const publicKey=(key:string)=>['snapshot.json','status.json','news.json','upgrades.json','upgrade-packages.json','history.json','fia-candidates.json'].includes(key)||/^ai\/(upgrades\/)?[a-f0-9]{64}\.json$/.test(key);
 export async function currentManifest(){const p=await database().prepare('SELECT p.version,p.manifest,p.created_at FROM live_pointer l JOIN publications p ON p.version=l.version WHERE l.id=?').bind('live').first<{version:string;manifest:string;created_at:string}>();return p?{version:p.version,manifest:JSON.parse(p.manifest) as Record<string,string>,updatedAt:p.created_at}:{version:seedVersion,manifest:seedManifest as Record<string,string>,updatedAt:null};}
 const seeds=new Set(Object.values(seedManifest));
 export async function publicData(request:Request){

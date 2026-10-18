@@ -9,7 +9,7 @@ export async function getUpgradeAnalysis(data:UpgradeSnapshot):Promise<UpgradeAn
  const records:UpgradeAnalysisCache['records']={};
  for(const entry of data.entries){
   if(!data.documents.some(d=>d.id===entry.documentId&&d.hash===entry.sourceHash))continue;
-  for(const model of [UPGRADE_AI_MODEL,LEGACY_AI_MODEL]){
+  for(const model of ['codex-reviewed',UPGRADE_AI_MODEL,LEGACY_AI_MODEL]){
   const key=upgradeAnalysisKey(entry,model);
   try{const record=JSON.parse(await readFile(path.join(dir,key+'.json'),'utf8')) as UpgradeAnalysisRecord;
    if(!isReviewedAnalysis(record)||record.key!==key||record.entryId!==entry.id||record.sourceHash!==entry.sourceHash||record.model!==model||record.promptVersion!==UPGRADE_PROMPT_VERSION||!Number.isFinite(Date.parse(record.generatedAt)))continue;

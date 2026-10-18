@@ -21,3 +21,6 @@ tmp/
 .openai/
 .sites-runtime/
 .backups/
+
+data/live/daily-source.json
+data/live/maintenance-state.json

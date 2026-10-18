@@ -1,0 +1,76 @@
+[
+  {
+    "target": "next",
+    "locale": "zh",
+    "text": "解读待更新当前快照尚无对应的已核验解读。统计结果照常展示。",
+    "width": 1440,
+    "scroll": 1440,
+    "errors": []
+  },
+  {
+    "target": "next",
+    "locale": "zh",
+    "text": "解读待更新当前快照尚无对应的已核验解读。统计结果照常展示。",
+    "width": 390,
+    "scroll": 390,
+    "errors": []
+  },
+  {
+    "target": "next",
+    "locale": "en",
+    "text": "Commentary pendingNo reviewed commentary matches this snapshot yet. Statistical results remain available.",
+    "width": 1440,
+    "scroll": 1440,
+    "errors": []
+  },
+  {
+    "target": "next",
+    "locale": "en",
+    "text": "Commentary pendingNo reviewed commentary matches this snapshot yet. Statistical results remain available.",
+    "width": 390,
+    "scroll": 390,
+    "errors": []
+  },
+  {
+    "target": "hosted",
+    "locale": "zh",
+    "text": "解读待更新当前快照尚无对应的已核验解读。统计结果照常展示。",
+    "width": 1440,
+    "scroll": 1440,
+    "errors": []
+  },
+  {
+    "target": "hosted",
+    "locale": "zh",
+    "text": "解读待更新当前快照尚无对应的已核验解读。统计结果照常展示。",
+    "width": 390,
+    "scroll": 390,
+    "errors": []
+  },
+  {
+    "target": "hosted",
+    "locale": "en",
+    "text": "Commentary pendingNo reviewed commentary matches this snapshot yet. Statistical results remain available.",
+    "width": 1440,
+    "scroll": 1440,
+    "errors": []
+  },
+  {
+    "target": "hosted",
+    "locale": "en",
+    "text": "Commentary pendingNo reviewed commentary matches this snapshot yet. Statistical results remain available.",
+    "width": 390,
+    "scroll": 390,
+    "errors": []
+  },
+  {
+    "route": "maintenance without token",
+    "method": "GET",
+    "status": 401
+  },
+  {
+    "route": "maintenance without token",
+    "method": "POST",
+    "status": 401
+  }
+]

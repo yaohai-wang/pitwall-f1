@@ -14,6 +14,7 @@ export function responseText(body){
  if(!text?.trim())throw Error('invalid_model_output');return text;
 }
 export async function requestOpenAI(payload,signal=AbortSignal.timeout(55000)){
+ if(process.env.PAID_AI_DISABLED==='1')throw Error('paid_ai_disabled');
  if(!openAIConfigured())throw Error('not_configured');
  if(process.env.DATA_MODE==='demo')throw Error('not_configured');
  if(JSON.stringify(payload).length>60000)throw Error('input_limit');

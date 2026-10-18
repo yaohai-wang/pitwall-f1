@@ -1,3 +1,4 @@
+import {reviewedCommentary,validateAnalysis} from './live/editorial-record.mjs';
 import type {DataSet} from './storage';
 import {digest} from './storage';
 import {teamSlug} from './live/types';
@@ -53,9 +54,10 @@ export function validatePublication(data:DataSet,patch:DataSet){
       for(const e of p.analysis.effects){bilingual(e.focus);bilingual(e.mechanism);bilingual(e.effect);}
     }
   }
+  for(const [key,value] of Object.entries(patch))if(/^ai\/[a-f0-9]{64}\.json$/.test(key)){const r=value as Parameters<typeof reviewedCommentary>[0];check(['codex-reviewed','gpt-6-luna','@cf/qwen/qwen3-30b-a3b-fp8'].includes(r.model)&&key===`ai/${r.key}.json`&&/^[a-f0-9]{64}$/.test(r.snapshotHash));date(r.generatedAt);validateAnalysis(r.output,r.sourceId);if(r.model==='codex-reviewed'){check(reviewedCommentary(r,snapshot)&&key===`ai/${r.key}.json`);validateAnalysis(r.output,snapshot.data.sourceId);}}
   for(const [key,value] of Object.entries(patch))if(key.startsWith('ai/upgrades/')){
     const r=value as UpgradeAnalysisRecord;const e=upgrades.entries.find(e=>e.id===r.entryId);
-    check(e&&isReviewedAnalysis(r)&&key===`ai/upgrades/${r.key}.json`&&r.key===upgradeAnalysisKey(e)&&r.sourceHash===e.sourceHash&&r.draftOutput);
+    check(e&&isReviewedAnalysis(r)&&key===`ai/upgrades/${r.key}.json`&&['codex-reviewed','gpt-6-luna','@cf/qwen/qwen3-30b-a3b-fp8'].includes(r.model)&&r.key===upgradeAnalysisKey(e,r.model)&&r.sourceHash===e.sourceHash&&(r.model==='codex-reviewed'||r.draftOutput));
     validateUpgradeAnalysis(r.output,e!);
   }
 }

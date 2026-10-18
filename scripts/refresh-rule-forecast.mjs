@@ -1,7 +1,7 @@
 // Local data-only migration. Never imports an AI generator or writes its budget.
 import {readFile,writeFile,mkdir,rename} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {predict,SIMULATIONS,MODEL_VERSION} from '../src/lib/live/model.ts';
+import {predict,SIMULATIONS} from '../src/lib/live/model.ts';
 const file=new URL('../data/live/snapshot.json',import.meta.url),dir=new URL('../data/live/history/',import.meta.url);
 const previous=JSON.parse(await readFile(file,'utf8')),data=structuredClone(previous.data);
 const map=new Map();let offset=0,total=Infinity;

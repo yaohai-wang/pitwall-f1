@@ -1,3 +1,5 @@
+import {currentFiaEvidence} from '../lib/live/fia-review';
+import type {FiaCandidates} from '../lib/live/fia-review';
 import type {LivePageData} from '../components/live/LivePageData';
 import type {LiveSnapshot} from '../lib/live/types';
 import type {UpgradeAnalysisRecord} from '../lib/live/upgrade-analysis';
@@ -10,7 +12,8 @@ export async function pageData(m:PublicManifest,path:string[]):Promise<LivePageD
  const snapshot=await read<LiveSnapshot|null>('snapshot.json',null);if(!snapshot||snapshot.schemaVersion!==1||snapshot.data.season!==2026||snapshot.prediction.sourceId!==snapshot.data.sourceId)throw Error('snapshot_invalid');
  const status=await read<{error:string|null}>('status.json',{error:null}),team=path[0]==='teams'?path[1]:null,wantUpgrade=path[2]==='upgrades';
  const emptyUpgrades={schemaVersion:1 as const,season:2026,checkedAt:null,documents:[],entries:[],noUpdates:[],checks:[]};
- const [upgrades,rawNews,rawPackages,history]=await Promise.all([read<LivePageData['upgrades']>('upgrades.json',emptyUpgrades),read<LivePageData['news']>('news.json',{checkedAt:null,status:'pending',articles:[]}),wantUpgrade?read<{packages:LivePageData['packages']}>('upgrade-packages.json',{packages:[]}):{packages:[]},path[0]==='championship'?read<LivePageData['history']>('history.json',[]):[]]);
+ const [savedUpgrades,rawNews,rawPackages,history]=await Promise.all([read<LivePageData['upgrades']>('upgrades.json',emptyUpgrades),read<LivePageData['news']>('news.json',{checkedAt:null,status:'pending',articles:[]}),wantUpgrade?read<{packages:LivePageData['packages']}>('upgrade-packages.json',{packages:[]}):{packages:[]},path[0]==='championship'?read<LivePageData['history']>('history.json',[]):[]]);
+ const upgrades=currentFiaEvidence(savedUpgrades,await read<FiaCandidates>('fia-candidates.json',{events:{}}));
  const news={...rawNews,articles:rawNews.articles.filter(a=>a.sourceHash===a.reviewedHash&&new URL(a.source.url).hostname==='www.formula1.com'&&Date.parse(a.source.publishedAt)<=Date.now()).sort((a,b)=>b.source.publishedAt.localeCompare(a.source.publishedAt))};
  const packages=rawPackages.packages.filter(p=>p.teamId===team&&upgrades.documents.some(d=>d.id===p.documentId&&d.hash===p.sourceHash&&d.round===p.round));
  const records:LivePageData['upgradeAnalysis']['records']={};
@@ -22,6 +25,6 @@ export async function pageData(m:PublicManifest,path:string[]):Promise<LivePageD
   }
  }
  let analysis:LivePageData['analysis']={state:'pending',analysis:null};
- if(path[0]==='championship')for(const model of ['codex-reviewed','gpt-6-luna','@cf/qwen/qwen3-30b-a3b-fp8']){const key=await hash([snapshot.hash,snapshot.prediction.modelVersion,model,'race-explanation-v2'].join(':'));const r=await read<LivePageData['analysis']['analysis']>('ai/'+key+'.json',null);if(r&&r.key===key&&r.model===model&&r.snapshotHash===snapshot.hash&&r.sourceId===snapshot.data.sourceId){analysis={state:'ready',analysis:r};break;}}
+ if(path[0]==='championship')for(const model of ['codex-reviewed','gpt-6-luna','@cf/qwen/qwen3-30b-a3b-fp8']){const key=await hash([snapshot.hash,snapshot.prediction.modelVersion,model,'race-explanation-v2'].join(':'));const r=await read<LivePageData['analysis']['analysis']>('ai/'+key+'.json',null);if(r&&r.key===key&&r.model===model&&r.snapshotHash===snapshot.hash&&r.sourceId===snapshot.data.sourceId&&(model!=='codex-reviewed'||r.author==='Codex'&&r.modelVersion===snapshot.prediction.modelVersion&&r.simulations===snapshot.prediction.simulations&&r.review?.reviewer&&r.review.outputHash===await hash(JSON.stringify(r.output)))){analysis={state:'ready',analysis:r};break;}}
  return {result:{snapshot,stale:Date.now()-Date.parse(snapshot.data.fetchedAt)>7200000||!!status.error,error:status.error},upgrades,upgradeAnalysis:{state:'ready',records},packages,news,history,analysis,assistantEnabled:m.assistantEnabled,assistantInfo:null};
 }
