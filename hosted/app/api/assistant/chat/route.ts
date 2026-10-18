@@ -4,6 +4,7 @@ import {randomUUID} from 'node:crypto';
 import {NextRequest,NextResponse} from 'next/server';
 import {configured,enabled,resolveAssistantPage,retrieve,siteEvidence} from '@/lib/assistant/context';
 import {assistantSnapshot} from '@/lib/assistant/snapshot';
+import {assistantMetadata} from '@/lib/assistant/metadata';
 import {boundedJson,sameOrigin,session,verifyContext} from '@/lib/assistant/security';
 import {generateWeb} from '@/lib/assistant/openai-web';
 import {generate} from '@/lib/assistant/model';
@@ -24,9 +25,12 @@ export async function POST(request:NextRequest){
  if(ticket.scope==='site_only'&&process.env.ASSISTANT_SITE_ENABLED!=='true')return json({requestId,status:'out_of_scope'},403);
  if(ticket.scope==='web'&&!webEnabled())return json({requestId,status:'out_of_scope'},403);
  const quota=await budgetUnavailable();if(quota)return json({requestId,status:quota});
- const snapshot=await assistantSnapshot(ticket.pageId);if(!snapshot)return json({requestId,status:'unavailable'},503);
- const context=await resolveAssistantPage(ticket.pageId,snapshot.snapshot);
- if(!context||context.version!==ticket.version||context.snapshotId!==ticket.snapshotId)return json({requestId,status:'data_stale'},409);
+ const metadata=await assistantMetadata(ticket.pageId);
+ if(!metadata||metadata.version!==ticket.version||metadata.snapshotId!==ticket.snapshotId)return json({requestId,status:'data_stale'},409);
+ const snapshot=ticket.scope==='web'?null:await assistantSnapshot(ticket.pageId);
+ const resolved=ticket.scope==='web'?metadata:snapshot&&await resolveAssistantPage(ticket.pageId,snapshot.snapshot);
+ if(!resolved)return json({requestId,status:'unavailable'},503);
+ const context={...resolved,version:metadata.version};
  if(context.webOnly&&ticket.scope!=='web')return json({requestId,status:'out_of_scope'},403);
  if(!await allowRequest(session(request),request.headers.get('cf-connecting-ip')??'local',body.requestId as string))return json({requestId,status:'rate_limited'},429);
  const {sources:pageSources,...info}=context;
@@ -41,25 +45,21 @@ export async function POST(request:NextRequest){
    answer.warnings.push(context.locale==='zh'?'依据本次公开网页检索生成。检索时间不代表报道时间；传闻、观点和预测请结合引用来源判断。':'Generated from this web search. Retrieval time is not publication time; assess rumours, opinions and predictions against the cited sources.');
   }catch(error){const reason=(error as Error).message;answer.status=(['not_configured','web_not_configured','web_limit','daily_limit','rate_limited'].includes(reason)?reason:'web_unavailable') as Status;return json(answer);}
  }else{
-  const corpus=ticket.scope==='page_only'?pageSources:await siteEvidence(snapshot.snapshot,context.locale);
+  const corpus=ticket.scope==='page_only'?pageSources:await siteEvidence(snapshot!.snapshot,context.locale);
   evidence=retrieve(body.message as string,corpus,ticket.scope==='page_only');
   if(evidence.length<pageSources.length)answer.warnings.push(context.locale==='zh'?'本次只参考最相关的部分资料。':'Only the most relevant evidence is included.');
-  if(snapshot.stale)answer.warnings.push(context.locale==='zh'?'参考已保存快照，不能确认实时状态。':'Uses a saved snapshot; live status is not confirmed.');
+  if(snapshot?.stale)answer.warnings.push(context.locale==='zh'?'参考已保存快照，不能确认实时状态。':'Uses a saved snapshot; live status is not confirmed.');
  }
  if(!evidence.length)return json(answer);
- if(ticket.scope!=='web'&&snapshot.stale&&/(现在|实时|最新|\blive\b|\blatest\b|right now)/i.test(body.message as string)){answer.status='data_stale';return json(answer);}
+ if(ticket.scope!=='web'&&snapshot?.stale&&/(现在|实时|最新|\blive\b|\blatest\b|right now)/i.test(body.message as string)){answer.status='data_stale';return json(answer);}
  // Explicit season constraints do not silently fall back to this year's data.
- if(ticket.scope!=='web'&&(body.message as string).match(/\b20\d{2}\b/g)?.some(y=>Number(y)!==snapshot.snapshot.data.season))return json(answer);
+ if(ticket.scope!=='web'&&(body.message as string).match(/\b20\d{2}\b/g)?.some(y=>Number(y)!==snapshot!.snapshot.data.season))return json(answer);
  if(ticket.scope!=='web')try{
   const output=await generate(body.message as string,evidence,context.locale,request.signal);
   answer.status=output.status;answer.answer=output.answer;answer.sources=evidence.filter(e=>output.sourceIds.includes(e.id));
  }catch(error){const reason=(error as Error).message;answer.status=(['not_configured','daily_limit','rate_limited'].includes(reason)?reason:'unavailable') as Status;}
  // Recheck the authority after the potentially slow model call. Revoked/versioned content cannot leak via in-flight responses.
- const latest=await assistantSnapshot(ticket.pageId),fresh=latest&&await resolveAssistantPage(ticket.pageId,latest.snapshot);
- if(ticket.scope!=='web'){
-  const currentSources=latest&&(ticket.scope==='site_only'?await siteEvidence(latest.snapshot,context.locale):fresh?.sources);
-  if(!currentSources||evidence.some(e=>!currentSources.some(s=>s.id===e.id&&s.version===e.version&&s.url===e.url)))return json({requestId,status:'data_stale'},409);
- }
+ const fresh=await assistantMetadata(ticket.pageId);
  if(!enabled()||!fresh||fresh.version!==ticket.version||(ticket.scope==='site_only'&&process.env.ASSISTANT_SITE_ENABLED!=='true')||(ticket.scope==='web'&&!webConfigured()))return json({requestId,status:'data_stale'},409);
  console.info(JSON.stringify({event:'assistant',requestId,status:answer.status,sourceIds:answer.sources.map(s=>s.id)}));
  return json(answer);
