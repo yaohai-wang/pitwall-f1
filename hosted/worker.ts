@@ -5,7 +5,7 @@ import {publicData} from './lib/public-data';
 import {enqueue,runPipelineTask,type PipelineTask} from './lib/pipeline';
 import {GET as maintenanceGet,POST as maintenancePost} from './app/api/maintenance/route';
 
-export default {
+const worker = {
   fetch(request:Request){
     const path=new URL(request.url).pathname;
     if(path==='/api/maintenance')return request.method==='GET'?maintenanceGet(request):request.method==='POST'?maintenancePost(request):new Response(null,{status:405});
@@ -28,3 +28,5 @@ export default {
     catch(error){console.error(JSON.stringify({job:'free-pipeline',stage:message.body.stage,state:'failed',reason:error instanceof Error?error.message:'failed'}));message.retry({delaySeconds:60});}
   },
 };
+
+export default worker;
