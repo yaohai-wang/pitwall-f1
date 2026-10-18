@@ -1,9 +1,21 @@
-import handler from 'vinext/server/fetch-handler';
+import {NextRequest} from 'next/server';
+import {GET as assistantPage} from './app/api/assistant/page/route';
+import {GET as assistantContext} from './app/api/assistant/context/route';
+import {POST as assistantChat} from './app/api/assistant/chat/route';
 import {publicData} from './lib/public-data';
 import {enqueue,runPipelineTask,type PipelineTask} from './lib/pipeline';
+import {GET as maintenanceGet,POST as maintenancePost} from './app/api/maintenance/route';
 
 export default {
-  fetch(request:Request,env:Cloudflare.Env,ctx:ExecutionContext){const path=new URL(request.url).pathname;return path.startsWith('/api/public/')||path==='/api/data-version'?publicData(request):handler.fetch(request,env,ctx);},
+  fetch(request:Request){
+    const path=new URL(request.url).pathname;
+    if(path==='/api/maintenance')return request.method==='GET'?maintenanceGet(request):request.method==='POST'?maintenancePost(request):new Response(null,{status:405});
+    if(path.startsWith('/api/public/')||path==='/api/data-version')return publicData(request);
+    if(path==='/api/assistant/page'&&request.method==='GET')return assistantPage(new NextRequest(request));
+    if(path==='/api/assistant/context'&&request.method==='GET')return assistantContext(new NextRequest(request));
+    if(path==='/api/assistant/chat'&&request.method==='POST')return assistantChat(new NextRequest(request));
+    return new Response(null,{status:404});
+  },
   async scheduled(event:ScheduledController,env:Cloudflare.Env,ctx:ExecutionContext){
     if(!env.PIPELINE)throw Error('pipeline_not_configured');
     const date=new Date(event.scheduledTime),started=date.toISOString(),minute=date.getUTCMinutes();

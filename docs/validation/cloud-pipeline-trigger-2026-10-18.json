@@ -1,0 +1,18 @@
+{
+  "task": {
+    "run": "2026-10-18T03:52:deployment-verification",
+    "stage": "start",
+    "started": "2026-10-18T03:52:11.032Z",
+    "daily": true
+  },
+  "queue": "990041a7460c4804b642677f8db5d490",
+  "result": {
+    "metadata": {
+      "metrics": {
+        "backlog_count": 1,
+        "backlog_bytes": 116,
+        "oldest_message_timestamp_ms": 0
+      }
+    }
+  }
+}

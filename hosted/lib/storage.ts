@@ -11,6 +11,25 @@ const manifestFor=(data:DataSet)=>Object.fromEntries(Object.entries(data).map(([
 export const seedVersion=initialManifest.version;
 export const seedManifest=initialManifest.manifest;
 export function database(){if(!env.DB)throw Error('Database unavailable');return env.DB;}
+// Serve already validated JSON without parsing and re-serializing every record.
+export async function currentJson(){
+ const p=await database().prepare("SELECT p.version,p.manifest,p.created_at FROM live_pointer l JOIN publications p ON p.version=l.version WHERE l.id='live'").first<{version:string;manifest:string;created_at:string}>();
+ const manifest:Record<string,string>=p?JSON.parse(p.manifest):seedManifest;
+ const changed=Object.values(manifest).filter(h=>!Object.values(seedManifest).includes(h));
+ const bodies=new Map<string,string>();
+ if(changed.length){const rows=await database().prepare('SELECT hash,body FROM data_blobs WHERE hash IN (SELECT value FROM json_each(?))').bind(JSON.stringify(changed)).all<{hash:string;body:string}>();for(const r of rows.results)bodies.set(r.hash,r.body);}
+ const entries=Object.entries(manifest).map(([key,hash])=>{const body=hash===(seedManifest as Record<string,string>)[key]?(seedBodies as Record<string,string>)[key]:bodies.get(hash);if(!body)throw Error('Incomplete publication');return JSON.stringify(key)+':'+body;});
+ return '{"version":'+JSON.stringify(p?.version??seedVersion)+',"updatedAt":'+JSON.stringify(p?.created_at??null)+',"manifest":'+JSON.stringify(manifest)+',"data":{'+entries.join(',')+'}}';
+}
+export async function publishPatch(patch:DataSet,expectedVersion:string,reviewer:string){
+ const db=database(),p=await db.prepare("SELECT p.version,p.manifest,p.created_at FROM live_pointer l JOIN publications p ON p.version=l.version WHERE l.id='live'").first<{version:string;manifest:string;created_at:string}>();
+ if((p?.version??seedVersion)!==expectedVersion)throw Error('conflict');
+ const manifest:Record<string,string>=p?JSON.parse(p.manifest):{...seedManifest},now=new Date().toISOString();
+ for(const [key,value] of Object.entries(patch)){const body=JSON.stringify(value),hash=digest(value);if(Buffer.byteLength(body)>1500000)throw Error('dataset_too_large');if(manifest[key]!==hash){await db.prepare('INSERT OR IGNORE INTO data_blobs(hash,body,created_at) VALUES(?,?,?)').bind(hash,body,now).run();manifest[key]=hash;}}
+ const version=digest(manifest);if(version===expectedVersion)return {version,updatedAt:p?.created_at??null};
+ const r=await db.batch([db.prepare('INSERT OR IGNORE INTO publications(version,manifest,reviewer,created_at) VALUES(?,?,?,?)').bind(version,JSON.stringify(manifest),reviewer,now),db.prepare('INSERT INTO live_pointer(id,version) VALUES(?,?) ON CONFLICT(id) DO UPDATE SET version=excluded.version WHERE live_pointer.version=?').bind('live',version,expectedVersion)]);
+ if(r[1].meta.changes!==1)throw Error('conflict');return {version,updatedAt:now};
+}
 export async function loadCurrent(){
  const db=database();
  const p=await db.prepare('SELECT p.version,p.manifest,p.created_at FROM live_pointer l JOIN publications p ON p.version=l.version WHERE l.id=?').bind('live').first<{version:string;manifest:string;created_at:string}>();

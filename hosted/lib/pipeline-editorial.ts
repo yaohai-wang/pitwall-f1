@@ -7,10 +7,16 @@ type FiaEvent={race:LiveSnapshot['data']['schedule'][number];eventUrl:string;pdf
 import type {LiveSnapshot} from './live/types';
 const decode=(s:string)=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&#(?:x([\da-f]+)|(\d+));/gi,(_,h,d)=>String.fromCodePoint(parseInt(h??d,h?16:10))).replace(/&lt;/g,'<').replace(/&gt;/g,'>');
 // Scan bounded overlapping windows instead of allocating/parsing an entire news page.
-async function scan(url:string,visit:(text:string)=>boolean|void){const r=await fetchSource(url),reader=r.body!.getReader(),decoder=new TextDecoder();let tail='',size=0;try{while(true){const {value,done}=await reader.read();if(done)break;size+=value.length;if(size>6000000)throw Error('source_too_large');const text=tail+decoder.decode(value,{stream:true});if(visit(text)===true)break;tail=text.slice(-8192);}}finally{await reader.cancel();}}
+async function scan(url:string,visit:(text:string)=>boolean|void,overlap=8192){
+ const r=await fetchSource(url),reader=r.body!.getReader(),decoder=new TextDecoder();let tail='',size=0,pending='',pendingBytes=0;
+ try{while(true){const {value,done}=await reader.read();if(value){size+=value.length;if(size>6000000)throw Error('source_too_large');pending+=decoder.decode(value,{stream:true});pendingBytes+=value.length;}
+  if(!done&&pendingBytes<16384)continue;
+  if(done)pending+=decoder.decode();const text=tail+pending;if(visit(text)===true||done)break;tail=text.slice(-overlap);pending='';pendingBytes=0;
+ }}finally{await reader.cancel();}
+}
 export async function editorialStep(t:PipelineTask):Promise<PipelineTask|null>{const i=t.index??0;
  if(t.stage==='news-index'){
-  const urls=new Set<string>();await scan('https://www.formula1.com/en/latest',text=>{for(const m of text.matchAll(/href="(\/en\/latest\/article\/[^"<>]+)"/g)){const url='https://www.formula1.com'+decode(m[1]);if(!/(?:vote-for-|betting-|power-rankings-|winners-and-)/.test(url))urls.add(url);}return urls.size>=30;});if(!urls.size)throw Error('news_index_changed');
+  const urls=new Set<string>();await scan('https://www.formula1.com/en/latest',text=>{for(const m of text.matchAll(/href="(\/en\/latest\/article\/[^"<>]+)"/g)){const url='https://www.formula1.com'+decode(m[1]);if(!/(?:vote-for-|betting-|power-rankings-|winners-and-)/.test(url))urls.add(url);}return urls.size>=30;},1024);if(!urls.size)throw Error('news_index_changed');
   const saved=await live<{articles:{source:{url:string}}[]}>('news.json'),all=[...new Set([...urls,...saved.articles.map(a=>a.source.url)])].slice(0,65);await put(t.run,'news-urls',all);return next(t,'news-article');
  }
  if(t.stage==='news-article'){

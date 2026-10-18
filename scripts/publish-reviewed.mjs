@@ -2,6 +2,7 @@
 import {readFile,readdir,writeFile} from 'node:fs/promises';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
 import {reviewedCommentary,validateAnalysis} from '../src/lib/live/editorial-record.mjs';
 if(process.env.PAID_AI_DISABLED!=='1')throw Error('PAID_AI_DISABLED=1 required for daily publication');
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -35,6 +36,9 @@ if(!process.argv.includes('--publish')){
   const local=patch['upgrades.json'].documents.find(d=>d.id===doc.id);
   if(!local||local.hash!==doc.hash&&Date.parse(doc.fetchedAt)>=Date.parse(local.fetchedAt))throw Error('Newer cloud FIA evidence exists; synchronize and review it before publication');
  }
+ // Send only changed editorial files; the server validates against current
+ // dependencies and atomically publishes their new manifest references.
+ for(const [key,value] of Object.entries(patch))if(current.manifest?.[key]===createHash('sha256').update(JSON.stringify(value)).digest('hex'))delete patch[key];
  const response=await fetch(origin+'/api/maintenance',{method:'POST',headers,body:JSON.stringify({expectedVersion:current.version,patch,reviewer:'Codex'}),signal:AbortSignal.timeout(60000)});
  if(!response.ok)throw Error('Publication rejected: '+response.status+'; previous revision retained');
  const result=await response.json();

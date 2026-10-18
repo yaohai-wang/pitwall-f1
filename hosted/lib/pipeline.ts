@@ -2,19 +2,21 @@
 import {cleanupStep} from './retention';
 import {createHash} from 'node:crypto';
 import {prepareModel,simulateBatch,prepareBacktest,simulateBacktest,finishBacktest,combineBacktests,MODEL_VERSION,SIMULATIONS} from './live/model';
-import type {PreparedModel,BacktestModel,BacktestBatch} from './live/model';
+import type {PreparedModel,BacktestModel} from './live/model';
 import type {LiveData,Prediction,PredictionRow,Race} from './live/types';
 import rules from '../data/rules/2026.json';
 import {database,seed,seedManifest} from './storage';
 import {currentManifest} from './public-data';
-export const FORECAST_BATCH=8,BACKTEST_BATCH=64,DAILY_MESSAGE_LIMIT=1500;
+import {newHashState,updateHash,finishHash,type HashState} from './sha256-state';
+export const FORECAST_BATCH=4,BACKTEST_BATCH=64,DAILY_MESSAGE_LIMIT=1500;
+const HASH_CHUNK=8192;
 export interface PipelineTask {run:string;stage:string;index?:number;offset?:number;chunk?:number;started:string;daily?:boolean}
 const id=(t:PipelineTask)=>[t.run,t.stage,t.index??0,t.offset??0,t.chunk??0].join(':');
 const sha=(s:string|Uint8Array)=>createHash('sha256').update(s).digest('hex');
 const json=(x:unknown)=>JSON.stringify(x);
 // Small immutable model reuse reduces per-delivery JSON allocations. D1 remains authoritative after isolate eviction.
 const modelCache=new Map<string,unknown>();
-const cacheable=(key:string)=>key==='model'||key==='bt-model';
+const cacheable=(key:string)=>key==='model'||key==='bt-model'||key==='compact';
 const get=async<T>(run:string,key:string):Promise<T>=>{const cacheKey=run+':'+key;if(cacheable(key)&&modelCache.has(cacheKey))return modelCache.get(cacheKey) as T;const r=await database().prepare('SELECT body FROM pipeline_artifacts WHERE run_id=? AND key=?').bind(run,key).first<{body:string}>();if(!r)throw Error('missing_stage_'+key);const result=JSON.parse(r.body) as T;if(cacheable(key)){if(modelCache.size>=4)modelCache.delete(modelCache.keys().next().value!);modelCache.set(cacheKey,result);}return result;};
 const put=async(run:string,key:string,value:unknown)=>{modelCache.delete(run+':'+key);return database().prepare('INSERT INTO pipeline_artifacts(run_id,key,body) VALUES(?,?,?) ON CONFLICT(run_id,key) DO UPDATE SET body=excluded.body').bind(run,key,json(value)).run();};
 const many=async<T>(run:string,prefix:string):Promise<T[]>=>{const rows=await database().prepare('SELECT body FROM pipeline_artifacts WHERE run_id=? AND key LIKE ? ORDER BY key').bind(run,prefix+'%').all<{body:string}>();return rows.results.map(r=>JSON.parse(r.body) as T);};
@@ -28,6 +30,13 @@ const endpoints=['driverStandings/','constructorStandings/','','results/','sprin
 const keys=['drivers','constructors','schedule','races','sprints','qualifying'];
 const resultKeys=['','','','Results','SprintResults','QualifyingResults'];
 const next=(t:PipelineTask,stage:string,extra:Partial<PipelineTask>={}):PipelineTask=>({...t,stage,index:0,offset:0,chunk:0,...extra});
+async function boundedHash(t:PipelineTask,key:string,stripFetchedAt=false){
+ const offset=t.offset??0,body=stripFetchedAt?"json_remove(body,'$.fetchedAt')":'body';
+ const row=await database().prepare(`SELECT substr(${body},?,?) AS chunk,length(${body}) AS length FROM pipeline_artifacts WHERE run_id=? AND key=?`).bind(offset+1,HASH_CHUNK,t.run,key).first<{chunk:string;length:number}>();if(!row)throw Error('missing_hash_source');
+ const state=offset?await get<HashState>(t.run,`hash:${t.stage}:${offset}`):newHashState();updateHash(state,new TextEncoder().encode(row.chunk));
+ if(offset+HASH_CHUNK<row.length){await put(t.run,`hash:${t.stage}:${offset+HASH_CHUNK}`,state);return {following:{...t,offset:offset+HASH_CHUNK},hash:null};}
+ return {following:null,hash:finishHash(state)};
+}
 async function blob(run:string,key:string,value:unknown){const body=json(value),hash=sha(body);if(new TextEncoder().encode(body).length>1500000)throw Error('dataset_too_large');await database().prepare('INSERT OR IGNORE INTO data_blobs(hash,body,created_at) VALUES(?,?,?)').bind(hash,body,new Date().toISOString()).run();await put(run,'blob:'+key,hash);}
 async function publishArtifacts(t:PipelineTask,expectedSnapshot?:string,allowedKeys?:string[]){
  const current=await currentManifest();if(expectedSnapshot&&current.manifest['snapshot.json']!==expectedSnapshot)throw Error('source_revision_conflict');
@@ -75,7 +84,8 @@ export async function pipelineStep(t:PipelineTask):Promise<PipelineTask|null>{
   return next(t,'data-hash');
  }
  if(t.stage==='data-hash'){
-  const row=await database().prepare("SELECT json_remove(body,'$.fetchedAt') AS body,json_extract(body,'$.round') AS round FROM pipeline_artifacts WHERE run_id=? AND key='data'").bind(t.run).first<{body:string;round:number}>();if(!row)throw Error('missing_data');const hash=sha(row.body),old=await database().prepare("SELECT json_extract(b.body,'$.hash') AS hash,json_extract(b.body,'$.prediction.modelVersion') AS model,json_extract(b.body,'$.prediction.simulations') AS simulations FROM live_pointer l JOIN publications p ON p.version=l.version JOIN data_blobs b ON b.hash=json_extract(p.manifest,'$.\"snapshot.json\"') WHERE l.id='live'").first<{hash:string;model:string;simulations:number}>();
+  const result=await boundedHash(t,'data',true);if(result.following)return result.following;const hash=result.hash;
+  const row=await database().prepare("SELECT json_extract(body,'$.round') AS round FROM pipeline_artifacts WHERE run_id=? AND key='data'").bind(t.run).first<{round:number}>();if(!row)throw Error('missing_data');const old=await database().prepare("SELECT json_extract(b.body,'$.hash') AS hash,json_extract(b.body,'$.prediction.modelVersion') AS model,json_extract(b.body,'$.prediction.simulations') AS simulations FROM live_pointer l JOIN publications p ON p.version=l.version JOIN data_blobs b ON b.hash=json_extract(p.manifest,'$.\"snapshot.json\"') WHERE l.id='live'").first<{hash:string;model:string;simulations:number}>();
   if(old?.hash===hash&&old.model===MODEL_VERSION&&old.simulations===SIMULATIONS)return t.daily?next(t,'news-index'):null;
   await put(t.run,'meta',{hash,round:row.round});return next(t,'prepare');
  }
@@ -88,13 +98,20 @@ export async function pipelineStep(t:PipelineTask):Promise<PipelineTask|null>{
   const model=prepareBacktest(data.races,i);if(!model)return {...t,index:i+1};await put(t.run,'bt-model',{model,hash});return next(t,'backtest-sim',{index:i});
  }
  if(t.stage==='backtest-sim'){const {model}=await get<{model:BacktestModel}>(t.run,'bt-model');await put(t.run,`bt:${i}:`+String(offset).padStart(5,'0'),simulateBacktest(model,Math.min(BACKTEST_BATCH,2000-offset),20261013,offset));return offset+BACKTEST_BATCH<2000?{...t,offset:offset+BACKTEST_BATCH}:next(t,'backtest-finish',{index:i});}
- if(t.stage==='backtest-finish'){const {model,hash}=await get<{model:BacktestModel;hash:string}>(t.run,'bt-model'),batches=await many<BacktestBatch>(t.run,`bt:${i}:`),result=finishBacktest(model,batches);await database().prepare('INSERT OR IGNORE INTO backtest_cache(hash,body,created_at) VALUES(?,?,?)').bind(hash,json(result),t.started).run();await put(t.run,'backtest:'+String(i).padStart(3,'0'),result);return next(t,'backtest-prepare',{index:i+1});}
+ if(t.stage==='backtest-finish'){
+  const {model,hash}=await get<{model:BacktestModel;hash:string}>(t.run,'bt-model');
+  const merged=await database().prepare("WITH batches AS (SELECT json_extract(body,'$.offset') AS offset,json_extract(body,'$.count') AS n,json_extract(body,'$.wins') AS wins FROM pipeline_artifacts WHERE run_id=? AND key LIKE ?), ranges AS (SELECT offset,n,COALESCE(SUM(n) OVER (ORDER BY offset ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING),0) AS expected FROM batches), wins AS (SELECT CAST(x.key AS INTEGER) AS idx,SUM(x.value) AS n FROM batches b,json_each(b.wins) x GROUP BY x.key ORDER BY idx) SELECT (SELECT SUM(n) FROM batches) AS n,(SELECT COUNT(*) FROM ranges WHERE offset<>expected) AS invalid,(SELECT json_group_array(n) FROM wins) AS wins").bind(t.run,`bt:${i}:%`).first<{n:number;invalid:number;wins:string}>();
+  if(!merged||merged.n!==2000||merged.invalid)throw Error('Incomplete backtest');
+  const result=finishBacktest(model,[{offset:0,count:merged.n,wins:JSON.parse(merged.wins)}]);await database().prepare('INSERT OR IGNORE INTO backtest_cache(hash,body,created_at) VALUES(?,?,?)').bind(hash,json(result),t.started).run();await put(t.run,'backtest:'+String(i).padStart(3,'0'),result);return next(t,'backtest-prepare',{index:i+1});
+ }
  if(t.stage==='row'){
   const model=await get<PreparedModel>(t.run,'model'),isTeam=i>=model.drivers.length,index=isTeam?i-model.drivers.length:i,kind=isTeam?'teams':'drivers',winsKey=isTeam?'teamWins':'driverWins';
-  const rows=await database().prepare("SELECT json_extract(body,?) AS samples,json_extract(body,?) AS wins,json_extract(body,'$.count') AS count FROM pipeline_artifacts WHERE run_id=? AND key LIKE 'sim:%'").bind(`$.${kind}[${index}]`,`$.${winsKey}[${index}]`,t.run).all<{samples:string;wins:number;count:number}>();
-  if(rows.results.reduce((n,r)=>n+r.count,0)!==SIMULATIONS)throw Error('incomplete_simulations');
-  const samples=Float64Array.from(rows.results.flatMap(r=>JSON.parse(r.samples) as number[])).sort(),probability=rows.results.reduce((n,r)=>n+r.wins,0)/SIMULATIONS,entry=(isTeam?model.teams:model.drivers)[index];let sum=0;for(const p of samples)sum+=p;
-  const row:PredictionRow={...entry,probability:probability*100,samplingError:Math.sqrt(probability*(1-probability)/SIMULATIONS)*100,mean:sum/SIMULATIONS,interval:[samples[Math.floor(SIMULATIONS*.05)],samples[Math.floor(SIMULATIONS*.95)]]};
+  // Aggregate in D1 so a smaller simulation batch does not create hundreds
+  // of decoded rows and transient arrays in the publishing invocation.
+  const stats=await database().prepare(`WITH batches AS (SELECT json_extract(body,?) AS samples,json_extract(body,?) AS wins,json_extract(body,'$.count') AS n FROM pipeline_artifacts WHERE run_id=? AND key LIKE 'sim:%'), points AS (SELECT CAST(x.value AS REAL) AS p FROM batches b,json_each(b.samples) x) SELECT SUM(wins) AS wins,SUM(n) AS n,(SELECT AVG(p) FROM points) AS mean,(SELECT p FROM points ORDER BY p LIMIT 1 OFFSET ${Math.floor(SIMULATIONS*.05)}) AS low,(SELECT p FROM points ORDER BY p LIMIT 1 OFFSET ${Math.floor(SIMULATIONS*.95)}) AS high FROM batches`).bind(`$.${kind}[${index}]`,`$.${winsKey}[${index}]`,t.run).first<{wins:number;n:number;mean:number;low:number;high:number}>();
+  if(stats?.n!==SIMULATIONS)throw Error('incomplete_simulations');
+  const probability=stats.wins/SIMULATIONS,entry=(isTeam?model.teams:model.drivers)[index];
+  const row:PredictionRow={...entry,probability:probability*100,samplingError:Math.sqrt(probability*(1-probability)/SIMULATIONS)*100,mean:stats.mean,interval:[stats.low,stats.high]};
   await put(t.run,'row:'+String(i).padStart(3,'0'),row);return i+1<model.drivers.length+model.teams.length?{...t,index:i+1}:next(t,'prediction');
  }
  if(t.stage==='prediction'){
@@ -107,7 +124,7 @@ export async function pipelineStep(t:PipelineTask):Promise<PipelineTask|null>{
   await database().prepare(`INSERT OR REPLACE INTO pipeline_artifacts(run_id,key,body) SELECT ?,'snapshot-body',json_object('schemaVersion',1,'data',json((SELECT body FROM pipeline_artifacts WHERE run_id=? AND key='data')),'prediction',json((SELECT body FROM pipeline_artifacts WHERE run_id=? AND key='prediction')),'hash',json_extract((SELECT body FROM pipeline_artifacts WHERE run_id=? AND key='meta'),'$.hash'))`).bind(t.run,t.run,t.run,t.run).run();return next(t,'snapshot-hash');
  }
  if(t.stage==='snapshot-hash'){
-  const row=await database().prepare("SELECT body FROM pipeline_artifacts WHERE run_id=? AND key='snapshot-body'").bind(t.run).first<{body:string}>();if(!row)throw Error('missing_snapshot');const hash=sha(row.body);
+  const result=await boundedHash(t,'snapshot-body');if(result.following)return result.following;const hash=result.hash;
   await database().batch([database().prepare("INSERT OR IGNORE INTO data_blobs(hash,body,created_at) SELECT ?,body,? FROM pipeline_artifacts WHERE run_id=? AND key='snapshot-body'").bind(hash,t.started,t.run),database().prepare("INSERT OR REPLACE INTO pipeline_artifacts(run_id,key,body) VALUES(?,'blob:snapshot.json',?)").bind(t.run,json(hash))]);return next(t,'history');
  }
  if(t.stage==='history'){const [prediction,meta,history]=await Promise.all([get<Prediction>(t.run,'prediction'),get<{hash:string;round:number}>(t.run,'meta'),live<{hash:string;season:number;round:number;prediction:Prediction}[]>('history.json')]);const item={hash:meta.hash,season:2026,round:meta.round,prediction};await blob(t.run,'history.json',[item,...history.filter(x=>x.hash!==item.hash||x.prediction.modelVersion!==prediction.modelVersion)].slice(0,10));return next(t,'status');}

@@ -6,11 +6,12 @@
   "compatibility_date":"2026-05-15",
   "compatibility_flags":["nodejs_compat"],
   "workers_dev":true,
+  "routes":[{"pattern":"f1.youkai-ou.com","custom_domain":true}],
   "assets":{"not_found_handling":"single-page-application","run_worker_first":["/api/*"]},
   "preview_urls":false,
   "vars":{"DATA_MODE":"real","ASSISTANT_ENABLED":"false","ASSISTANT_ORIGIN":"https://f1.youkai-ou.com","CLOUDFLARE_WORKERS_FREE_CONFIRMED":"true"},
   "d1_databases":[{"binding":"DB","database_name":"pitwall-f1-data","database_id":"6d705c6d-68a6-4780-98a6-e6717dd5d0e9","migrations_dir":"./drizzle"}],
-  "triggers":{"crons":[]},
+  "triggers":{"crons":["7,17,27 * * * *"]},
   "queues":{"producers":[{"binding":"PIPELINE","queue":"pitwall-f1-free-stages"}],"consumers":[{"queue":"pitwall-f1-free-stages","max_batch_size":1,"max_batch_timeout":1,"max_retries":3,"max_concurrency":1}]},
   "observability":{"enabled":true,"head_sampling_rate":0.1}
 }

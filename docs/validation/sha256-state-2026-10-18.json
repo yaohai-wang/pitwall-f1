@@ -1,0 +1,1 @@
+{"checks":50,"passed":true,"covered":["empty","known vector","Unicode","padding boundaries","random data","production snapshot","serialized continuation"]}
