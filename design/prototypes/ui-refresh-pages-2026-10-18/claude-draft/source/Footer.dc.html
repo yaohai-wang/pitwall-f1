@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>站点页脚</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<footer style="border-top: 1px solid #1d3740; background: #071115; font-family: 'Noto Sans SC', sans-serif; color: #eef2ee; -webkit-font-smoothing: antialiased">
+<div style="max-width: 1344px; margin: 0 auto; padding: 44px 48px 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 320px">
+<span style="display: flex; align-items: center; gap: 12px"><svg width="34" height="19" viewBox="0 0 40 22" aria-hidden="true"><path d="M9 0h9L10 22H0z" fill="#ef352f"/><path d="M22 0h8l-8 22h-8z" fill="#ef352f"/><path d="M34 0h6l-8 22h-6z" fill="#ef352f"/></svg><span style="font-size: 18px; font-weight: 700; letter-spacing: .06em">围场智析</span></span>
+<span style="color: #9db3b5; font-size: 14px">以热爱为起点，以证据为边界。</span>
+</div>
+<nav aria-label="页脚" style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #6f8a8e">数据</span><a href="#" style="color: #c9d6d4; font-size: 14px; text-decoration: none">方法与数据</a><a href="#" style="color: #c9d6d4; font-size: 14px; text-decoration: none">赛事数据库 Jolpica-F1</a><a href="#" style="color: #c9d6d4; font-size: 14px; text-decoration: none">官方素材来源</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #6f8a8e">浏览</span><a href="#" style="color: #c9d6d4; font-size: 14px; text-decoration: none">积分与同分规则</a><a href="#" style="color: #c9d6d4; font-size: 14px; text-decoration: none">重播开场</a><a href="#" style="color: #c9d6d4; font-size: 14px; text-decoration: none">关闭动效</a></div>
+</nav>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid #142b32; padding-top: 18px; font: 400 12px 'IBM Plex Mono', monospace; color: #6f8a8e">
+<span>© 2026 围场智析 · 独立车迷项目，非官方</span>
+<span>真实赛果 · 本地统计预测 · AI 只解释不改数</span>
+</div>
+</div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":250}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

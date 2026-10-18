@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>冠军预测</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0;background:#081419}
+a{color:#20d3c5}a:hover{color:#90f0e3}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+details[open] .chev{transform:rotate(45deg)}
+.chev{transition:transform .24s cubic-bezier(.2,.8,.2,1)}
+.gridbg{background-image:linear-gradient(rgba(157,179,181,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(157,179,181,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 100% at 15% 0%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 100% at 15% 0%,#000 20%,transparent 75%)}
+.thumb{transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.frow{transition:background .18s ease}
+.frow:hover{background:#10262d}
+.rng{transform-origin:left;animation:pw-grow 1s cubic-bezier(.2,.8,.2,1) both}
+.glow{position:relative;overflow:hidden}
+.glow::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s ease;background:radial-gradient(420px circle at 20% 0%,rgba(32,211,197,.14),transparent 62%)}
+.glow:hover::after{opacity:1}
+@keyframes pw-grow{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
+@keyframes pw-pulse{0%{box-shadow:0 0 0 0 rgba(32,211,197,.5)}100%{box-shadow:0 0 0 9px rgba(32,211,197,0)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #081419; color: #eef2ee; font-family: 'Noto Sans SC', sans-serif; font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums">
+<div style="position: sticky; top: 0; z-index: 30"><dc-import name="Header" active="championship" hint-size="100%,72px"></dc-import></div>
+
+<section style="position: relative; overflow: hidden">
+<div class="gridbg" aria-hidden="true" style="position: absolute; inset: 0"></div>
+<div aria-hidden="true" style="position: absolute; left: -200px; top: -380px; width: 1000px; height: 700px; background: radial-gradient(closest-side, rgba(32,211,197,.14), transparent)"></div>
+<div style="position: relative; max-width: 1344px; margin: 0 auto; padding: 48px 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">实验性 · 本地统计模型</span><span style="display: inline-flex; align-items: center; gap: 8px; height: 28px; padding: 0 12px; border: 1px solid #2a4b55; border-radius: 999px; font: 500 12px 'IBM Plex Mono', monospace; color: #c9d6d4"><span style="width: 6px; height: 6px; border-radius: 50%; background: #20d3c5; animation: pw-pulse 1.8s ease-out infinite"></span>v2 · 生成于 10-17 09:36 UTC</span></span>
+<h1 style="margin: 0; font-size: 72px; line-height: 1; font-weight: 900">冠军预测。</h1>
+<p style="margin: 0; color: #9db3b5; font-size: 16px">按当前积分和近期名次模拟剩余比赛 50,000 次。数字只来自模型，AI 只负责解释。</p>
+</div>
+<div role="tablist" aria-label="预测类型" style="position: relative; display: grid; grid-template-columns: repeat(2, 140px); padding: 4px; background: #0f2228; border: 1px solid #22404a">
+<span aria-hidden="true" class="thumb" style="position: absolute; top: 4px; left: 4px; width: 140px; height: 44px; background: #1a3a42; box-shadow: inset 0 -2px 0 #20d3c5; transform: {{thumbX}}"></span>
+<button type="button" role="tab" aria-selected="{{selD}}" onClick="{{showD}}" style="position: relative; height: 44px; border: 0; background: none; color: {{fgD}}; font: 500 15px 'Noto Sans SC'; cursor: pointer">车手冠军</button>
+<button type="button" role="tab" aria-selected="{{selC}}" onClick="{{showC}}" style="position: relative; height: 44px; border: 0; background: none; color: {{fgC}}; font: 500 15px 'Noto Sans SC'; cursor: pointer">车队冠军</button>
+</div>
+</div>
+</section>
+
+<main style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1px; background: #1d3740; border: 1px solid #1d3740">
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px 24px; background: #0b1b20"><span style="font: 500 12px 'IBM Plex Mono'; color: #9db3b5">剩余正赛</span><span style="font: 800 44px/1 'Barlow Condensed'">6</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px 24px; background: #0b1b20"><span style="font: 500 12px 'IBM Plex Mono'; color: #9db3b5">剩余冲刺赛</span><span style="font: 800 44px/1 'Barlow Condensed'">0</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px 24px; background: #0b1b20"><span style="font: 500 12px 'IBM Plex Mono'; color: #9db3b5">模拟次数</span><span style="font: 800 44px/1 'Barlow Condensed'">50,000</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px 24px; background: #0b1b20"><span style="font: 500 12px 'IBM Plex Mono'; color: #9db3b5">每站最多可得</span><span style="font: 800 44px/1 'Barlow Condensed'">{{maxPer}}</span></div>
+</section>
+
+<section style="display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px">
+<div class="glow" style="position: relative; display: flex; flex-direction: column; gap: 10px; padding: 32px; background: radial-gradient(520px 300px at 90% 0%, rgba(68,213,196,.26), transparent 70%), #0f2228; border: 1px solid #2c5a5a; overflow: hidden">
+<span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #44d5c4">模拟领先 · {{lead.team}}</span>
+<span style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 24px"><span style="font-size: 44px; font-weight: 900; line-height: 1.1">{{lead.name}}</span><span style="font: 800 96px/1 'Barlow Condensed'">{{lead.p}}<span style="font-size: 44px; color: #9db3b5">%</span></span></span>
+<span style="color: #c9d6d4; font-size: 16px">{{lead.text}}</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 32px; background: #0b1b20; border: 1px dashed #4a3d2c">
+<span style="display: inline-flex; align-items: center; gap: 8px; font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #e3bb83"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>数学上尚未锁定</span>
+<span style="font-size: 20px; font-weight: 700; line-height: 1.5">{{lock.title}}</span>
+<span style="color: #9db3b5; font-size: 14px">{{lock.text}}</span>
+</div>
+</section>
+
+<section aria-label="最终积分区间" style="display: flex; flex-direction: column; gap: 16px; margin-top: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 6px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">01 / 赛季结束时</span><h2 style="margin: 0; font-size: 36px; font-weight: 900; line-height: 1.1">最终积分会落在哪里</h2></div>
+<span style="display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; color: #9db3b5"><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 50%; border: 2px solid #eef2ee"></span>现在</span><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 28px; height: 8px; background: rgba(157,179,181,.45)"></span>90% 区间</span><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 2px; height: 14px; background: #eef2ee"></span>平均</span></span>
+</div>
+<div style="border: 1px solid #1d3740; overflow-x: auto">
+<div role="table" aria-label="{{chartLabel}}" style="min-width: 920px">
+<div role="row" style="display: grid; grid-template-columns: 220px 1fr 110px; align-items: center; height: 44px; padding: 0 24px; background: #0f2228; border-bottom: 1px solid #1d3740; font: 500 12px 'IBM Plex Mono', monospace; color: #9db3b5">
+<span role="columnheader">{{colName}}</span>
+<span role="columnheader" style="position: relative; height: 44px"><sc-for list="{{ticks}}" as="k" hint-placeholder-count="5"><span style="position: absolute; left: {{k.x}}; top: 14px; transform: translateX(-50%)">{{k.v}}</span></sc-for></span>
+<span role="columnheader" style="text-align: right">夺冠概率</span>
+</div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="10">
+<div role="row" class="frow" style="display: grid; grid-template-columns: 220px 1fr 110px; align-items: center; min-height: 52px; padding: 0 24px; border-bottom: 1px solid #142b32">
+<span role="cell" style="display: flex; align-items: center; gap: 12px"><span style="width: 3px; height: 22px; background: {{r.c}}"></span><span style="font-size: 15px; font-weight: 500">{{r.name}}</span></span>
+<span role="cell" aria-label="{{r.aria}}" style="position: relative; height: 52px">
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 25px; height: 1px; background: #142b32"></span>
+<span class="rng" style="position: absolute; left: {{r.lo}}; width: {{r.w}}; top: 19px; height: 14px; background: {{r.band}}; animation-delay: {{r.d}}"></span>
+<span style="position: absolute; left: {{r.mean}}; top: 15px; width: 2px; height: 22px; background: #eef2ee"></span>
+<span style="position: absolute; left: {{r.now}}; top: 19px; width: 10px; height: 10px; margin-left: -7px; border-radius: 50%; border: 2px solid #eef2ee; background: #081419"></span>
+<span style="position: absolute; left: {{r.lp}}; top: 14px; padding: 0 10px; transform: {{r.lt}}; font: 500 12px 'IBM Plex Mono'; color: #9db3b5; white-space: nowrap">{{r.label}}</span>
+</span>
+<span role="cell" style="text-align: right; font: 700 22px 'Barlow Condensed'; color: {{r.pc}}">{{r.prob}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<span style="color: #6f8a8e; font-size: 13px">{{more}}</span>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 14px; padding: 26px 28px; background: #0b1b20; border: 1px solid #1d3740; margin-top: 12px">
+<span style="display: flex; justify-content: space-between; align-items: center"><span style="display: inline-flex; align-items: center; gap: 8px; font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>AI 解读</span><span style="font: 400 12px 'IBM Plex Mono'; color: #6f8a8e">历史模型解读 · 10月13日</span></span>
+<p style="margin: 0; font-size: 17px; color: #dde6e3">领先车手保持积分优势，近期成绩支持其位置。样本试验显示结果无确定性。</p>
+<details style="border-top: 1px solid #1d3740; padding-top: 10px">
+<summary style="display: flex; justify-content: space-between; align-items: center; height: 32px; color: #9db3b5; font-size: 14px">这段解读怎么来的<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p style="margin: 6px 0 0; color: #9db3b5; font-size: 14px">由模型输出生成的文字说明，生成于上一版模型。积分和概率不经过 AI。</p>
+</details>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px; margin-top: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">02 / 模型靠不靠谱</span><h2 style="margin: 0; font-size: 36px; font-weight: 900; line-height: 1.1">历史回测</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 24px; background: #0f2228; border: 1px solid #22404a"><span style="font: 500 12px 'IBM Plex Mono'; color: #9db3b5">回测场次</span><span style="font: 800 52px/1 'Barlow Condensed'">12</span><span style="color: #9db3b5; font-size: 14px">从第 5 场开始，每场用赛前数据预测单场胜者</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 24px; background: #0f2228; border: 1px solid #22404a"><span style="font: 500 12px 'IBM Plex Mono'; color: #9db3b5">Brier 分数 · 越低越好</span>
+<span style="display: grid; grid-template-columns: 64px 1fr 52px; align-items: center; gap: 10px; font-size: 13px"><span>本模型</span><span style="height: 10px; background: #142b32"><span class="rng" style="display: block; height: 10px; width: 88.9%; background: #20d3c5"></span></span><span style="font: 700 18px 'Barlow Condensed'; text-align: right">0.848</span></span>
+<span style="display: grid; grid-template-columns: 64px 1fr 52px; align-items: center; gap: 10px; font-size: 13px; color: #9db3b5"><span>均匀基线</span><span style="height: 10px; background: #142b32"><span class="rng" style="display: block; height: 10px; width: 100%; background: #3d5a62"></span></span><span style="font: 700 18px 'Barlow Condensed'; text-align: right">0.955</span></span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 24px; background: #0f2228; border: 1px solid #22404a"><span style="font: 500 12px 'IBM Plex Mono'; color: #9db3b5">对数损失 · 越低越好</span>
+<span style="display: grid; grid-template-columns: 64px 1fr 52px; align-items: center; gap: 10px; font-size: 13px"><span>本模型</span><span style="height: 10px; background: #142b32"><span class="rng" style="display: block; height: 10px; width: 69.5%; background: #20d3c5"></span></span><span style="font: 700 18px 'Barlow Condensed'; text-align: right">2.149</span></span>
+<span style="display: grid; grid-template-columns: 64px 1fr 52px; align-items: center; gap: 10px; font-size: 13px; color: #9db3b5"><span>均匀基线</span><span style="height: 10px; background: #142b32"><span class="rng" style="display: block; height: 10px; width: 100%; background: #3d5a62"></span></span><span style="font: 700 18px 'Barlow Condensed'; text-align: right">3.091</span></span></div>
+</div>
+<p style="margin: 0; color: #6f8a8e; font-size: 13px">小样本单场胜者检验，不等于赛季概率已经校准。0% 与 100% 只是有限模拟中的频率，不代表不可能或必然。<a href="#" style="text-decoration: none">方法与数据 →</a></p>
+</section>
+</main>
+<dc-import name="Footer" hint-size="100%,200px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { view: 'd' };
+  }
+  renderVals() {
+    const C = { mercedes: '#44d5c4', ferrari: '#ef352f', mclaren: '#ff9418', red_bull: '#4974fa', rb: '#e4e7ed', alpine: '#e781b8', haas: '#bdc4cb', audi: '#ff623e', williams: '#448aff', aston_martin: '#249e83', cadillac: '#b7a77a' };
+    const T = { mercedes: '梅赛德斯', ferrari: '法拉利', mclaren: '迈凯伦', red_bull: '红牛', rb: '红牛二队', alpine: '阿尔派', haas: '哈斯', audi: '奥迪', williams: '威廉姆斯', aston_martin: '阿斯顿·马丁', cadillac: '凯迪拉克' };
+    const isD = this.state.view === 'd';
+    const D = [
+      ['安东内利', 'mercedes', 340, 393, 455, 424.2, '100%'], ['汉密尔顿', 'ferrari', 229, 261, 322, 290.3, '0%'], ['拉塞尔', 'mercedes', 238, 256, 316, 283.7, '0%'],
+      ['维斯塔潘', 'red_bull', 221, 251, 315, 282.0, '0%'], ['勒克莱尔', 'ferrari', 215, 243, 306, 273.1, '0%'], ['诺里斯', 'mclaren', 201, 220, 281, 249.0, '0%'],
+      ['皮亚斯特里', 'mclaren', 138, 153, 211, 180.0, '0%'], ['哈贾尔', 'red_bull', 97, 116, 178, 145.2, '0%'], ['劳森', 'rb', 75, 84, 139, 109.2, '0%'],
+      ['林德布拉德', 'rb', 38, 39, 86, 58.9, '0%']
+    ];
+    const K = [
+      ['mercedes', 578, 668, 749, 708.0, '99.99%'], ['red_bull', 332, 400, 484, 441.2, '0%'], ['ferrari', 444, 522, 606, 563.4, '<0.1%'],
+      ['mclaren', 339, 390, 471, 429.0, '0%'], ['rb', 100, 122, 193, 155.1, '0%'], ['alpine', 68, 73, 127, 96.5, '0%'],
+      ['haas', 30, 31, 78, 50.4, '0%'], ['audi', 23, 27, 80, 50.0, '0%'], ['williams', 12, 12, 46, 23.8, '0%'],
+      ['aston_martin', 7, 7, 34, 14.8, '0%'], ['cadillac', 0, 0, 25, 6.9, '0%']
+    ];
+    const max = isD ? 480 : 800;
+    const pct = (v) => (v / max * 100).toFixed(2) + '%';
+    const src = isD
+      ? D.map((d) => ({ name: d[0], team: d[1], now: d[2], lo: d[3], hi: d[4], mean: d[5], prob: d[6] }))
+      : K.map((k) => ({ name: T[k[0]], team: k[0], now: k[1], lo: k[2], hi: k[3], mean: k[4], prob: k[5] }));
+    src.sort((a, b) => b.mean - a.mean);
+    const rows = src.map((r, i) => ({
+      name: r.name, c: C[r.team],
+      lo: pct(r.lo), w: ((r.hi - r.lo) / max * 100).toFixed(2) + '%', hi: pct(r.hi), mean: pct(r.mean), now: pct(r.now),
+      lp: r.hi / max > 0.8 ? pct(Math.min(r.now, r.lo) - max * 0.012) : pct(r.hi), lt: r.hi / max > 0.8 ? 'translateX(-100%)' : 'none',
+      band: C[r.team] + '88', label: Math.round(r.mean) + ' · ' + r.lo + '–' + r.hi,
+      prob: r.prob, pc: r.prob === '0%' ? '#5d7276' : '#eef2ee', d: (i * 0.05).toFixed(2) + 's',
+      aria: r.name + '：现在 ' + r.now + ' 分，预计 ' + Math.round(r.mean) + ' 分，90% 区间 ' + r.lo + ' 到 ' + r.hi
+    }));
+    const tickVals = isD ? [0, 100, 200, 300, 400] : [0, 200, 400, 600, 800];
+    return {
+      rows,
+      ticks: tickVals.map((v) => ({ v: String(v), x: pct(v) })),
+      maxPer: isD ? '25' : '43',
+      colName: isD ? '车手 · 按预计积分' : '车队 · 按预计积分',
+      chartLabel: isD ? '车手最终积分预测区间' : '车队最终积分预测区间',
+      more: isD ? '只列预计前 10 位；其余 13 位车手展开查看。按预计积分排序，所以汉密尔顿排在拉塞尔前面。' : '车队每站最多可得 43 分（第一 + 第二）。',
+      lead: isD
+        ? { team: '梅赛德斯', name: '安东内利', p: '100', text: '50,000 次模拟里全部夺冠。预计最终 424 分，90% 区间 393–455。' }
+        : { team: '车队冠军', name: '梅赛德斯', p: '99.99', text: '50,000 次模拟里法拉利逆转 3 次。预计最终 708 分，90% 区间 668–749。' },
+      lock: isD
+        ? { title: '拉塞尔理论最高还能到 388 分，比安东内利现在的 340 分多。', text: '剩 6 站正赛、每站最多 25 分。100% 只表示模拟中没有出现逆转。' }
+        : { title: '法拉利理论最高还能到 702 分，超过梅赛德斯现在的 578 分。', text: '剩 6 站、每站最多 43 分。99.99% 来自模拟频率，不是数学结论。' },
+      thumbX: isD ? 'translateX(0)' : 'translateX(140px)',
+      selD: isD ? 'true' : 'false', selC: isD ? 'false' : 'true',
+      fgD: isD ? '#eef2ee' : '#9db3b5', fgC: isD ? '#9db3b5' : '#eef2ee',
+      showD: () => this.setState({ view: 'd' }), showC: () => this.setState({ view: 'c' })
+    };
+  }
+}
+</script>
+</body>
+</html>

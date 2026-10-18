@@ -1,9 +1,8 @@
 node_modules/
 .next/
 .env*
-!.env.example
-test-results/
-playwright-report/
+test-results
+playwright-report
 *.tsbuildinfo
 .DS_Store
 node_modules.nosync/
@@ -15,10 +14,10 @@ data/live/*.tmp
 
 node_modules*
 .next*
-.wrangler/
-tmp/
+.wrangler
+tmp
 .dev.vars*
-.openai/
+.openai
 .sites-runtime/
 .backups/
 

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>赛车升级 · 梅赛德斯</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0;background:#081419}
+a{color:#20d3c5}a:hover{color:#90f0e3}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+details[open] .chev{transform:rotate(180deg)}
+.chev{transition:transform .24s cubic-bezier(.2,.8,.2,1)}
+.part{transition:background .2s ease,border-color .2s ease}
+.part:hover{border-color:#44d5c4!important}
+.rd{transition:transform .2s ease}.rd:hover{transform:translateY(-2px)}
+.beam{transform-origin:top;animation:pw-beam 1.6s cubic-bezier(.2,.8,.2,1) both}
+.ring{animation:pw-ring 2.2s ease-out infinite}
+.sel{appearance:none;-webkit-appearance:none}
+@keyframes pw-beam{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes pw-ring{0%{box-shadow:0 0 0 0 rgba(68,213,196,.6)}100%{box-shadow:0 0 0 12px rgba(68,213,196,0)}}
+@keyframes pw-pulse{0%{box-shadow:0 0 0 0 rgba(227,187,131,.55)}100%{box-shadow:0 0 0 9px rgba(227,187,131,0)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #081419; color: #eef2ee; font-family: 'Noto Sans SC', sans-serif; font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums">
+<div style="position: sticky; top: 0; z-index: 30"><dc-import name="Header" active="upgrades" hint-size="100%,72px"></dc-import></div>
+
+<main style="max-width: 1344px; margin: 0 auto; padding: 28px 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<nav aria-label="面包屑" style="display: flex; align-items: center; gap: 10px; font: 500 12px 'IBM Plex Mono', monospace; color: #9db3b5"><a href="#" style="color: #9db3b5; text-decoration: none">全部车队</a><span>/</span><a href="#" style="color: #9db3b5; text-decoration: none">梅赛德斯</a><span>/</span><span style="color: #eef2ee">赛车升级</span></nav>
+<span style="display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 12px; border: 1px solid #2a4b55; border-radius: 999px; font: 500 12px 'IBM Plex Mono', monospace; color: #c9d6d4"><span style="width: 6px; height: 6px; border-radius: 50%; background: #20d3c5; box-shadow: 0 0 10px #20d3c5"></span>FIA 申报 · 复核于 10-16</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div style="display: flex; align-items: center; gap: 18px">
+<svg width="40" height="48" viewBox="0 0 44 52" aria-hidden="true"><path d="M0 0h44v38L22 52 0 38z" fill="#44d5c4"/><text x="22" y="27" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="17" fill="#06201d">MER</text></svg>
+<div style="display: flex; flex-direction: column"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #44d5c4">梅赛德斯 · 赛车升级</span><h1 style="margin: 0; font-size: 52px; line-height: 1.1; font-weight: 900">第 16 站 · 巴林大奖赛（马来西亚）</h1></div>
+</div>
+</div>
+
+<nav aria-label="车队页" style="display: flex; gap: 4px; border-bottom: 1px solid #1d3740">
+<a href="#" style="display: flex; align-items: center; height: 50px; padding: 0 20px; color: #9db3b5; text-decoration: none">概览</a>
+<a href="#" aria-current="page" style="position: relative; display: flex; align-items: center; height: 50px; padding: 0 20px; color: #eef2ee; font-weight: 500; text-decoration: none">赛车升级<span aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: #44d5c4; box-shadow: 0 0 12px rgba(68,213,196,.8)"></span></a>
+<a href="#" style="display: flex; align-items: center; height: 50px; padding: 0 20px; color: #9db3b5; text-decoration: none">新闻</a>
+<a href="#" style="display: flex; align-items: center; height: 50px; padding: 0 20px; color: #9db3b5; text-decoration: none">赛果</a>
+<a href="#" style="display: flex; align-items: center; height: 50px; padding: 0 20px; color: #9db3b5; text-decoration: none">车手</a>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<label style="display: flex; align-items: center; gap: 10px; font: 500 12px 'IBM Plex Mono', monospace; color: #9db3b5">赛季<span style="position: relative; display: inline-flex"><select class="sel" aria-label="赛季" style="height: 42px; min-width: 110px; padding: 0 40px; text-align: center; text-align-last: center; background: #0f2228; border: 1px solid #2a4b55; color: #eef2ee; font: 500 14px 'Noto Sans SC'"><option>2026</option></select><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9db3b5" stroke-width="2" aria-hidden="true" style="position: absolute; right: 14px; top: 14px; pointer-events: none"><path d="m6 9 6 6 6-6"/></svg></span></label>
+<label style="display: flex; align-items: center; gap: 10px; font: 500 12px 'IBM Plex Mono', monospace; color: #9db3b5">分站<span style="position: relative; display: inline-flex"><select class="sel" aria-label="分站" style="height: 42px; min-width: 300px; padding: 0 40px; text-align: center; text-align-last: center; background: #0f2228; border: 1px solid #2a4b55; color: #eef2ee; font: 500 14px 'Noto Sans SC'"><option>第 16 站 · 巴林大奖赛（马来西亚）</option></select><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9db3b5" stroke-width="2" aria-hidden="true" style="position: absolute; right: 14px; top: 14px; pointer-events: none"><path d="m6 9 6 6 6-6"/></svg></span></label>
+<div aria-label="逐站申报" style="margin-left: auto; display: flex; gap: 4px; align-items: center">
+<sc-for list="{{rail}}" as="r" hint-placeholder-count="17"><a href="#" class="rd" title="{{r.t}}" style="display: grid; place-items: center; width: 34px; height: 42px; font: 700 14px 'Barlow Condensed'; text-decoration: none; background: {{r.bg}}; color: {{r.fg}}; border: 1px solid {{r.bd}}">{{r.n}}</a></sc-for>
+</div>
+</div>
+<span style="display: flex; justify-content: flex-end; gap: 16px; font-size: 12px; color: #9db3b5; margin-top: -12px"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; background: #44d5c4"></span>本页</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border: 1px solid #44d5c4"></span>有申报</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; background: #0f2228; border: 1px solid #1d3740"></span>无记录</span></span>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<section aria-label="赛车部位" style="flex: 7 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 14px; position: sticky; top: 96px">
+<div style="position: relative; background: #0b1b20; border: 1px solid #1d3740; padding: 14px">
+<img src="/_blob/31bf707de333427eef89efe4d9eee66b" alt="梅赛德斯赛车与申报部位标注" style="width: 100%; display: block">
+<span style="position: absolute; left: 44%; top: 40%; width: 14px; height: 14px; border-radius: 50%; background: #44d5c4; transform: translate(-50%, -50%)" class="ring" aria-hidden="true"></span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<button type="button" class="part" aria-pressed="true" style="display: flex; align-items: center; justify-content: space-between; height: 52px; padding: 0 16px; background: #133a3a; border: 1px solid #44d5c4; color: #eef2ee; font: 500 15px 'Noto Sans SC'; cursor: pointer"><span style="display: flex; align-items: center; gap: 10px"><span style="font: 500 12px 'IBM Plex Mono'; color: #44d5c4">01</span>底板</span><span style="font: 700 16px 'Barlow Condensed'; color: #44d5c4">×4</span></button>
+<button type="button" class="part" style="display: flex; align-items: center; justify-content: space-between; height: 52px; padding: 0 16px; background: #0f2228; border: 1px solid #22404a; color: #c9d6d4; font: 500 15px 'Noto Sans SC'; cursor: pointer"><span style="display: flex; align-items: center; gap: 10px"><span style="font: 500 12px 'IBM Plex Mono'; color: #6f8a8e">02</span>悬挂</span><span style="font: 700 16px 'Barlow Condensed'; color: #9db3b5">×1</span></button>
+<button type="button" class="part" style="display: flex; align-items: center; justify-content: space-between; height: 52px; padding: 0 16px; background: #0f2228; border: 1px solid #22404a; color: #c9d6d4; font: 500 15px 'Noto Sans SC'; cursor: pointer"><span style="display: flex; align-items: center; gap: 10px"><span style="font: 500 12px 'IBM Plex Mono'; color: #6f8a8e">03</span>制动与冷却</span><span style="font: 700 16px 'Barlow Condensed'; color: #9db3b5">×1</span></button>
+<button type="button" class="part" style="display: flex; align-items: center; justify-content: space-between; height: 52px; padding: 0 16px; background: #0f2228; border: 1px solid #22404a; color: #c9d6d4; font: 500 15px 'Noto Sans SC'; cursor: pointer"><span style="display: flex; align-items: center; gap: 10px"><span style="font: 500 12px 'IBM Plex Mono'; color: #6f8a8e">04</span>车身附件</span><span style="font: 700 16px 'Barlow Condensed'; color: #9db3b5">×1</span></button>
+</div>
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; color: #9db3b5; font-size: 13px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>呼吸光圈 = 当前部位；点名称或光圈切换，右侧同步滚动。</p>
+</section>
+
+<section aria-label="升级解读" style="flex: 5 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; padding: 28px; background: {{t.bg}}; color: {{t.fg}}; border: 1px solid {{t.line}}">
+
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 22px; background: {{t.card}}; border: 1px solid {{t.line}}">
+<span style="display: flex; justify-content: space-between; align-items: center"><span style="display: inline-flex; align-items: center; gap: 8px; font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .12em; color: {{t.accent}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>本场升级概览 · AI 解读</span><span style="font: 400 12px 'IBM Plex Mono'; color: {{t.muted}}">已复核 10-16</span></span>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; font-weight: 500">梅赛德斯把底板、后悬挂整流罩、后轮罩翼片和后部车身一起调整，想让空气更顺畅地流向车尾，并让车底在更多状态下稳定产生下压力。</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<span style="display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 1px solid {{t.line}}"><span style="font-size: 13px; font-weight: 700">底板气流与抓地</span><span style="font-size: 13px; color: {{t.muted}}">若兑现，弯中可能更稳，抓地变化更好预判。</span></span>
+<span style="display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 1px solid {{t.line}}"><span style="font-size: 13px; font-weight: 700">车尾部件协同</span><span style="font-size: 13px; color: {{t.muted}}">若配合有效，车尾下压力可能更稳定。</span></span>
+</div>
+<details>
+<summary style="display: flex; justify-content: space-between; align-items: center; height: 36px; font-size: 14px; color: {{t.accent}}">条件、代价与验证方法<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: {{t.muted}}"><span>要看：不同速度、车高和姿态下气流是否仍稳定。</span><span>代价：部件相互影响，载荷目标不能相加；平衡和阻力仍需验证。</span><span>验证：在相近轮胎、油量和设置下比较气动载荷与车手弯中反馈。</span></div>
+</details>
+</div>
+
+<div style="display: flex; align-items: baseline; justify-content: space-between"><h2 style="margin: 0; font-size: 26px; font-weight: 900">底板 · 4 项</h2><a href="#" style="font: 400 12px 'IBM Plex Mono'; color: {{t.accent}}; text-decoration: none">FIA 文件 第 4 页 ↗</a></div>
+
+<ol style="position: relative; list-style: none; margin: 0; padding: 0 0 0 30px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: {{t.line}}"></span>
+<span aria-hidden="true" class="beam" style="position: absolute; left: 7px; top: 8px; height: 38%; width: 2px; background: linear-gradient({{t.accent}}, transparent); box-shadow: 0 0 10px {{t.accent}}"></span>
+
+<li style="position: relative; display: flex; flex-direction: column; gap: 10px; padding: 18px 20px; background: {{t.card}}; border: 1px solid {{t.accent}}">
+<span aria-hidden="true" style="position: absolute; left: -29px; top: 22px; width: 12px; height: 12px; border-radius: 50%; background: {{t.accent}}; box-shadow: 0 0 0 4px {{t.bg}}"></span>
+<span style="display: flex; justify-content: space-between"><span style="font-size: 18px; font-weight: 700">底板导流板</span><span style="font: 500 12px 'IBM Plex Mono'; color: {{t.muted}}">01 / 04</span></span>
+<span style="display: grid; grid-template-columns: 64px 1fr; gap: 6px 12px; font-size: 14px"><span style="color: {{t.muted}}">改动</span><span>重塑横向部件，并增加带开缝的上部竖向部件。</span><span style="color: {{t.muted}}">目的</span><span>改善局部压力分布，减少极端工况下的气流分离，并改善流向车尾的空气以增加载荷。</span></span>
+<span style="display: flex; gap: 8px; font: 400 12px 'IBM Plex Mono'; color: {{t.muted}}"><span style="padding: 2px 8px; border: 1px solid {{t.line}}">车队申报</span><span style="padding: 2px 8px; border: 1px solid {{t.line}}">收益未量化</span></span>
+</li>
+
+<li style="position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px 20px; border: 1px solid {{t.line}}">
+<span aria-hidden="true" style="position: absolute; left: -27px; top: 22px; width: 8px; height: 8px; border-radius: 50%; background: {{t.muted}}; box-shadow: 0 0 0 4px {{t.bg}}"></span>
+<span style="display: flex; justify-content: space-between"><span style="font-size: 17px; font-weight: 700">底板前缘</span><span style="font: 500 12px 'IBM Plex Mono'; color: {{t.muted}}">02 / 04</span></span>
+<span style="font-size: 14px; color: {{t.muted}}">重塑前缘，并增加将气流向下引导的部件。</span>
+</li>
+
+<li style="position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px 20px; border: 1px solid {{t.line}}">
+<span aria-hidden="true" style="position: absolute; left: -27px; top: 22px; width: 8px; height: 8px; border-radius: 50%; background: {{t.muted}}; box-shadow: 0 0 0 4px {{t.bg}}"></span>
+<span style="display: flex; justify-content: space-between"><span style="font-size: 17px; font-weight: 700">底板转角开缝</span><span style="font: 500 12px 'IBM Plex Mono'; color: {{t.muted}}">03 / 04</span></span>
+<span style="font-size: 14px; color: {{t.muted}}">增加开缝并重新塑形底板转角部件。</span>
+</li>
+
+<li style="position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px 20px; border: 1px solid {{t.line}}">
+<span aria-hidden="true" style="position: absolute; left: -27px; top: 22px; width: 8px; height: 8px; border-radius: 50%; background: {{t.muted}}; box-shadow: 0 0 0 4px {{t.bg}}"></span>
+<span style="display: flex; justify-content: space-between"><span style="font-size: 17px; font-weight: 700">底板与扩散器表面</span><span style="font: 500 12px 'IBM Plex Mono'; color: {{t.muted}}">04 / 04</span></span>
+<span style="font-size: 14px; color: {{t.muted}}">重新塑形扩散器顶部、侧壁及小翼。</span>
+</li>
+</ol>
+
+<div style="display: flex; flex-direction: column; border-top: 1px solid {{t.line}}">
+<span style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid {{t.line}}; font-size: 15px"><span><span style="font: 500 12px 'IBM Plex Mono'; color: {{t.muted}}; margin-right: 12px">悬挂</span>后悬挂气动整流罩</span><span style="color: {{t.muted}}">展开</span></span>
+<span style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid {{t.line}}; font-size: 15px"><span><span style="font: 500 12px 'IBM Plex Mono'; color: {{t.muted}}; margin-right: 12px">制动与冷却</span>后轮罩气动翼片</span><span style="color: {{t.muted}}">展开</span></span>
+<span style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid {{t.line}}; font-size: 15px"><span><span style="font: 500 12px 'IBM Plex Mono'; color: {{t.muted}}; margin-right: 12px">车身附件</span>后部车身外形</span><span style="color: {{t.muted}}">展开</span></span>
+</div>
+</section>
+</div>
+</main>
+<dc-import name="Footer" hint-size="100%,200px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"surface":{"editor":"enum","options":["dark","paper"],"default":"dark","section":"阅读面"},"$preview":{"width":1440,"height":1980}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const paper = (this.props.surface ?? 'dark') === 'paper';
+    const t = paper
+      ? { bg: '#f3f0e5', fg: '#13262b', muted: '#4f6468', line: '#d6d0bf', card: '#ebe6d6', accent: '#0d8077' }
+      : { bg: '#0b1b20', fg: '#eef2ee', muted: '#9db3b5', line: '#1d3740', card: '#0f2228', accent: '#44d5c4' };
+    const declared = { 16: 7, 17: 2 };
+    const rail = [];
+    for (let i = 1; i <= 17; i++) {
+      const n = declared[i];
+      const cur = i === 16;
+      rail.push({
+        n: String(i),
+        t: '第 ' + i + ' 站' + (n ? ' · ' + n + ' 项申报' : ' · 无记录'),
+        bg: cur ? '#44d5c4' : '#0f2228',
+        fg: cur ? '#06201d' : (n ? '#44d5c4' : '#5d7276'),
+        bd: cur || n ? '#44d5c4' : '#1d3740'
+      });
+    }
+    return { t, rail };
+  }
+}
+</script>
+</body>
+</html>

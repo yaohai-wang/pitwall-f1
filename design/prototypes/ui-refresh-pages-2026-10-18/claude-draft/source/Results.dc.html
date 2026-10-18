@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>比赛赛果 · 新加坡</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0;background:#081419}
+a{color:#20d3c5}a:hover{color:#90f0e3}
+.gridbg{background-image:linear-gradient(rgba(157,179,181,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(157,179,181,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 100% at 15% 0%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 100% at 15% 0%,#000 20%,transparent 75%)}
+.row{transition:background .18s ease}
+.row:hover{background:#10262d}
+.node{transition:transform .2s ease}.node:hover{transform:translateY(-2px)}
+.node:hover .city{color:#eef2ee}
+.trace{transform-origin:left;animation:pw-grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+.pod{transition:transform .24s cubic-bezier(.2,.8,.2,1)}
+.pod:hover{transform:translateY(-4px)}
+.rise{transform-origin:bottom;animation:pw-rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pw-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pw-rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes pw-ring{0%{box-shadow:0 0 0 0 rgba(73,116,250,.7)}100%{box-shadow:0 0 0 12px rgba(73,116,250,0)}}
+@keyframes pw-pulse{0%{box-shadow:0 0 0 0 rgba(227,187,131,.55)}100%{box-shadow:0 0 0 9px rgba(227,187,131,0)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #081419; color: #eef2ee; font-family: 'Noto Sans SC', sans-serif; font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums">
+<div style="position: sticky; top: 0; z-index: 30"><dc-import name="Header" active="results" hint-size="100%,72px"></dc-import></div>
+
+<section style="position: relative; overflow: hidden">
+<div class="gridbg" aria-hidden="true" style="position: absolute; inset: 0"></div>
+<div style="position: relative; max-width: 1344px; margin: 0 auto; padding: 48px 48px 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">2026 / 17 站已完赛 · 6 站待赛</span><span style="display: inline-flex; align-items: center; gap: 8px; height: 28px; padding: 0 12px; border: 1px solid #4a3d2c; border-radius: 999px; font: 500 12px 'IBM Plex Mono', monospace; color: #e3bb83"><span style="width: 6px; height: 6px; border-radius: 50%; background: #e3bb83; animation: pw-pulse 1.8s ease-out infinite"></span>已保存 · 10-14 01:28 UTC</span></span>
+<h1 style="margin: 0; font-size: 72px; line-height: 1; font-weight: 900">比赛赛果。</h1>
+</div>
+</section>
+
+<main style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 36px">
+
+<nav aria-label="分站" style="position: relative; overflow-x: auto; padding: 8px 0 4px">
+<div style="position: relative; display: grid; grid-template-columns: repeat(23, minmax(50px, 1fr)); min-width: 1150px">
+<span aria-hidden="true" style="position: absolute; left: 2%; right: 2%; top: 39px; height: 2px; background: repeating-linear-gradient(90deg, #2a4b55 0 6px, transparent 6px 12px)"></span>
+<span aria-hidden="true" class="trace" style="position: absolute; left: 2%; width: 71.5%; top: 39px; height: 2px; background: linear-gradient(90deg, rgba(32,211,197,.3), #20d3c5); box-shadow: 0 0 10px rgba(32,211,197,.6)"></span>
+<sc-for list="{{rail}}" as="r" hint-placeholder-count="23">
+<a href="#" class="node" title="{{r.t}}" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: {{r.fg}}">
+<span style="font: 700 15px 'Barlow Condensed'">{{r.n}}</span>
+<span style="width: {{r.size}}; height: {{r.size}}; margin: {{r.m}} 0; border-radius: 50%; background: {{r.dot}}; border: 2px solid {{r.ring}}; box-shadow: {{r.sh}}; animation: {{r.anim}}"></span>
+<span class="city" style="font-size: 12px; color: {{r.cc}}; white-space: nowrap">{{r.city}}</span>
+<span style="font: 400 11px 'IBM Plex Mono'; color: #5d7276">{{r.date}}</span>
+</a>
+</sc-for>
+</div>
+<span style="display: flex; gap: 18px; justify-content: flex-end; margin-top: 10px; font-size: 12px; color: #9db3b5"><span>圆点颜色 = 分站冠军车队</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; border: 2px dashed #3d5a62"></span>待赛</span></span>
+</nav>
+
+<section style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; border-top: 1px solid #1d3740; padding-top: 32px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #8ea8ff">第 17 站 · 冲刺周末</span>
+<h2 style="margin: 0; font-size: 52px; line-height: 1.1; font-weight: 900">新加坡大奖赛</h2>
+<span style="color: #9db3b5">滨海湾街道赛道 · 2026年10月11日</span>
+</div>
+<div role="tablist" aria-label="场次" style="display: flex; padding: 4px; background: #0f2228; border: 1px solid #22404a">
+<button type="button" role="tab" aria-selected="true" style="height: 42px; padding: 0 22px; border: 0; background: #1a3a42; box-shadow: inset 0 -2px 0 #20d3c5; color: #eef2ee; font: 500 14px 'Noto Sans SC'">正赛</button>
+<button type="button" role="tab" aria-selected="false" style="height: 42px; padding: 0 22px; border: 0; background: none; color: #9db3b5; font: 500 14px 'Noto Sans SC'">冲刺赛</button>
+<button type="button" role="tab" aria-selected="false" style="height: 42px; padding: 0 22px; border: 0; background: none; color: #9db3b5; font: 500 14px 'Noto Sans SC'">排位赛</button>
+</div>
+</section>
+
+<section aria-label="领奖台" style="display: grid; grid-template-columns: 1fr 1.2fr 1fr; align-items: end; gap: 16px">
+<a href="#" class="pod rise" style="animation-delay: .12s; position: relative; display: flex; flex-direction: column; justify-content: flex-end; height: 320px; overflow: hidden; background: radial-gradient(360px 260px at 70% 10%, rgba(239,53,47,.3), transparent 70%), #0f2228; border: 1px solid #3a2627; text-decoration: none; color: #eef2ee">
+<img src="/_blob/1619b453622417375bc6e3e9fae65d0d" alt="勒克莱尔" style="position: absolute; right: 16px; bottom: 74px; height: 230px; -webkit-mask-image: radial-gradient(ellipse 60% 66% at 50% 40%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 60% 66% at 50% 40%, #000 50%, transparent 100%)">
+<span aria-hidden="true" style="position: absolute; left: 18px; top: 6px; font: 800 140px/1 'Barlow Condensed'; color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.22)">2</span>
+<span style="position: relative; display: flex; flex-direction: column; gap: 2px; padding: 18px 22px; background: linear-gradient(transparent, rgba(8,20,25,.92) 30%)"><span style="font-size: 26px; font-weight: 900">勒克莱尔</span><span style="display: flex; justify-content: space-between; color: #9db3b5; font-size: 14px"><span>法拉利 · 发车 P2</span><span style="font: 500 14px 'IBM Plex Mono'; color: #eef2ee">+7.335</span></span></span>
+</a>
+<a href="#" class="pod rise" style="position: relative; display: flex; flex-direction: column; justify-content: flex-end; height: 400px; overflow: hidden; background: radial-gradient(460px 320px at 70% 10%, rgba(73,116,250,.42), transparent 70%), #0f2228; border: 1px solid #2f3f78; text-decoration: none; color: #eef2ee">
+<img src="/_blob/5ca38f2abe7bba72ada5b10f8448bd56" alt="维斯塔潘" style="position: absolute; right: 0; bottom: 80px; height: 320px; -webkit-mask-image: radial-gradient(ellipse 60% 66% at 50% 40%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 60% 66% at 50% 40%, #000 50%, transparent 100%)">
+<span aria-hidden="true" style="position: absolute; left: 18px; top: 6px; font: 800 180px/1 'Barlow Condensed'; color: transparent; -webkit-text-stroke: 1px rgba(142,168,255,.45)">1</span>
+<span style="position: relative; display: flex; flex-direction: column; gap: 2px; padding: 20px 24px; background: linear-gradient(transparent, rgba(8,20,25,.92) 30%)"><span style="font: 500 12px 'IBM Plex Mono'; letter-spacing: .14em; color: #8ea8ff">分站冠军</span><span style="font-size: 34px; font-weight: 900">维斯塔潘</span><span style="display: flex; justify-content: space-between; color: #9db3b5; font-size: 14px"><span>红牛 · 杆位发车</span><span style="font: 500 14px 'IBM Plex Mono'; color: #eef2ee">1:42:00.785</span></span></span>
+</a>
+<a href="#" class="pod rise" style="animation-delay: .24s; position: relative; display: flex; flex-direction: column; justify-content: flex-end; height: 280px; overflow: hidden; background: radial-gradient(360px 260px at 70% 10%, rgba(68,213,196,.3), transparent 70%), #0f2228; border: 1px solid #2c5a5a; text-decoration: none; color: #eef2ee">
+<img src="/_blob/369dcb43cbcf040634bc81b2a8dbc366" alt="安东内利" style="position: absolute; right: 24px; bottom: 74px; height: 190px; -webkit-mask-image: radial-gradient(ellipse 60% 66% at 50% 40%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 60% 66% at 50% 40%, #000 50%, transparent 100%)">
+<span aria-hidden="true" style="position: absolute; left: 18px; top: 6px; font: 800 120px/1 'Barlow Condensed'; color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.22)">3</span>
+<span style="position: relative; display: flex; flex-direction: column; gap: 2px; padding: 18px 22px; background: linear-gradient(transparent, rgba(8,20,25,.92) 30%)"><span style="font-size: 26px; font-weight: 900">安东内利</span><span style="display: flex; justify-content: space-between; color: #9db3b5; font-size: 14px"><span>梅赛德斯 · 发车 P4</span><span style="font: 500 14px 'IBM Plex Mono'; color: #eef2ee">+24.573</span></span></span>
+</a>
+</section>
+
+<section aria-label="完整名次" style="border: 1px solid #1d3740; overflow-x: auto">
+<div role="table" aria-label="新加坡大奖赛正赛名次" style="min-width: 960px">
+<div role="row" style="display: grid; grid-template-columns: 70px 1.6fr 1fr 150px 150px 70px 120px; align-items: center; height: 48px; padding: 0 24px; background: #0f2228; border-bottom: 1px solid #1d3740; font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .1em; color: #9db3b5">
+<span role="columnheader">名次</span><span role="columnheader">车手</span><span role="columnheader">车队</span><span role="columnheader">发车 → 完赛</span><span role="columnheader" style="text-align: right">用时 / 差距</span><span role="columnheader" style="text-align: right">积分</span><span role="columnheader" style="text-align: right">状态</span>
+</div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="22">
+<div role="row" class="row" style="display: grid; grid-template-columns: 70px 1.6fr 1fr 150px 150px 70px 120px; align-items: center; min-height: 54px; padding: 0 24px; border-bottom: 1px solid #142b32">
+<span role="cell" style="font: 700 21px 'Barlow Condensed'; color: {{r.pc}}">{{r.pos}}</span>
+<span role="cell" style="display: flex; align-items: center; gap: 12px"><span style="width: 3px; height: 24px; background: {{r.c}}"></span><span style="font-size: 16px; font-weight: 500">{{r.name}}</span><span style="font: 500 12px 'IBM Plex Mono'; color: #6f8a8e">{{r.code}}</span><sc-if value="{{r.fl}}" hint-placeholder-val="{{false}}"><span style="padding: 0 8px; border: 1px solid #b07cff; color: #cfa8ff; font-size: 12px">最快圈</span></sc-if></span>
+<span role="cell" style="color: #9db3b5; font-size: 14px">{{r.team}}</span>
+<span role="cell" style="display: flex; align-items: center; gap: 10px; font: 500 13px 'IBM Plex Mono'"><span style="color: #6f8a8e; width: 28px">P{{r.grid}}</span><span style="display: inline-flex; align-items: center; gap: 4px; min-width: 52px; color: {{r.dc}}">{{r.delta}}</span></span>
+<span role="cell" style="text-align: right; font: 500 13px 'IBM Plex Mono'; color: {{r.tc}}">{{r.time}}</span>
+<span role="cell" style="text-align: right; font: 700 19px 'Barlow Condensed'; color: {{r.ptc}}">{{r.pts}}</span>
+<span role="cell" style="display: flex; justify-content: flex-end"><span style="padding: 1px 10px; font-size: 12px; border: 1px solid {{r.sb}}; color: {{r.sc}}">{{r.st}}</span></span>
+</div>
+</sc-for>
+</div>
+</section>
+<p style="margin: 0; color: #6f8a8e; font-size: 13px">数据源 Jolpica-F1 · 采集于 2026-10-14 01:28 UTC · 被套圈车辆不显示差距</p>
+</main>
+<dc-import name="Footer" hint-size="100%,200px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2760}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const C = { mercedes: '#44d5c4', ferrari: '#ef352f', mclaren: '#ff9418', red_bull: '#4974fa', rb: '#e4e7ed', alpine: '#e781b8', haas: '#bdc4cb', audi: '#ff623e', williams: '#448aff', aston_martin: '#249e83', cadillac: '#b7a77a' };
+    const T = { mercedes: '梅赛德斯', ferrari: '法拉利', mclaren: '迈凯伦', red_bull: '红牛', rb: '红牛二队', alpine: '阿尔派', haas: '哈斯', audi: '奥迪', williams: '威廉姆斯', aston_martin: '阿斯顿·马丁', cadillac: '凯迪拉克' };
+    const R = [
+      ['VER', '维斯塔潘', 'red_bull', 1, 'F', '1:42:00.785', 25], ['LEC', '勒克莱尔', 'ferrari', 2, 'F', '+7.335', 18], ['ANT', '安东内利', 'mercedes', 4, 'F', '+24.573', 15],
+      ['NOR', '诺里斯', 'mclaren', 5, 'F', '+40.506', 12], ['PIA', '皮亚斯特里', 'mclaren', 6, 'F', '+49.644', 10], ['HAM', '汉密尔顿', 'ferrari', 3, 'F', '+53.188', 8],
+      ['LAW', '劳森', 'rb', 8, 'F', '+1:21.666', 6], ['HUL', '霍肯伯格', 'audi', 10, 'F', '+1:23.386', 4], ['RUS', '拉塞尔', 'mercedes', 19, 'F', '+1:24.677', 2],
+      ['HAD', '哈贾尔', 'red_bull', 22, 'F', '+1:30.862', 1], ['GAS', '加斯利', 'alpine', 7, 'L', '', 0], ['BEA', '贝尔曼', 'haas', 11, 'L', '', 0],
+      ['OCO', '奥康', 'haas', 12, 'L', '', 0], ['SAI', '塞恩斯', 'williams', 13, 'L', '', 0], ['LIN', '林德布拉德', 'rb', 9, 'L', '', 0],
+      ['ALO', '阿隆索', 'aston_martin', 20, 'L', '', 0], ['PER', '佩雷兹', 'cadillac', 17, 'L', '', 0], ['ALB', '阿尔本', 'williams', 16, 'R', '', 0],
+      ['BOT', '博塔斯', 'cadillac', 18, 'L', '', 0], ['STR', '斯特罗尔', 'aston_martin', 21, 'R', '', 0], ['COL', '科拉皮托', 'alpine', 15, 'R', '', 0],
+      ['BOR', '博托莱托', 'audi', 14, 'R', '', 0]
+    ];
+    const rows = R.map((r, i) => {
+      const pos = i + 1;
+      const d = r[3] - pos;
+      const st = r[4] === 'F' ? '完赛' : r[4] === 'L' ? '被套圈' : '退赛';
+      return {
+        pos: String(pos), code: r[0], name: r[1], team: T[r[2]], c: C[r[2]], grid: String(r[3]),
+        delta: d > 0 ? '▲ ' + d : d < 0 ? '▼ ' + (-d) : '—', dc: d > 0 ? '#5ee0a0' : d < 0 ? '#ff8c86' : '#5d7276',
+        time: r[5] || '—', tc: r[5] ? '#c9d6d4' : '#5d7276', pts: r[6] ? String(r[6]) : '0', ptc: r[6] ? '#eef2ee' : '#5d7276',
+        st, sb: r[4] === 'R' ? '#7a3431' : '#22404a', sc: r[4] === 'R' ? '#ff8c86' : r[4] === 'L' ? '#9db3b5' : '#5ee0a0',
+        pc: pos <= 3 ? '#eef2ee' : '#6f8a8e', fl: r[0] === 'LEC'
+      };
+    });
+    const cities = ['墨尔本', '上海', '铃鹿', '迈阿密', '蒙特利尔', '摩纳哥', '巴塞罗那', '红牛环', '银石', '斯帕', '布达佩斯', '赞德沃特', '蒙扎', '马德里', '巴库', '吉隆坡', '新加坡', '奥斯汀', '墨西哥', '圣保罗', '维加斯', '卢赛尔', '阿布扎比'];
+    const dates = ['03.08', '03.15', '03.29', '05.03', '05.24', '06.07', '06.14', '06.28', '07.05', '07.19', '07.26', '08.23', '09.06', '09.13', '09.26', '10.04', '10.11', '10.25', '11.01', '11.08', '11.22', '11.29', '12.06'];
+    const win = ['mercedes', 'mercedes', 'mercedes', 'mercedes', 'mercedes', 'mercedes', 'ferrari', 'mercedes', 'ferrari', 'mercedes', 'mclaren', 'mclaren', 'mercedes', 'mercedes', 'mercedes', 'red_bull', 'red_bull'];
+    const rail = cities.map((city, i) => {
+      const done = i < 17;
+      const cur = i === 16;
+      return {
+        n: 'R' + (i + 1), city, date: dates[i], t: '第 ' + (i + 1) + ' 站 · ' + city + (done ? '' : ' · 待赛'),
+        fg: cur ? '#eef2ee' : done ? '#9db3b5' : '#5d7276', cc: cur ? '#eef2ee' : done ? '#9db3b5' : '#5d7276',
+        dot: done ? C[win[i]] : '#081419', ring: cur ? '#ffffff' : done ? '#081419' : '#3d5a62',
+        size: cur ? '18px' : '12px', m: cur ? '0px' : '3px', sh: cur ? '0 0 16px rgba(73,116,250,.9)' : 'none',
+        anim: cur ? 'pw-ring 2s ease-out infinite' : 'none'
+      };
+    });
+    return { rows, rail };
+  }
+}
+</script>
+</body>
+</html>

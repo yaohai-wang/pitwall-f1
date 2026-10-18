@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>手机 · 积分榜</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0;background:#081419}
+a{color:#20d3c5}a:hover{color:#90f0e3}
+@keyframes pw-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 1720px; overflow: hidden; background: #081419; color: #eef2ee; font-family: 'Noto Sans SC', sans-serif; font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums">
+
+<header style="display: flex; align-items: center; gap: 10px; height: 60px; padding: 0 12px 0 18px; background: rgba(8,20,25,.85); border-bottom: 1px solid #1d3740">
+<svg width="32" height="18" viewBox="0 0 40 22" aria-hidden="true"><path d="M9 0h9L10 22H0z" fill="#ef352f"/><path d="M22 0h8l-8 22h-8z" fill="#ef352f"/><path d="M34 0h6l-8 22h-6z" fill="#ef352f"/></svg>
+<span style="flex: 1; font-size: 18px; font-weight: 700; letter-spacing: .06em">围场智析</span>
+<button type="button" aria-label="AI 助手" style="display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #2a4b55; background: #0f2228; color: #20d3c5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></button>
+<button type="button" aria-label="打开菜单" style="display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: none; color: #eef2ee"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+</header>
+
+<div style="padding: 22px 18px 0; display: flex; flex-direction: column; gap: 14px">
+<span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">2026 / 第 17 站后</span>
+<h1 style="margin: 0; font-size: 44px; line-height: 1.05; font-weight: 900">积分榜。</h1>
+<div role="tablist" aria-label="积分榜类型" style="position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 4px; background: #0f2228; border: 1px solid #22404a">
+<span aria-hidden="true" style="position: absolute; top: 4px; left: 4px; width: calc(50% - 4px); height: 40px; background: #1a3a42; box-shadow: inset 0 -2px 0 #20d3c5"></span>
+<button type="button" role="tab" aria-selected="true" style="position: relative; height: 40px; border: 0; background: none; color: #eef2ee; font: 500 14px 'Noto Sans SC'">车手</button>
+<button type="button" role="tab" aria-selected="false" style="position: relative; height: 40px; border: 0; background: none; color: #9db3b5; font: 500 14px 'Noto Sans SC'">车队</button>
+</div>
+
+<a href="#" style="position: relative; display: flex; align-items: flex-end; height: 156px; overflow: hidden; background: radial-gradient(260px 200px at 80% 0%, rgba(68,213,196,.35), transparent 70%), #0f2228; border: 1px solid #2c5a5a; text-decoration: none; color: #eef2ee">
+<img src="/_blob/369dcb43cbcf040634bc81b2a8dbc366" alt="安东内利" style="position: absolute; right: 8px; bottom: 0; height: 150px; -webkit-mask-image: radial-gradient(ellipse 52% 64% at 50% 44%, #000 42%, transparent 100%); mask-image: radial-gradient(ellipse 52% 64% at 50% 44%, #000 42%, transparent 100%)">
+<span aria-hidden="true" style="position: absolute; right: 120px; top: -10px; font: 800 120px/1 'Barlow Condensed'; color: transparent; -webkit-text-stroke: 1px rgba(68,213,196,.35)">12</span>
+<span style="position: relative; display: flex; flex-direction: column; gap: 2px; padding: 16px">
+<span style="font: 500 12px 'IBM Plex Mono', monospace; color: #44d5c4">P1 · 梅赛德斯</span>
+<span style="font-size: 24px; font-weight: 900">安东内利</span>
+<span style="display: flex; align-items: baseline; gap: 10px"><span style="font: 800 40px/1 'Barlow Condensed'">340</span><span style="color: #9db3b5; font-size: 13px">8 胜 · 领先 102</span></span>
+</span>
+</a>
+</div>
+
+<ol style="list-style: none; margin: 14px 0 0; padding: 0 18px; display: flex; flex-direction: column">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="22">
+<li style="display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 10px; min-height: 54px; border-bottom: 1px solid #142b32">
+<span style="font: 700 17px 'Barlow Condensed'; color: #9db3b5">{{r.pos}}</span>
+<span style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="display: flex; align-items: center; gap: 8px"><span style="width: 3px; height: 16px; background: {{r.color}}"></span><span style="font-size: 15px; font-weight: 500">{{r.name}}</span><span style="font: 400 12px 'IBM Plex Mono'; color: #6f8a8e">{{r.team}}</span></span>
+<span aria-hidden="true" style="height: 3px; background: #142b32"><span style="display: block; height: 3px; width: {{r.w}}; background: {{r.color}}; opacity: .8; transform-origin: left; animation: pw-grow .8s cubic-bezier(.2,.8,.2,1) both"></span></span>
+</span>
+<span style="display: flex; flex-direction: column; align-items: flex-end; line-height: 1.2"><span style="font: 700 19px 'Barlow Condensed'">{{r.pts}}</span><span style="font: 400 12px 'IBM Plex Mono'; color: #6f8a8e">{{r.gap}}</span></span>
+</li>
+</sc-for>
+</ol>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1720}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const C = { mercedes: '#44d5c4', ferrari: '#ef352f', mclaren: '#ff9418', red_bull: '#4974fa', rb: '#e4e7ed', alpine: '#e781b8', haas: '#bdc4cb', audi: '#ff623e', williams: '#448aff', aston_martin: '#249e83', cadillac: '#b7a77a' };
+    const T = { mercedes: '梅赛德斯', ferrari: '法拉利', mclaren: '迈凯伦', red_bull: '红牛', rb: '红牛二队', alpine: '阿尔派', haas: '哈斯', audi: '奥迪', williams: '威廉姆斯', aston_martin: '阿斯顿·马丁', cadillac: '凯迪拉克' };
+    const data = [
+      ['拉塞尔', 'mercedes', 238], ['汉密尔顿', 'ferrari', 229], ['维斯塔潘', 'red_bull', 221], ['勒克莱尔', 'ferrari', 215],
+      ['诺里斯', 'mclaren', 201], ['皮亚斯特里', 'mclaren', 138], ['哈贾尔', 'red_bull', 97], ['劳森', 'rb', 75],
+      ['加斯利', 'alpine', 41], ['林德布拉德', 'rb', 38], ['科拉皮托', 'alpine', 27], ['贝尔曼', 'haas', 23],
+      ['霍肯伯格', 'audi', 13], ['博托莱托', 'audi', 10], ['奥康', 'haas', 7], ['阿隆索', 'aston_martin', 7],
+      ['塞恩斯', 'williams', 7], ['阿尔本', 'williams', 5], ['角田裕毅', 'rb', 1], ['斯特罗尔', 'aston_martin', 0],
+      ['博塔斯', 'cadillac', 0], ['佩雷兹', 'cadillac', 0]
+    ];
+    return {
+      rows: data.map(([name, team, pts], i) => ({
+        pos: String(i + 2), name, team: T[team], color: C[team], pts: String(pts),
+        gap: '−' + (340 - pts), w: Math.max(1, Math.round(pts / 340 * 100)) + '%'
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

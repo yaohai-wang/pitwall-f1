@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>首页</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0;background:#081419}
+a{color:#20d3c5}a:hover{color:#90f0e3}
+.gridbg{background-image:linear-gradient(rgba(157,179,181,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(157,179,181,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 90% at 20% 0%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 70% 90% at 20% 0%,#000 25%,transparent 75%)}
+.w{display:inline-block;animation:pw-up .8s cubic-bezier(.2,.8,.2,1) both}
+.glow{position:relative;overflow:hidden}
+.glow::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s ease;background:radial-gradient(460px circle at 22% 0%,color-mix(in srgb,var(--c,#20d3c5) 20%,transparent),transparent 62%)}
+.glow:hover::after{opacity:1}
+.hbg{transition:border-color .24s ease,background .24s ease,transform .24s cubic-bezier(.2,.8,.2,1)}
+.hbg:hover{transform:translateY(-3px);border-color:transparent!important;background:linear-gradient(#0f2228,#0f2228) padding-box,linear-gradient(120deg,var(--c,#20d3c5),rgba(255,255,255,.5),var(--c,#20d3c5)) border-box!important}
+.hbg:hover .arrow{transform:translate(3px,-3px);color:#eef2ee}
+.arrow{transition:transform .24s cubic-bezier(.2,.8,.2,1),color .24s ease}
+.news .ghost{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.news:hover .ghost{transform:translateX(-18px)}
+.news:hover{border-color:#36606a!important}
+.marquee:hover .track{animation-play-state:paused}
+.bar{transform-origin:left;animation:pw-grow .9s cubic-bezier(.2,.8,.2,1) both}
+.col{transform-origin:bottom;animation:pw-rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pw-up{from{opacity:0;transform:translateY(16px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes pw-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pw-rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes pw-marquee{to{transform:translateX(-50%)}}
+@keyframes pw-pulse{0%{box-shadow:0 0 0 0 rgba(227,187,131,.55)}100%{box-shadow:0 0 0 9px rgba(227,187,131,0)}}
+@keyframes pw-spot{from{opacity:0;transform:translate(-80px,-60px) rotate(-24deg)}to{opacity:1;transform:rotate(-24deg)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #081419; color: #eef2ee; font-family: 'Noto Sans SC', sans-serif; font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums">
+<div style="position: sticky; top: 0; z-index: 30"><dc-import name="Header" active="home" hint-size="100%,72px"></dc-import></div>
+
+<section style="position: relative; overflow: hidden">
+<div class="gridbg" aria-hidden="true" style="position: absolute; inset: 0"></div>
+<div aria-hidden="true" style="position: absolute; left: -260px; top: -420px; width: 1100px; height: 760px; background: radial-gradient(closest-side, rgba(32,211,197,.16), transparent); filter: blur(10px); animation: pw-spot 1.4s cubic-bezier(.2,.8,.2,1) both"></div>
+<div style="position: relative; max-width: 1344px; margin: 0 auto; padding: 56px 48px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; flex: 1 1 640px">
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px">
+<span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">2026 赛季 / 发车阵容</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; height: 28px; padding: 0 12px; border: 1px solid #4a3d2c; border-radius: 999px; font: 500 12px 'IBM Plex Mono', monospace; color: #e3bb83"><span style="width: 6px; height: 6px; border-radius: 50%; background: #e3bb83; animation: pw-pulse 1.8s ease-out infinite"></span>已保存 · 第 17 站 · 10-14 01:28 UTC</span>
+</span>
+<h1 style="margin: 0; font-size: 88px; line-height: 1; font-weight: 900; letter-spacing: -.01em"><span class="w">众队同场。</span><span class="w" style="animation-delay: .14s; color: transparent; -webkit-text-stroke: 1.5px #eef2ee">各有篇章。</span></h1>
+<p style="margin: 0; color: #9db3b5; font-size: 17px">11 支车队，千万个细节。找到你的主场。</p>
+</div>
+<a href="#" class="hbg" style="--c: #ff9418; flex: 0 1 420px; display: flex; align-items: stretch; background: rgba(15,34,40,.85); border: 1px solid #22404a; text-decoration: none; color: #eef2ee; backdrop-filter: blur(8px)">
+<span style="display: flex; flex-direction: column; gap: 4px; padding: 22px 24px; flex: 1">
+<span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">下一站 · 第 18 站</span>
+<span style="font-size: 26px; font-weight: 700">美国大奖赛</span>
+<span style="color: #9db3b5; font-size: 14px">奥斯汀 · 10月25日 周日</span>
+<span style="margin-top: 8px; display: inline-flex; align-items: center; gap: 6px; color: #c9d6d4; font-size: 13px">完整赛历 <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+</span>
+<span style="display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 0 28px; border-left: 1px solid #22404a; background: rgba(8,20,25,.5)">
+<span style="font: 800 72px/1 'Barlow Condensed', sans-serif">07</span>
+<span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #9db3b5">天后发车</span>
+</span>
+</a>
+</div>
+</section>
+
+<div class="marquee" aria-label="最近分站冠军" style="border-top: 1px solid #1d3740; border-bottom: 1px solid #1d3740; background: #0a171b; overflow: hidden; display: flex; align-items: center; height: 52px">
+<span style="flex: none; height: 52px; display: flex; align-items: center; padding: 0 20px 0 48px; background: #0a171b; border-right: 1px solid #1d3740; font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #9db3b5; position: relative; z-index: 1">分站冠军</span>
+<div class="track" style="display: flex; gap: 44px; white-space: nowrap; padding-left: 28px; animation: pw-marquee 48s linear infinite; font-size: 14px; color: #c9d6d4">
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #4974fa; margin-right: 8px">R17</b>新加坡 · 维斯塔潘</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #4974fa; margin-right: 8px">R16</b>马来西亚 · 维斯塔潘</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #44d5c4; margin-right: 8px">R15</b>阿塞拜疆 · 拉塞尔</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #44d5c4; margin-right: 8px">R14</b>马德里 · 安东内利</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #44d5c4; margin-right: 8px">R13</b>蒙扎 · 安东内利</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #ff9418; margin-right: 8px">R12</b>赞德沃特 · 诺里斯</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #ff9418; margin-right: 8px">R11</b>布达佩斯 · 诺里斯</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #44d5c4; margin-right: 8px">R10</b>斯帕 · 安东内利</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #4974fa; margin-right: 8px">R17</b>新加坡 · 维斯塔潘</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #4974fa; margin-right: 8px">R16</b>马来西亚 · 维斯塔潘</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #44d5c4; margin-right: 8px">R15</b>阿塞拜疆 · 拉塞尔</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #44d5c4; margin-right: 8px">R14</b>马德里 · 安东内利</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #44d5c4; margin-right: 8px">R13</b>蒙扎 · 安东内利</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #ff9418; margin-right: 8px">R12</b>赞德沃特 · 诺里斯</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #ff9418; margin-right: 8px">R11</b>布达佩斯 · 诺里斯</span>
+<span><b style="font: 700 16px 'Barlow Condensed'; color: #44d5c4; margin-right: 8px">R10</b>斯帕 · 安东内利</span>
+</div>
+</div>
+
+<main style="max-width: 1344px; margin: 0 auto; padding: 40px 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 88px">
+
+<section aria-label="车队切片画廊" style="display: flex; flex-direction: column; gap: 12px">
+<img src="/_blob/f07275de32bf06c25b6cbd78bd659580" alt="11 支车队切片画廊" style="width: 100%; height: auto; display: block; border: 1px solid #1d3740">
+<div style="display: flex; justify-content: space-between; gap: 16px; font: 500 12px 'IBM Plex Mono', monospace; color: #6f8a8e"><span>一级方程式 · 官方赛车素材</span><span>选择你的车队，走进速度的幕后 →</span></div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">01 / 第 17 站后</span><h2 style="margin: 0; font-size: 40px; font-weight: 900; line-height: 1.1">赛季速览</h2></div>
+<span style="color: #9db3b5; font-size: 14px">每格都可点进完整页面</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px">
+
+<a href="#" class="hbg glow" style="--c: #44d5c4; grid-column: span 5; display: flex; flex-direction: column; gap: 18px; padding: 26px; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee; min-height: 260px">
+<span style="display: flex; align-items: center; justify-content: space-between"><span style="display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#20d3c5" stroke-width="1.8" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>车手积分榜</span><svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db3b5" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+<span style="display: flex; flex-direction: column; gap: 14px">
+<span style="display: grid; grid-template-columns: 24px 96px 1fr 52px; align-items: center; gap: 12px"><span style="font: 700 18px 'Barlow Condensed'; color: #9db3b5">1</span><span>安东内利</span><span style="height: 6px; background: #142b32"><span class="bar" style="display: block; height: 6px; width: 100%; background: #44d5c4"></span></span><span style="font: 700 22px 'Barlow Condensed'; text-align: right">340</span></span>
+<span style="display: grid; grid-template-columns: 24px 96px 1fr 52px; align-items: center; gap: 12px"><span style="font: 700 18px 'Barlow Condensed'; color: #9db3b5">2</span><span>拉塞尔</span><span style="height: 6px; background: #142b32"><span class="bar" style="display: block; height: 6px; width: 70%; background: #44d5c4; animation-delay: .06s"></span></span><span style="font: 700 22px 'Barlow Condensed'; text-align: right">238</span></span>
+<span style="display: grid; grid-template-columns: 24px 96px 1fr 52px; align-items: center; gap: 12px"><span style="font: 700 18px 'Barlow Condensed'; color: #9db3b5">3</span><span>汉密尔顿</span><span style="height: 6px; background: #142b32"><span class="bar" style="display: block; height: 6px; width: 67%; background: #ef352f; animation-delay: .12s"></span></span><span style="font: 700 22px 'Barlow Condensed'; text-align: right">229</span></span>
+<span style="display: grid; grid-template-columns: 24px 96px 1fr 52px; align-items: center; gap: 12px"><span style="font: 700 18px 'Barlow Condensed'; color: #9db3b5">4</span><span>维斯塔潘</span><span style="height: 6px; background: #142b32"><span class="bar" style="display: block; height: 6px; width: 65%; background: #4974fa; animation-delay: .18s"></span></span><span style="font: 700 22px 'Barlow Condensed'; text-align: right">221</span></span>
+</span>
+</a>
+
+<a href="#" class="hbg glow" style="--c: #ef352f; grid-column: span 4; display: flex; flex-direction: column; gap: 18px; padding: 26px; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee">
+<span style="display: flex; align-items: center; justify-content: space-between"><span style="display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#20d3c5" stroke-width="1.8" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg>车队积分榜</span><svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db3b5" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+<span style="display: flex; flex-direction: column; gap: 14px">
+<span style="display: flex; flex-direction: column; gap: 6px"><span style="display: flex; justify-content: space-between"><span>梅赛德斯</span><span style="font: 700 22px/1 'Barlow Condensed'">578</span></span><span style="height: 6px; background: #142b32"><span class="bar" style="display: block; height: 6px; width: 100%; background: #44d5c4"></span></span></span>
+<span style="display: flex; flex-direction: column; gap: 6px"><span style="display: flex; justify-content: space-between"><span>法拉利</span><span style="font: 700 22px/1 'Barlow Condensed'">444</span></span><span style="height: 6px; background: #142b32"><span class="bar" style="display: block; height: 6px; width: 77%; background: #ef352f; animation-delay: .06s"></span></span></span>
+<span style="display: flex; flex-direction: column; gap: 6px"><span style="display: flex; justify-content: space-between"><span>迈凯伦</span><span style="font: 700 22px/1 'Barlow Condensed'">339</span></span><span style="height: 6px; background: #142b32"><span class="bar" style="display: block; height: 6px; width: 59%; background: #ff9418; animation-delay: .12s"></span></span></span>
+</span>
+</a>
+
+<a href="#" class="hbg glow" style="--c: #20d3c5; grid-column: span 3; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 26px; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee">
+<span style="display: flex; align-items: center; justify-content: space-between"><span style="display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#20d3c5" stroke-width="1.8" aria-hidden="true"><path d="M4 20h16M6 16l4-5 3 3 5-7"/></svg>冠军预测</span><svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db3b5" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+<span style="display: flex; flex-direction: column; gap: 4px"><span style="font: 800 72px/1 'Barlow Condensed'">100<span style="font-size: 36px; color: #9db3b5">%</span></span><span style="font-size: 15px">安东内利</span><span style="color: #9db3b5; font-size: 13px">50,000 次模拟 · 实验性</span></span>
+</a>
+
+<a href="#" class="hbg glow" style="--c: #4974fa; grid-column: span 4; position: relative; display: flex; flex-direction: column; gap: 14px; padding: 26px; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee; min-height: 230px">
+<img src="/_blob/5ca38f2abe7bba72ada5b10f8448bd56" alt="" style="position: absolute; right: 0; bottom: 0; height: 190px; opacity: .9; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%)">
+<span style="position: relative; display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#20d3c5" stroke-width="1.8" aria-hidden="true"><path d="M4 21V4h7l1 2h8v9h-7l-1-2H4"/></svg>最新赛果</span>
+<span style="position: relative; font: 500 12px 'IBM Plex Mono', monospace; color: #9db3b5">R17 · 新加坡 · 10月11日</span>
+<span style="position: relative; display: flex; flex-direction: column; gap: 6px; margin-top: auto">
+<span style="display: flex; gap: 10px; align-items: baseline"><b style="font: 800 22px 'Barlow Condensed'; color: #4974fa">P1</b><span style="font-size: 18px; font-weight: 700">维斯塔潘</span></span>
+<span style="display: flex; gap: 10px; align-items: baseline; color: #c9d6d4"><b style="font: 700 18px 'Barlow Condensed'; color: #9db3b5">P2</b>勒克莱尔 <span style="font: 400 12px 'IBM Plex Mono'; color: #6f8a8e">+7.335</span></span>
+<span style="display: flex; gap: 10px; align-items: baseline; color: #c9d6d4"><b style="font: 700 18px 'Barlow Condensed'; color: #9db3b5">P3</b>安东内利 <span style="font: 400 12px 'IBM Plex Mono'; color: #6f8a8e">+24.573</span></span>
+</span>
+</a>
+
+<a href="#" class="hbg glow" style="--c: #20d3c5; grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 26px; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee">
+<span style="display: flex; align-items: center; justify-content: space-between"><span style="display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#20d3c5" stroke-width="1.8" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>赛车升级</span><svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db3b5" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+<span style="font: 500 12px 'IBM Plex Mono', monospace; color: #9db3b5">R17 · 新加坡 · FIA 申报</span>
+<span style="display: flex; align-items: baseline; gap: 10px"><span style="font: 800 64px/1 'Barlow Condensed'">5</span><span style="color: #9db3b5">项改动 · 3 支车队</span></span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 1px solid #22404a; font-size: 13px"><span style="width: 8px; height: 8px; background: #44d5c4"></span>梅赛德斯 2</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 1px solid #22404a; font-size: 13px"><span style="width: 8px; height: 8px; background: #4974fa"></span>红牛 2</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 1px solid #22404a; font-size: 13px"><span style="width: 8px; height: 8px; background: #ff9418"></span>迈凯伦 1</span>
+</span>
+</a>
+
+<a href="#" class="hbg glow" style="--c: #20d3c5; grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 26px; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee">
+<span style="display: flex; align-items: center; justify-content: space-between"><span style="display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#20d3c5" stroke-width="1.8" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2zM20 5a2 2 0 0 0-2-2h-5v18h5a2 2 0 0 0 2-2z"/></svg>积分与同分规则</span><svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db3b5" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+<span style="font: 500 12px 'IBM Plex Mono', monospace; color: #9db3b5">正赛前十得分 · 无最快圈奖励</span>
+<span aria-hidden="true" style="display: flex; align-items: flex-end; gap: 6px; height: 96px; margin-top: auto">
+<span class="col" style="flex: 1; height: 100%; background: linear-gradient(#20d3c5, rgba(32,211,197,.35))"></span>
+<span class="col" style="flex: 1; height: 72%; background: linear-gradient(#20d3c5, rgba(32,211,197,.35)); animation-delay: .04s"></span>
+<span class="col" style="flex: 1; height: 60%; background: linear-gradient(#20d3c5, rgba(32,211,197,.35)); animation-delay: .08s"></span>
+<span class="col" style="flex: 1; height: 48%; background: rgba(32,211,197,.4); animation-delay: .12s"></span>
+<span class="col" style="flex: 1; height: 40%; background: rgba(32,211,197,.4); animation-delay: .16s"></span>
+<span class="col" style="flex: 1; height: 32%; background: rgba(32,211,197,.4); animation-delay: .2s"></span>
+<span class="col" style="flex: 1; height: 24%; background: rgba(32,211,197,.4); animation-delay: .24s"></span>
+<span class="col" style="flex: 1; height: 16%; background: rgba(32,211,197,.4); animation-delay: .28s"></span>
+<span class="col" style="flex: 1; height: 8%; background: rgba(32,211,197,.4); animation-delay: .32s"></span>
+<span class="col" style="flex: 1; height: 4%; background: rgba(32,211,197,.4); animation-delay: .36s"></span>
+</span>
+<span style="display: flex; justify-content: space-between; font: 500 12px 'IBM Plex Mono', monospace; color: #6f8a8e"><span>25</span><span>18</span><span>15</span><span>12</span><span>10</span><span>8</span><span>6</span><span>4</span><span>2</span><span>1</span></span>
+</a>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">02 / 最新动态</span><h2 style="margin: 0; font-size: 40px; font-weight: 900; line-height: 1.1">围场速递</h2></div>
+<a href="#" style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none">全部新闻 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+
+<a href="#" class="news glow" style="--c: #bdc4cb; display: flex; flex-direction: column; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee">
+<span style="position: relative; height: 200px; overflow: hidden; background: repeating-linear-gradient(115deg, rgba(255,255,255,.035) 0 2px, transparent 2px 18px), linear-gradient(135deg, #59626a 0%, #1f292e 62%, #0f2228 100%)">
+<span class="ghost" aria-hidden="true" style="position: absolute; right: -10px; bottom: -34px; font: 800 168px/1 'Barlow Condensed'; letter-spacing: -.01em; color: transparent; -webkit-text-stroke: 1.2px rgba(255,255,255,.3)">HAAS</span>
+<span style="position: absolute; left: 18px; top: 18px; display: flex; gap: 6px"><span style="padding: 3px 10px; background: #bdc4cb; color: #0b1418; font-size: 12px; font-weight: 500">哈斯</span><span style="padding: 3px 10px; background: rgba(8,20,25,.7); color: #eef2ee; font-size: 12px">车手动态</span></span>
+</span>
+<span style="display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; flex: 1">
+<span style="font-size: 19px; font-weight: 700; line-height: 1.45">卡马拉回顾哈斯选拔测试：先适应，再发挥</span>
+<span style="color: #9db3b5; font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden">卡马拉表示，面对陌生赛道、赛车和团队，两天选拔测试让他压力很大，但他努力放松并运用以往经验。他希望尽快认识哈斯工厂团队；报道提到，年末新秀测试是下一步准备计划。</span>
+<span style="margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; font: 400 12px 'IBM Plex Mono', monospace; color: #6f8a8e"><span>2026-10-15 · 一级方程式</span><span>阅读原文 ↗</span></span>
+</span>
+</a>
+
+<a href="#" class="news glow" style="--c: #448aff; display: flex; flex-direction: column; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee">
+<span style="position: relative; height: 200px; overflow: hidden; background: repeating-linear-gradient(115deg, rgba(255,255,255,.035) 0 2px, transparent 2px 18px), linear-gradient(135deg, #1f4f9c 0%, #12253a 62%, #0f2228 100%)">
+<span class="ghost" aria-hidden="true" style="position: absolute; right: -10px; bottom: -34px; font: 800 120px/1 'Barlow Condensed'; color: transparent; -webkit-text-stroke: 1.2px rgba(255,255,255,.3)">WILLIAMS</span>
+<span style="position: absolute; left: 18px; top: 18px; display: flex; gap: 6px"><span style="padding: 3px 10px; background: #448aff; color: #06121a; font-size: 12px; font-weight: 500">威廉姆斯</span><span style="padding: 3px 10px; background: rgba(8,20,25,.7); color: #eef2ee; font-size: 12px">车队动态</span></span>
+</span>
+<span style="display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; flex: 1">
+<span style="font-size: 19px; font-weight: 700; line-height: 1.45">威廉姆斯公布建队五十周年计划</span>
+<span style="color: #9db3b5; font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden">威廉姆斯计划在2027年通过伦敦历史赛车展览等活动纪念车队五十周年，并让车迷参与选择英国站涂装。车队还确认明年赛车将采用纪念性的型号命名。</span>
+<span style="margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; font: 400 12px 'IBM Plex Mono', monospace; color: #6f8a8e"><span>2026-10-15 · 一级方程式</span><span>阅读原文 ↗</span></span>
+</span>
+</a>
+
+<a href="#" class="news glow" style="--c: #ef352f; display: flex; flex-direction: column; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee">
+<span style="position: relative; height: 200px; overflow: hidden; background: repeating-linear-gradient(115deg, rgba(255,255,255,.035) 0 2px, transparent 2px 18px), linear-gradient(115deg, #59626a 0%, #2a3136 49.8%, #8f1d19 50.2%, #3a1214 100%)">
+<span class="ghost" aria-hidden="true" style="position: absolute; right: -10px; bottom: -34px; font: 800 168px/1 'Barlow Condensed'; color: transparent; -webkit-text-stroke: 1.2px rgba(255,255,255,.3)">HAAS</span>
+<span style="position: absolute; left: 18px; top: 18px; display: flex; gap: 6px"><span style="padding: 3px 10px; background: #bdc4cb; color: #0b1418; font-size: 12px; font-weight: 500">哈斯</span><span style="padding: 3px 10px; background: #ef352f; color: #ffffff; font-size: 12px; font-weight: 500">法拉利</span><span style="padding: 3px 10px; background: rgba(8,20,25,.7); color: #eef2ee; font-size: 12px">阵容与合同</span></span>
+</span>
+<span style="display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; flex: 1">
+<span style="font-size: 19px; font-weight: 700; line-height: 1.45">哈斯签下卡马拉，明年接替奥康</span>
+<span style="color: #9db3b5; font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden">哈斯确认与法拉利青训车手拉斐尔·卡马拉签订多年合约，他将在2027年进入一级方程式。小松礼雄称赞他在旧款赛车测试中的适应能力；奥康已确认赛季末离队。</span>
+<span style="margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; font: 400 12px 'IBM Plex Mono', monospace; color: #6f8a8e"><span>2026-10-15 · 一级方程式</span><span>阅读原文 ↗</span></span>
+</span>
+</a>
+</div>
+</section>
+</main>
+<dc-import name="Footer" hint-size="100%,200px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2760}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -627,7 +627,7 @@ reduced-motion 下没有驶来和漂移，但入口完整可用。
 
 交付实际源代码，而不是只交设计文档。
 README 写出安装、启动、测试和构建命令。
-.env.example 不含真实密钥。
+config/environment.example 不含真实密钥（GitHub 导入时从 .env.example 改名，所有 .env* 路径均排除）。
 包含可复现的 demo fixtures、类型契约、资产 manifest 与来源说明。
 保留完整需求、阶段进度、真实截图、已知问题和待补素材表。
 图片路径真实存在，不引用仅存在于聊天上下文的 opaque ID 或其他环境的 /mnt/data 路径。

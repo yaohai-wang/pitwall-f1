@@ -26,7 +26,7 @@ PAID_AI_DISABLED=1 pnpm data:watch # 手动本地监听；每日任务以线上�
 PAID_AI_DISABLED=1 node scripts/daily-preflight.mjs  # 每日先核对线上版本
 ```
 
-配置模板见 `.env.example`。秘密只保存在被忽略的 `.env.local` 或后续 Cloudflare secret，不使用 `NEXT_PUBLIC_*`。网页问答固定使用 `gpt-6-luna`，仅访客主动请求时调用，保留既有每日八次限制与来源校验。每日新闻、赛事解读、升级解读由 Codex 自行撰写，不调用模型 API；历史 Cloudflare/Luna 内容保留原署名。
+配置模板见 `config/environment.example`。秘密只保存在被忽略的 `.env.local` 或后续 Cloudflare secret，不使用 `NEXT_PUBLIC_*`。网页问答固定使用 `gpt-6-luna`，仅访客主动请求时调用，保留既有每日八次限制与来源校验。每日新闻、赛事解读、升级解读由 Codex 自行撰写，不调用模型 API；历史 Cloudflare/Luna 内容保留原署名。
 
 已按 Workers Free 约束部署，未购买或升级套餐。页面走静态资源，256 次模拟分为独立 Queue 调用；实际云端 CPU、验收和未完成项见 [线上验收](docs/DEPLOY_VALIDATION_2026-10-18.md)。源站失败保留最后成功资料；真实模式与 DEMO 隔离。数值模型与来源见 [LIVE_INTEGRATION.md](docs/LIVE_INTEGRATION.md)。
 
@@ -48,7 +48,7 @@ Playwright 使用本机 Chromium；也可通过 `PLAYWRIGHT_CHROMIUM_EXECUTABLE`
 - 比赛与积分：Jolpica-F1。正式赛车图片：F1 官网，保留原始车队涂装；远程图片不可用时显示明确空状态。
 - 围场新闻展示核验过的车手/车队报道；逐站名次移至独立 results 页面。升级页提供逐站升级包的通俗 AI 预测和已核验的具体部件解读，不发布虚构收益。
 - 冠军概率由实验性数值模型生成；AI 只解释，不修改积分或概率。回测为小样本单场胜者检验，不等于赛季概率已经校准。
-- 真实数据快照和预测历史为本地文件；尚未部署 PostgreSQL/队列或公开后台。未部署公网、未推送远程仓库。
+- 真实数据快照和预测历史保留在项目内；线上使用 Cloudflare Worker、D1 与 Queues，实际状态见部署报告。私有 GitHub 导入的范围与检查见 [导入记录](docs/GITHUB_IMPORT_2026-10-18.md)。
 - 车队官方素材权利归原权利人；来源与范围见 [OFFICIAL_ASSETS.md](docs/OFFICIAL_ASSETS.md)。原演示素材记录见 [ASSET_MANIFEST.md](docs/ASSET_MANIFEST.md)。
 
 ## 本机 iCloud 目录

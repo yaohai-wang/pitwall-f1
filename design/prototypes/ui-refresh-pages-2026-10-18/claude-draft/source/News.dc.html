@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>围场新闻</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0;background:#081419}
+a{color:#20d3c5}a:hover{color:#90f0e3}
+.gridbg{background-image:linear-gradient(rgba(157,179,181,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(157,179,181,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 100% at 15% 0%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 100% at 15% 0%,#000 20%,transparent 75%)}
+.chip{transition:border-color .2s ease,background .2s ease,color .2s ease}
+.chip:hover{border-color:#5d7276!important;color:#eef2ee!important}
+.card{transition:transform .24s cubic-bezier(.2,.8,.2,1),border-color .24s ease}
+.card:hover{transform:translateY(-3px);border-color:#36606a!important}
+.card:hover .t{color:#ffffff}
+.feat img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.feat:hover img{transform:scale(1.04)}
+.hbg{transition:border-color .24s ease,background .24s ease}
+.hbg:hover{border-color:transparent!important;background:linear-gradient(#0f2228,#0f2228) padding-box,linear-gradient(120deg,#20d3c5,rgba(255,255,255,.5),#20d3c5) border-box!important}
+.in{animation:pw-up .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pw-up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pw-ph{0%,28%{transform:translateY(0)}33%,61%{transform:translateY(-100%)}66%,95%{transform:translateY(-200%)}100%{transform:translateY(-300%)}}
+@keyframes pw-pulse{0%{box-shadow:0 0 0 0 rgba(227,187,131,.55)}100%{box-shadow:0 0 0 9px rgba(227,187,131,0)}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #081419; color: #eef2ee; font-family: 'Noto Sans SC', sans-serif; font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums">
+<div style="position: sticky; top: 0; z-index: 30"><dc-import name="Header" active="news" hint-size="100%,72px"></dc-import></div>
+
+<section style="position: relative; overflow: hidden">
+<div class="gridbg" aria-hidden="true" style="position: absolute; inset: 0"></div>
+<div style="position: relative; max-width: 1344px; margin: 0 auto; padding: 48px 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px"><span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #20d3c5">FROM THE PADDOCK</span><span style="display: inline-flex; align-items: center; gap: 8px; height: 28px; padding: 0 12px; border: 1px solid #4a3d2c; border-radius: 999px; font: 500 12px 'IBM Plex Mono', monospace; color: #e3bb83"><span style="width: 6px; height: 6px; border-radius: 50%; background: #e3bb83; animation: pw-pulse 1.8s ease-out infinite"></span>新闻核验于 10-16</span></span>
+<h1 style="margin: 0; font-size: 72px; line-height: 1; font-weight: 900">围场新闻。</h1>
+<p style="margin: 0; color: #9db3b5; font-size: 16px">车手与车队动态 · 采访、研发、阵容和围场故事。只收录已核验的报道，全文请看原站。</p>
+</div>
+<a href="#" class="hbg" style="display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px; border: 1px solid #2a4b55; background: #0f2228; color: #eef2ee; font-size: 14px; text-decoration: none">逐站名次在赛果页 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+</div>
+</section>
+
+<main style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 36px">
+
+<a href="#" class="feat" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee; overflow: hidden">
+<span style="position: relative; overflow: hidden; min-height: 340px"><img src="/_blob/39f0597793e8be7e713613031cbfd714" alt="红牛赛车在新加坡夜赛中过弯" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: 18px; top: 18px; padding: 3px 10px; background: #4974fa; color: #ffffff; font-size: 12px; font-weight: 500">焦点 · 红牛</span></span>
+<span style="display: flex; flex-direction: column; gap: 16px; padding: 36px 40px">
+<span style="font: 500 12px 'IBM Plex Mono', monospace; letter-spacing: .12em; color: #20d3c5">技术与研发 · 2026-10-14</span>
+<span style="font-size: 34px; font-weight: 900; line-height: 1.3">红牛升级方向：让赛车更容易驾驶</span>
+<span style="color: #9db3b5; font-size: 16px">F1 的技术报道把近期进步与巴库升级联系起来。维斯塔潘表示，赛车的可驾驶性和可预测性有所改善；公开内容未提供可隔离的升级圈速收益。</span>
+<span style="margin-top: auto; display: flex; gap: 20px; align-items: center; font-size: 14px"><span style="color: #20d3c5">阅读原文 ↗</span><span style="color: #6f8a8e; font: 400 12px 'IBM Plex Mono'">来源 · 一级方程式官网</span></span>
+</span>
+</a>
+
+<section aria-label="筛选" style="position: sticky; top: 72px; z-index: 20; display: flex; flex-direction: column; gap: 14px; padding: 18px 0; background: rgba(8,20,25,.92); backdrop-filter: blur(10px); border-bottom: 1px solid #1d3740">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<label style="position: relative; flex: 0 1 380px; display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 12px 0 14px; background: #0f2228; border: 1px solid #2a4b55">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9db3b5" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<span aria-hidden="true" style="position: relative; flex: 1; height: 24px; overflow: hidden; color: #6f8a8e; font-size: 14px"><span style="position: absolute; inset: 0; display: flex; flex-direction: column; animation: pw-ph 9s cubic-bezier(.6,0,.2,1) infinite"><span style="height: 24px; flex: none">搜索：卡马拉</span><span style="height: 24px; flex: none">搜索：新加坡策略</span><span style="height: 24px; flex: none">搜索：续约</span></span></span>
+<input aria-label="搜索新闻" style="position: absolute; inset: 0; opacity: 0; width: 100%">
+<span style="font: 500 12px 'IBM Plex Mono'; color: #6f8a8e; border: 1px solid #2a4b55; padding: 0 6px">/</span>
+</label>
+<div role="radiogroup" aria-label="新闻类型" style="display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: #0f2228; border: 1px solid #22404a">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="6">
+<button type="button" role="radio" aria-checked="{{c.on}}" onClick="{{c.pick}}" style="height: 36px; padding: 0 14px; border: 0; background: {{c.bg}}; box-shadow: {{c.sh}}; color: {{c.fg}}; font: 500 13px 'Noto Sans SC'; cursor: pointer">{{c.label}}</button>
+</sc-for>
+</div>
+<span style="margin-left: auto; font: 500 12px 'IBM Plex Mono'; color: #9db3b5">{{count}} 条报道</span>
+</div>
+<div role="radiogroup" aria-label="车队" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{teams}}" as="t" hint-placeholder-count="12">
+<button type="button" role="radio" aria-checked="{{t.on}}" class="chip" onClick="{{t.pick}}" style="display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid {{t.bd}}; background: {{t.bg}}; color: {{t.fg}}; font: 400 13px 'Noto Sans SC'; cursor: pointer"><span style="width: 8px; height: 8px; border-radius: 50%; background: {{t.dot}}"></span>{{t.label}}<span style="font: 500 12px 'IBM Plex Mono'; color: #6f8a8e">{{t.n}}</span></button>
+</sc-for>
+</div>
+</section>
+
+<sc-if value="{{empty}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 64px 0; border: 1px dashed #22404a; color: #9db3b5"><span>这个筛选下暂时没有已核验的报道。</span><button type="button" onClick="{{reset}}" style="height: 40px; padding: 0 18px; border: 1px solid #2a4b55; background: #0f2228; color: #eef2ee; font: 500 14px 'Noto Sans SC'; cursor: pointer">清除筛选</button></div>
+</sc-if>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 20px">
+<sc-for list="{{items}}" as="it" hint-placeholder-count="9">
+<a href="#" class="card in" style="display: flex; flex-direction: column; background: #0f2228; border: 1px solid #22404a; text-decoration: none; color: #eef2ee; animation-delay: {{it.d}}">
+<span aria-hidden="true" style="height: 3px; background: {{it.stripe}}"></span>
+<span style="display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; flex: 1">
+<span style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px"><sc-for list="{{it.tags}}" as="g" hint-placeholder-count="1"><span style="display: inline-flex; align-items: center; gap: 6px; color: #c9d6d4"><span style="width: 8px; height: 8px; border-radius: 50%; background: {{g.c}}"></span>{{g.n}}</span></sc-for><span style="color: #6f8a8e">·</span><span style="color: #20d3c5">{{it.cat}}</span></span>
+<span class="t" style="font-size: 19px; font-weight: 700; line-height: 1.45; transition: color .2s ease">{{it.title}}</span>
+<span style="color: #9db3b5; font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden">{{it.sum}}</span>
+<span style="margin-top: auto; padding-top: 6px; display: flex; justify-content: space-between; font: 400 12px 'IBM Plex Mono', monospace; color: #6f8a8e"><span>{{it.date}} · 一级方程式</span><span>阅读原文 ↗</span></span>
+</span>
+</a>
+</sc-for>
+</div>
+</main>
+<dc-import name="Footer" hint-size="100%,200px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2480}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { team: 'all', cat: 'all' };
+  }
+  renderVals() {
+    const C = { mercedes: '#44d5c4', ferrari: '#ef352f', mclaren: '#ff9418', 'red-bull': '#4974fa', 'racing-bulls': '#e4e7ed', alpine: '#e781b8', haas: '#bdc4cb', audi: '#ff623e', williams: '#448aff', 'aston-martin': '#249e83', cadillac: '#b7a77a' };
+    const N = { mercedes: '梅赛德斯', ferrari: '法拉利', mclaren: '迈凯伦', 'red-bull': '红牛', 'racing-bulls': '红牛二队', alpine: '阿尔派', haas: '哈斯', audi: '奥迪', williams: '威廉姆斯', 'aston-martin': '阿斯顿·马丁', cadillac: '凯迪拉克' };
+    const K = { driver: '车手动态', team: '车队动态', technical: '技术与研发', lineup: '阵容与合同', analysis: '观点与分析' };
+    const all = [
+      ['2026-10-15', 'driver', ['haas'], '卡马拉回顾哈斯选拔测试：先适应，再发挥', '卡马拉表示，面对陌生赛道、赛车和团队，两天选拔测试让他压力很大，但他努力放松并运用以往经验。他希望尽快认识哈斯工厂团队。'],
+      ['2026-10-15', 'team', ['williams'], '威廉姆斯公布建队五十周年计划', '威廉姆斯计划在2027年通过伦敦历史赛车展览等活动纪念车队五十周年，并让车迷参与选择英国站涂装。'],
+      ['2026-10-15', 'lineup', ['haas', 'ferrari'], '哈斯签下卡马拉，明年接替奥康', '哈斯确认与法拉利青训车手拉斐尔·卡马拉签订多年合约，他将在2027年进入一级方程式；奥康已确认赛季末离队。'],
+      ['2026-10-15', 'team', ['mercedes'], '沃尔夫谈队内竞争：规则要公开说清', '沃尔夫回忆，普罗斯特关于队内偏袒疑虑的经历，让他更重视透明沟通。若需要车手配合，就应明确说明规则。'],
+      ['2026-10-14', 'team', ['red-bull'], '梅基斯与红牛续约至2031赛季', '红牛确认，梅基斯将继续担任车队领队和首席执行官至2031赛季。'],
+      ['2026-10-14', 'driver', ['red-bull'], '梅基斯就连续机械故障向哈贾尔致歉', '梅基斯承认，动力单元、变速箱及其他故障限制了哈贾尔在新加坡的有效练习，并感谢车库两侧技师共同抢修。'],
+      ['2026-10-13', 'analysis', ['ferrari'], '帕尔默复盘汉密尔顿的新加坡策略选择', '帕尔默的评论聚焦虚拟安全车期间没有进站的决定，以及随后软胎磨损带来的困难。这是分析师的策略解读。'],
+      ['2026-10-12', 'driver', ['audi'], '霍肯伯格谈起步判断与末段防守', '霍肯伯格把良好的首圈判断视为周末的重要环节。奥迪赛车总监麦克尼什肯定了他在压力下选择防守位置的经验。'],
+      ['2026-10-12', 'team', ['red-bull'], '梅基斯：维斯塔潘的反馈帮助红牛找准研发方向', '梅基斯表示，维斯塔潘能明确指出限制赛车表现的问题，为底盘和动力单元研发提供方向。'],
+      ['2026-10-12', 'team', ['mclaren'], '碰撞之后，迈凯伦强调把车队利益放在前面', '诺里斯在正赛中主动询问能否帮助遭遇慢漏气的皮亚斯特里。斯特拉肯定这一做法。'],
+      ['2026-10-12', 'technical', ['mercedes', 'red-bull'], '沃尔夫谈新旧规格对照：新车还需要摸清设置', '梅赛德斯让两位车手使用不同规格以加快学习。沃尔夫表示，新方案需要不同的设置思路。'],
+      ['2026-10-12', 'lineup', ['racing-bulls'], '劳森谈席位前景，Racing Bulls 尚待敲定阵容', '劳森表示自己仍把注意力放在每个周末的表现上，未确认下赛季席位；这并非续约公告。'],
+      ['2026-10-12', 'driver', ['red-bull'], '哈贾尔肯定赛车速度，但可靠性问题仍待调查', '哈贾尔表示换上更适合的轮胎后能积极进攻，但技术和软件问题影响了他的周末。']
+    ];
+    const { team, cat } = this.state;
+    const filtered = all.filter((a) => (team === 'all' || a[2].includes(team)) && (cat === 'all' || a[1] === cat));
+    const items = filtered.map((a, i) => ({
+      date: a[0], cat: K[a[1]], title: a[3], sum: a[4], d: (i * 0.04).toFixed(2) + 's',
+      tags: a[2].map((id) => ({ n: N[id], c: C[id] })),
+      stripe: a[2].length > 1 ? 'linear-gradient(90deg, ' + C[a[2][0]] + ' 50%, ' + C[a[2][1]] + ' 50%)' : C[a[2][0]]
+    }));
+    const count = (id) => all.filter((a) => a[2].includes(id)).length;
+    const teamIds = ['mercedes', 'ferrari', 'mclaren', 'red-bull', 'racing-bulls', 'alpine', 'haas', 'audi', 'williams', 'aston-martin', 'cadillac'];
+    const teams = [{ id: 'all', label: '全部车队', dot: '#9db3b5', n: String(all.length) }]
+      .concat(teamIds.map((id) => ({ id, label: N[id], dot: C[id], n: String(count(id)) })))
+      .map((t) => ({
+        ...t, on: t.id === team ? 'true' : 'false',
+        bg: t.id === team ? '#163038' : 'transparent', bd: t.id === team ? '#20d3c5' : '#22404a', fg: t.id === team ? '#eef2ee' : '#c9d6d4',
+        pick: () => this.setState({ team: t.id })
+      }));
+    const cats = [['all', '全部'], ['driver', '车手'], ['team', '车队'], ['technical', '技术'], ['lineup', '阵容'], ['analysis', '观点']].map(([id, label]) => ({
+      label, on: id === cat ? 'true' : 'false',
+      bg: id === cat ? '#1a3a42' : 'transparent', sh: id === cat ? 'inset 0 -2px 0 #20d3c5' : 'none', fg: id === cat ? '#eef2ee' : '#9db3b5',
+      pick: () => this.setState({ cat: id })
+    }));
+    return { items, teams, cats, count: String(filtered.length), empty: filtered.length === 0, reset: () => this.setState({ team: 'all', cat: 'all' }) };
+  }
+}
+</script>
+</body>
+</html>
