@@ -1,6 +1,6 @@
 export interface Person {driverId:string;givenName:string;familyName:string;permanentNumber?:string;code?:string}
 export interface Constructor {constructorId:string;name:string}
-export interface Result {position:string;positionText:string;points:string;Driver:Person;Constructor:Constructor;status:string;grid:string}
+export interface Result {position:string;positionText:string;points:string;Driver:Person;Constructor:Constructor;status:string;grid:string;Time?:{millis?:string;time:string};FastestLap?:{rank:string;lap:string;Time?:{time:string}}}
 export interface QualifyingResult {position:string;Driver:Person;Constructor:Constructor}
 export interface Race {QualifyingResults?:QualifyingResult[];season:string;round:string;raceName:string;date:string;time?:string;url:string;Circuit:{circuitName:string;Location:{country:string;locality:string}};Sprint?:{date:string;time?:string};Results?:Result[];SprintResults?:Result[]}
 export interface DriverStanding {position:string;points:string;wins:string;Driver:Person;Constructors:Constructor[]}
