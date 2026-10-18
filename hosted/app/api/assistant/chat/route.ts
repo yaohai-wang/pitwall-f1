@@ -2,7 +2,7 @@ import {allowRequest} from '@/lib/assistant/rate';
 import {randomUUID} from 'node:crypto';
 import {NextRequest,NextResponse} from 'next/server';
 import {configured,enabled,resolveAssistantPage,retrieve,siteEvidence} from '@/lib/assistant/context';
-import {getLiveSnapshot} from '@/lib/live/repository';
+import {assistantSnapshot} from '@/lib/assistant/snapshot';
 import {boundedJson,sameOrigin,session,verifyContext} from '@/lib/assistant/security';
 import {generateWeb} from '@/lib/assistant/openai-web';
 import {generate} from '@/lib/assistant/model';
@@ -22,7 +22,7 @@ export async function POST(request:NextRequest){
  }catch{return json({requestId,status:'out_of_scope'},400);}
  if(ticket.scope==='site_only'&&process.env.ASSISTANT_SITE_ENABLED!=='true')return json({requestId,status:'out_of_scope'},403);
  if(ticket.scope==='web'&&!webEnabled())return json({requestId,status:'out_of_scope'},403);
- const snapshot=await getLiveSnapshot();if(!snapshot)return json({requestId,status:'unavailable'},503);
+ const snapshot=await assistantSnapshot(ticket.pageId);if(!snapshot)return json({requestId,status:'unavailable'},503);
  const context=await resolveAssistantPage(ticket.pageId,snapshot.snapshot);
  if(!context||context.version!==ticket.version||context.snapshotId!==ticket.snapshotId)return json({requestId,status:'data_stale'},409);
  if(context.webOnly&&ticket.scope!=='web')return json({requestId,status:'out_of_scope'},403);
@@ -53,7 +53,7 @@ export async function POST(request:NextRequest){
   answer.status=output.status;answer.answer=output.answer;answer.sources=evidence.filter(e=>output.sourceIds.includes(e.id));
  }catch(error){const reason=(error as Error).message;answer.status=(['not_configured','daily_limit','rate_limited'].includes(reason)?reason:'unavailable') as Status;}
  // Recheck the authority after the potentially slow model call. Revoked/versioned content cannot leak via in-flight responses.
- const latest=await getLiveSnapshot(),fresh=latest&&await resolveAssistantPage(ticket.pageId,latest.snapshot);
+ const latest=await assistantSnapshot(ticket.pageId),fresh=latest&&await resolveAssistantPage(ticket.pageId,latest.snapshot);
  if(ticket.scope!=='web'){
   const currentSources=latest&&(ticket.scope==='site_only'?await siteEvidence(latest.snapshot,context.locale):fresh?.sources);
   if(!currentSources||evidence.some(e=>!currentSources.some(s=>s.id===e.id&&s.version===e.version&&s.url===e.url)))return json({requestId,status:'data_stale'},409);

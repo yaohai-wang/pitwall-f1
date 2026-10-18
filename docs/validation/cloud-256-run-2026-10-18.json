@@ -1,0 +1,8 @@
+{
+  "run": "2026-10-18T04:37:256-verified-source",
+  "started": "2026-10-18T04:37:36.401Z",
+  "usageBefore": 1162,
+  "upperBound": 262,
+  "reservedCronHeadroom": 50,
+  "backtestCacheHits": 12
+}

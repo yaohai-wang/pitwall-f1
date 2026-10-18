@@ -1,0 +1,29 @@
+{
+  "at": "2026-10-18T04:36:50.784Z",
+  "usage": [
+    {
+      "day": "2026-10-18",
+      "messages": 1162
+    }
+  ],
+  "active": [],
+  "backtestsNeeded": 12,
+  "backtestsCached": 12,
+  "plannedStages": {
+    "prepare": 1,
+    "prepareRace": 17,
+    "simulate": 128,
+    "backtestPrepare": 13,
+    "row": 34,
+    "prediction": 1,
+    "snapshot": 1,
+    "snapshotHash": 60,
+    "history": 1,
+    "status": 1,
+    "publish": 1
+  },
+  "source": "Already verified D1 data/compact/meta artifacts; no data hashing or source fetch needed",
+  "coldBacktestWork": "zero only when all expected cache keys are present",
+  "totalInvocations": 258,
+  "newEnqueuedMessages": 257
+}
