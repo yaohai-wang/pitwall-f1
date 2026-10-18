@@ -1,0 +1,9 @@
+/* B4 preserves the four existing destinations and grid dimensions. */
+.real-page .action-dock>a{position:relative;isolation:isolate;transition:background 180ms ease,transform 150ms cubic-bezier(.23,1,.32,1)}
+.real-page .action-dock>a:before{content:'';position:absolute;inset:-1px;padding:1px;background:linear-gradient(115deg,#364d5300,#a2dad3,#7996e0,#364d5300);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;transition:opacity 180ms ease;pointer-events:none}
+.real-page .action-dock>a:focus-visible:before{opacity:1}
+.real-page .action-dock>a>svg{transition:transform 180ms cubic-bezier(.23,1,.32,1)}
+.real-page .action-dock>a:active{transform:scale(.98)}
+@media(hover:hover) and (pointer:fine){.real-page .action-dock>a:hover:before{opacity:1}.real-page .action-dock>a:hover>svg:first-of-type{transform:translateY(-3px)}.real-page .action-dock>a:hover>svg:last-of-type{transform:translate(2px,-2px)}}
+@media(prefers-reduced-motion:reduce){.real-page .action-dock>a,.real-page .action-dock>a>svg{transform:none!important}}
+html[data-motion=off] .real-page .action-dock>a,html[data-motion=off] .real-page .action-dock>a>svg{transform:none!important}

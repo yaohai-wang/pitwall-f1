@@ -1,0 +1,4 @@
+/* B6 keeps heading text, emphasis, line breaks and the existing hierarchy. */
+.real-page .reveal-word{display:inline-block}
+@media(prefers-reduced-motion:reduce){.real-page .reveal-word{opacity:1!important;filter:none!important;transform:none!important}}
+html[data-motion=off] .real-page .reveal-word{opacity:1!important;filter:none!important;transform:none!important}

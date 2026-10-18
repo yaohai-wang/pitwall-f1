@@ -1,0 +1,10 @@
+/* B1 adds light and focus to the original slicing geometry. */
+.official-gallery .strip-spotlight{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:0;background:radial-gradient(250px circle at var(--spot-x,50%) var(--spot-y,40%),color-mix(in srgb,var(--team) 32%,transparent),transparent 75%);mix-blend-mode:screen;transition:opacity 180ms ease}
+.official-gallery .team-strip:focus-visible{outline-offset:-4px;outline-color:#e4f5ef}
+@media(hover:hover) and (pointer:fine){
+ .official-gallery .team-strip{transition:flex 250ms ease,filter 200ms ease}
+ .official-gallery:has(.team-strip:hover) .team-strip:not(:hover):not(:focus-visible){filter:brightness(.68) blur(.6px)}
+ .official-gallery .team-strip[data-pointer-lit=true] .strip-spotlight{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){.official-gallery .strip-spotlight{display:none}.official-gallery .team-strip{filter:none!important}}
+html[data-motion=off] .official-gallery .strip-spotlight{display:none}html[data-motion=off] .official-gallery .team-strip{filter:none!important}

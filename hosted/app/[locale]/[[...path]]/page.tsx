@@ -1,3 +1,5 @@
+import {getLatestWinner} from '@/lib/live/winner';
+import {getIntroArt} from '@/config/art-manifest';
 import {teamName,localizedSnapshot} from '@/lib/live/locale';
 import {driverName} from '@/lib/live/types';
 import {Suspense} from 'react';
@@ -11,6 +13,7 @@ import {getTeam,getDriver,articles} from '@/lib/repository';
 import {dictionary} from '@/lib/i18n';
 import {Header,Footer} from '@/components/Shell';
 import Intro from '@/components/Intro';
+import RaceLoader from '@/components/RaceLoader';
 import {Home,TeamShell,TeamOverview,TeamUpgrades,News,Article,Drivers,DriverProfile,Standings,Championship,Rules,Methodology,type Query} from '@/components/Pages';
 interface Props{params:Promise<{locale:Locale;path?:string[]}>;searchParams:Promise<Query>}
 export async function generateMetadata({params}:Props):Promise<Metadata>{
@@ -24,7 +27,7 @@ export async function generateMetadata({params}:Props):Promise<Metadata>{
  }
  return {title:{absolute:(path.length?`${title} · ${real?'2026':(locale==='zh'?'演示':'DEMO')}`:(locale==='zh'?'驶入围场故事':'Race into the story'))+` · ${locale==='zh'?'围场智析':'PITWALL'}`},description:locale==='zh'?'围场新闻、各站升级分析、真实赛果与赛季冠军预测。':'Paddock news, race-by-race upgrade analysis, race results and championship forecasts.'};
 }
-export default async function Page({params,searchParams}:Props){const {locale,path=[]}=await params;const query=await searchParams;if(locale!=='zh'&&locale!=='en')notFound();const t=dictionary(locale);if(isRealMode())return <><a className="skip-content" href="#main-content">{locale==='zh'?'跳至内容':'Skip to content'}</a><Suspense><Header mode="real"/></Suspense><div id="main-content" tabIndex={-1}><Suspense><RealPages locale={locale} path={path} query={query}/></Suspense></div><Footer mode="real"/></>;if(!path.length)return <Suspense fallback={<a href={`/${locale}/home`}>{t.enter}</a>}><Intro/></Suspense>;let content:React.ReactNode;
+export default async function Page({params,searchParams}:Props){const {locale,path=[]}=await params;const query=await searchParams;if(locale!=='zh'&&locale!=='en')notFound();const t=dictionary(locale);if(isRealMode()&&!path.length){const result=await getLiveSnapshot();const data=result?.snapshot.data;const winner=data?getLatestWinner(data):null;const driver=data?.races.flatMap(r=>r.Results??[]).find(r=>r.Driver.driverId===winner?.driverId)?.Driver;return <Suspense fallback={<RaceLoader locale={locale}/>}><Intro captureEnabled={process.env.PITWALL_INTRO_CAPTURE==='true'} mode="real" winner={winner} art={getIntroArt(data?.season??2026,winner?.teamId)} driverLabel={driver?driverName(driver):undefined}/></Suspense>;}if(isRealMode())return <><a className="skip-content" href="#main-content">{locale==='zh'?'跳至内容':'Skip to content'}</a><Suspense><Header mode="real"/></Suspense><div id="main-content" tabIndex={-1}><Suspense fallback={<RaceLoader locale={locale}/>}><RealPages locale={locale} path={path} query={query}/></Suspense></div><Footer mode="real"/></>;if(!path.length)return <Suspense fallback={<a href={`/${locale}/home`}>{t.enter}</a>}><Intro/></Suspense>;let content:React.ReactNode;
 if((path[0]==='home'||path[0]==='teams')&&path.length===1)content=<Home locale={locale}/>;
 else if(path[0]==='teams'&&path[1]){const team=getTeam(path[1]);if(!team||path.length>3)notFound();const tab=path[2]??'overview';const child=tab==='overview'?<TeamOverview team={team} locale={locale}/>:tab==='upgrades'?<TeamUpgrades team={team} locale={locale}/>:tab==='news'?<News team={team} locale={locale} query={query}/>:tab==='drivers'?<Drivers team={team} locale={locale}/>:null;if(!child)notFound();content=<TeamShell team={team} locale={locale} tab={tab}>{child}</TeamShell>;}
 else if(path[0]==='news'&&path.length===1)content=<News locale={locale} query={query}/>;

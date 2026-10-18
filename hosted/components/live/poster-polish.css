@@ -1,0 +1,7 @@
+/* B2: restrained planar rotation, with the original poster and stats intact. */
+.real-driver-card.polished-poster{position:relative;isolation:isolate;transition:transform 200ms cubic-bezier(.23,1,.32,1),border-color 180ms ease}
+.polished-poster .poster-spotlight{position:absolute;inset:0;z-index:4;pointer-events:none;background:radial-gradient(300px circle at var(--spot-x,50%) var(--spot-y,35%),color-mix(in srgb,var(--team) 27%,transparent),transparent 75%);mix-blend-mode:screen;opacity:0;transition:opacity 180ms ease}
+.polished-poster:focus-within{outline:2px solid var(--teal);outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.polished-poster[data-pointer-lit=true]{transform:rotate(var(--poster-tilt,0deg));border-color:color-mix(in srgb,var(--team) 65%,#cad9dc)}.polished-poster[data-pointer-lit=true] .poster-spotlight{opacity:1}.polished-poster[data-pointer-lit=true]:active{transform:rotate(var(--poster-tilt,0deg)) scale(.99)}}
+@media(prefers-reduced-motion:reduce){.polished-poster{transform:none!important}.polished-poster .poster-spotlight{display:none}}
+html[data-motion=off] .polished-poster{transform:none!important}html[data-motion=off] .poster-spotlight{display:none}

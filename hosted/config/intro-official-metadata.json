@@ -1,0 +1,55 @@
+{
+  "status": "verified-official-remote-reference",
+  "season": 2026,
+  "teamId": "red-bull",
+  "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp",
+  "sourceUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+  "checkedAt": "2026-10-17",
+  "sha256": "d90ab41ea91dcefa19cc8cfa44c63f486055fc4ee6c378551c582dfec7ce57b9",
+  "width": 3392,
+  "height": 746,
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "transparentPixels": 1048267,
+  "partialAlphaPixels": 30147,
+  "opaquePixels": 1452018,
+  "alphaBounds": [
+    23,
+    0,
+    3369,
+    746
+  ],
+  "orientation": "nose-right; image is never flipped or recolored",
+  "measurement": "Least-squares circle fitted to alpha>=128 bottom contour points in each half with y>=94% image height. Approximate wheel centers, no wheel rotation overlays.",
+  "wheels": {
+    "rear": {
+      "center": [
+        465.072,
+        471.804
+      ],
+      "radius": 271.678,
+      "normalizedCenter": [
+        0.137108,
+        0.632445
+      ],
+      "fitPoints": 292,
+      "rmsPixels": 0.753
+    },
+    "front": {
+      "center": [
+        2742.341,
+        466.823
+      ],
+      "radius": 265.713,
+      "normalizedCenter": [
+        0.808473,
+        0.625768
+      ],
+      "fitPoints": 249,
+      "rmsPixels": 0.574
+    }
+  },
+  "imageSavedLocally": false
+}

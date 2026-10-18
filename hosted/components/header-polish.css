@@ -1,0 +1,7 @@
+/* B3 retains the original navigation and mobile menu. */
+.site-header[data-mode=real]{position:sticky;top:0;transition:background 200ms ease,border-color 200ms ease,box-shadow 200ms ease}
+.site-header[data-mode=real][data-scrolled=true]{background:#0b1720c9;backdrop-filter:blur(20px) saturate(120%);border-color:#bed6ed30;box-shadow:0 7px 30px #0002}
+.site-header[data-mode=real] .main-nav{position:relative}
+.nav-indicator{position:absolute;pointer-events:none;left:0;bottom:0;width:1px;height:2px;background:var(--teal);transform-origin:left;opacity:0}
+@media(min-width:1101px){.site-header[data-mode=real] .main-nav:has(.nav-indicator[style]) a.active:after{display:none}}
+@media(max-width:1100px){.site-header[data-mode=real] .main-nav.open{position:absolute}.nav-indicator{display:none}}
