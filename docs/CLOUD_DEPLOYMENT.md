@@ -1,3 +1,13 @@
+# 2026-10-18 第二步已获授权：部署前核验
+
+用户已确认继续使用 Workers Free 部署、绑定 f1.youkai-ou.com、开启定时任务，并在验收后开启 Luna 助手。未配置 Git 远程仓库；用户后续明确要求跳过推送，只作本地提交。主站不变，不购买套餐。
+
+当前仍未部署。现有 OAuth 缺少 D1、zone/routes、Queues 和 tail 权限，需打开最小权限授权页后由用户点击允许。下文此前暂停边界已由本次明确授权取代。最新本地证据见 [部署前核验](PREDEPLOY_VALIDATION_2026-10-18.md)。
+
+共享额度启用顺序：先在忽略的根 .env.local 设 ASSISTANT_CLOUD_ONLY=true 并重启本地站点，阻断本地真实付费调用；以该环境运行 scripts/prepare-cloud-budget.mjs，生成忽略的 tmp/deploy/import-budget.sql；通过 Wrangler 向生产 D1 执行此 SQL，核对 ai_budget 与 assistant_budget_authority。SQL 只提高到已有用量的下限，不清零、不解封。未初始化共享权威时助手硬拒绝。2026-10-18 的已有用量为 8，不能为了真实问答验收清零；需等待 UTC 日期自然切换。
+
+迁移命令使用源配置：在 hosted 执行 wrangler d1 migrations apply pitwall-f1-data --remote --config wrangler.jsonc。dist/server/wrangler.json 用于部署，迁移目录相对于源配置；不要用构建配置的错误相对路径迁移。先建 D1、Queue、核对全账户 Cron 总数和 Free 状态，再部署。线上页面/CPU 验收后才启用助手 secrets、ASSISTANT_ENABLED、ASSISTANT_WEB_ENABLED、ASSISTANT_SITE_ENABLED、OPENAI_BILLING_CONFIRMED。独立 UPDATE_TOKEN 和 ASSISTANT_SIGNING_SECRET 必须用 secret 管理。
+
 # 2026-10-18 当前执行边界
 
 阶段二页面/Free 模拟本地集成为 a49f9cf；P0–P10 分项提交已完成。用户随后要求暂停部署。当前只做每日流程第一步：原 f1 任务改为 Codex 直接撰写，硬禁每日付费 API，校验模式、版本预检、待更新状态和保留策略。没有执行 --publish、部署、推送、DNS 或助手启用。

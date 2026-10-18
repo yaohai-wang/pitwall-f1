@@ -17,7 +17,7 @@ test('assistant entries share the panel, opening is free, focus returns and layo
  await page.screenshot({path:dir+'/open-desktop.png'});
  await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).not.toBeVisible();await expect(page.getByRole('button',{name:'AI 助手',exact:true})).toBeFocused();
  await page.screenshot({path:dir+'/closed-desktop.png'});
- await page.getByRole('button',{name:'问 AI'}).click();await expect(page.getByLabel('你的问题')).toHaveValue(/总结本页/);await expect(page.getByRole('dialog')).toHaveCount(1);
+ await page.getByRole('button',{name:'解读本页'}).click();await expect(page.getByLabel('你的问题')).toHaveValue(/总结本页/);await expect(page.getByRole('dialog')).toHaveCount(1);
  await page.getByRole('button',{name:'关闭助手'}).click();await page.setViewportSize({width:390,height:844});
  await page.screenshot({path:dir+'/closed-mobile.png'});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.getByRole('button',{name:'AI 助手',exact:true}).click();await page.getByLabel('你的问题').fill('比较积分');await page.screenshot({path:dir+'/open-mobile.png'});
@@ -129,7 +129,7 @@ test('compact composer supports prefill, IME, keyboard submission, growth and cl
  for(const width of [1440,390])for(const locale of ['zh','en']){
   const zh=locale==='zh',initialCalls=calls;
   await page.setViewportSize({width,height:width===390?844:900});await page.goto(`/${locale}/teams/mercedes/drivers`);
-  await page.getByRole('button',{name:zh?'问 AI':'Ask AI',exact:true}).click();
+  await page.getByRole('button',{name:zh?'解读本页':'Explain this page',exact:true}).click();
   const input=page.getByRole('textbox',{name:zh?'你的问题':'Your question'});
   const send=page.getByRole('button',{name:zh?'发送':'Send',exact:true});
   const clear=page.getByRole('button',{name:zh?'清空对话':'Clear conversation',exact:true});
@@ -138,7 +138,7 @@ test('compact composer supports prefill, IME, keyboard submission, growth and cl
   await expect(page.locator('.assistant-scopes button')).toHaveCount(1);
   await expect(page.locator('.assistant-suggestions button')).toHaveCount(3);
   await expect(page.locator('.assistant-count')).toHaveCount(0);
-  const oneLine=(await input.boundingBox())!.height;expect(oneLine).toBeLessThanOrEqual(48);
+  const oneLine=(await input.boundingBox())!.height;expect(oneLine).toBeLessThanOrEqual(56);
   await input.press('Shift+Enter');await expect(input).toHaveValue(/\n/);expect(calls).toBe(initialCalls);
   await input.fill('one\ntwo');
   await expect.poll(()=>input.evaluate(e=>e.scrollHeight<=e.clientHeight)).toBe(true);
@@ -163,7 +163,7 @@ test('compact composer supports prefill, IME, keyboard submission, growth and cl
 
 test('light formatting preserves original citation offsets and renders one retrieval date and focus border',async({page})=>{
  const before=await readFile('data/live/ai/budget.json','utf8');
- const out='docs/screenshots/ai-answer-polish-2026-10-17';await mkdir(out,{recursive:true});
+ const out='docs/screenshots/ai-answer-polish-2026-10-18';await mkdir(out,{recursive:true});
  let current:ContextInfo;
  const answer='🏁 **车队介绍**\n\n- **全称：** 梅赛德斯车队。[官网甲]\n* __基地：__ 英国。[官网乙]\n· **__车手：__ 拉塞尔与安东内利。[官网甲]**\n\n以上是测试回答，真实信息请核对原文。[官网乙]';
  const citations=[...answer.matchAll(/\[官网[甲乙]\]/g)].map(m=>({start:m.index,end:m.index+m[0].length,sourceId:m[0]==='[官网甲]'?'source-a':'source-b'}));

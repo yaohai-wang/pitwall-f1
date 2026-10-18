@@ -33,7 +33,7 @@ try{
  const race=await Promise.all([post({'news.json':a},now.version),post({'news.json':b},now.version)]);
  assert.deepEqual(race.map(r=>r.status).sort(),[200,409]);results.push('concurrent writes allow one winner; stale writer rejected');
  const current=await get();assert.equal((await post({'news.json':news},current.version)).status,200);
- await mkdir('../docs/screenshots/cloud-preview-2026-10-16',{recursive:true});
+ await mkdir('../docs/screenshots/cloud-preview-2026-10-18',{recursive:true});
  for(const [path,width,height,name] of [['/zh/home',1440,900,'home-zh'],['/en/news',1440,900,'news-en'],['/zh/teams/mercedes/upgrades?race=16&part=floor',390,844,'upgrades-zh-mobile']]){
   const p=await browser.newPage({viewport:{width,height},reducedMotion:'reduce'});p.on('pageerror',e=>errors.push(e.message));
   p.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
@@ -42,12 +42,12 @@ try{
   assert(await p.locator('body').innerText());
   await assertStyled(p);
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-  await p.screenshot({path:`../docs/screenshots/cloud-preview-2026-10-16/${name}.png`,fullPage:false});results.push('page validated '+path);await p.close();
+  await p.screenshot({path:`../docs/screenshots/cloud-preview-2026-10-18/${name}.png`,fullPage:false});results.push('page validated '+path);await p.close();
  }
  assert.deepEqual(errors,[]);results.push('no browser page errors');
  assert.deepEqual(assetFailures,[]);results.push('all styles, scripts, fonts and requested images loaded');
  console.log(JSON.stringify({passed:true,checks:results,errors}));
- await writeFile('../docs/cloud-publication-check-2026-10-16.json',JSON.stringify({passed:true,checkedAt:new Date().toISOString(),base,checks:results,errors},null,2));
+ await writeFile('../docs/cloud-publication-check-2026-10-18.json',JSON.stringify({passed:true,checkedAt:new Date().toISOString(),base,checks:results,errors},null,2));
 }finally{
  const current=await get();await post({'news.json':news},current.version);
  await browser.close();

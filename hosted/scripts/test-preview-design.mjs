@@ -3,7 +3,7 @@ import {mkdir,writeFile} from 'node:fs/promises';
 import {chromium} from '../../node_modules/@playwright/test/index.mjs';
 import {observeAssets,assertStyled} from './asset-check.mjs';
 const base='http://127.0.0.1:8787';
-const dir='../docs/screenshots/preview-restored-2026-10-16';
+const dir='../docs/screenshots/preview-restored-2026-10-18';
 await mkdir(dir,{recursive:true});
 const browser=await chromium.launch({headless:true,executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE??'/Users/youkaiou/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell'});
 const assets=[],errors=[],checks=[];
@@ -48,5 +48,5 @@ try{
  }
  assert.deepEqual(assets,[],'Static assets failed to load');assert.deepEqual(errors,[],'Browser runtime errors');
  const report={passed:true,checkedAt:new Date().toISOString(),base,checks,assetFailures:assets,pageErrors:errors};
- await writeFile('../docs/preview-restoration-check-2026-10-16.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+ await writeFile('../docs/preview-restoration-check-2026-10-18.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
 }finally{await browser.close();}

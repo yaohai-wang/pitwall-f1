@@ -21,8 +21,18 @@ export async function loadCurrent(){
  return {version:p.version,data,updatedAt:p.created_at};
 }
 export const current=cache(loadCurrent);
-export async function readFile(file:string,encoding?:string){void encoding;const key=file.replaceAll('\\','/').split('data/live/').at(-1)!;const s=await current();let value=s.data[key];if(key.startsWith('history/'))value=(s.data['history.json'] as {hash:string}[])?.find(x=>key==='history/'+x.hash+'.json');if(value===undefined)throw Error('Missing saved data');return JSON.stringify(value);}
-export async function readdir(){const s=await current();return ((s.data['history.json']??[]) as {hash:string}[]).map(x=>x.hash+'.json');}
+// Page/API readers only load their requested blob. Loading every editorial
+// record for a context ticket wastes the Free request's CPU allowance.
+export async function readFile(file:string,encoding?:string):Promise<string>{
+ void encoding;const key=file.replaceAll('\\','/').split('data/live/').at(-1)!;
+ if(key.startsWith('history/')){const history=JSON.parse(await readFile('history.json')) as {hash:string}[];const entry=history.find(x=>key==='history/'+x.hash+'.json');if(!entry)throw Error('Missing saved data');return JSON.stringify(entry);}
+ const row=await database().prepare("SELECT json_extract(p.manifest,?) hash,b.body FROM live_pointer l JOIN publications p ON p.version=l.version LEFT JOIN data_blobs b ON b.hash=json_extract(p.manifest,?) WHERE l.id='live'").bind('$.'+JSON.stringify(key),'$.'+JSON.stringify(key)).first<{hash:string|null;body:string|null}>();
+ if(row?.body)return row.body;
+ const body=(seedBodies as Record<string,string>)[key];
+ if(body&&(!row||row.hash===(seedManifest as Record<string,string>)[key]))return body;
+ throw Error('Missing saved data');
+}
+export async function readdir(){return (JSON.parse(await readFile('history.json')) as {hash:string}[]).map(x=>x.hash+'.json');}
 // Immutable revisions + compare-and-swap preserve newer writers and previous valid data.
 export async function publish(data:DataSet,expectedVersion:string,reviewer:string){
  const old=await loadCurrent();if(old.version!==expectedVersion)throw Error('conflict');

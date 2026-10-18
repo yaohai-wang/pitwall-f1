@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS assistant_rate (
+ key TEXT NOT NULL, window INTEGER NOT NULL, count INTEGER NOT NULL,
+ PRIMARY KEY(key,window)
+);
+CREATE TABLE IF NOT EXISTS assistant_requests (id TEXT PRIMARY KEY NOT NULL, expires INTEGER NOT NULL);

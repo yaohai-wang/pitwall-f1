@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checkedAt": "2026-10-18T03:30:22.314Z",
+  "base": "http://127.0.0.1:8787",
+  "checks": [
+    "unauthenticated reads denied",
+    "unauthenticated writes denied",
+    "editor cannot overwrite race data",
+    "invalid evidence rejected without changing revision",
+    "valid initial snapshot saved to database",
+    "open page refreshed automatically after publication",
+    "concurrent writes allow one winner; stale writer rejected",
+    "page validated /zh/home",
+    "page validated /en/news",
+    "page validated /zh/teams/mercedes/upgrades?race=16&part=floor",
+    "no browser page errors",
+    "all styles, scripts, fonts and requested images loaded"
+  ],
+  "errors": []
+}

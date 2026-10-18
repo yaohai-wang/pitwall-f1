@@ -1,13 +1,15 @@
 import 'server-only';
+import {openAIConfigured} from './config';
 import {createHash} from 'node:crypto';
 import type {LiveSnapshot} from '../live/types';
 import {driverName,teamSlug} from '../live/types';
 import {localizedSnapshot,teamName} from '../live/locale';
 import {getPaddockNews} from '../live/news';
 import type {Evidence,PageContext} from './types';
+import {webEnabled} from './web';
 export const digest=(value:unknown)=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
 export const enabled=()=>process.env.ASSISTANT_ENABLED==='true'&&process.env.DATA_MODE!=='demo';
-export const configured=()=>!!process.env.CLOUDFLARE_ACCOUNT_ID&&!!process.env.CLOUDFLARE_API_TOKEN&&process.env.CLOUDFLARE_WORKERS_FREE_CONFIRMED==='true';
+export const configured=openAIConfigured;
 export const safeSource=(url:string)=>{try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password&&['api.jolpi.ca','www.formula1.com','www.fia.com'].includes(u.hostname);}catch{return false;}};
 
 // Registered public modules only. No arbitrary paths, HTML fetching or user-provided evidence.
@@ -63,12 +65,28 @@ export async function siteEvidence(raw:LiveSnapshot,locale:'zh'|'en'){
  const contexts=await Promise.all(pages.map(page=>resolvePage(page,raw)));
  return contexts.flatMap(c=>c?.sources??[]);
 }
+
+// A web-only context carries navigation context, never invented page evidence.
+export async function resolveAssistantPage(pageId:string,raw:LiveSnapshot):Promise<PageContext|null>{
+ const local=await resolvePage(pageId,raw);if(local)return local;
+ if(!webEnabled()||pageId.length>500||!/^\/(zh|en)\//.test(pageId)||pageId.includes('#'))return null;
+ const u=new URL(pageId,'http://localhost'),parts=u.pathname.split('/').filter(Boolean),locale=parts[0] as 'zh'|'en';
+ if([...u.searchParams.keys()].some(k=>!['type','round','race','part','season','q','team','category','view','session','limit','rule'].includes(k)))return null;
+ const labels:Record<string,[string,string]>={home:['围场首页','Home'],teams:['车队','Teams'],upgrades:['赛车升级','Car upgrades'],championship:['冠军预测','Championship forecast'],calendar:['赛季赛历','Race calendar'],rules:['赛事规则','Rules'],methodology:['方法与数据','Methodology']};
+ let title:string;
+ if(parts[1]==='teams'&&parts[2]){
+  if(parts.length!==4||parts[3]!=='upgrades'||!raw.data.constructors.some(t=>teamSlug(t.Constructor.constructorId)===parts[2]))return null;
+  title=teamName(parts[2],locale)+' · '+labels.upgrades[locale==='zh'?0:1];
+ }else{
+  const name=parts[1]??'home';if(parts.length>2||!labels[name]||name==='upgrades')return null;
+  title=labels[name][locale==='zh'?0:1];
+ }
+ const canonical=u.pathname+(u.searchParams.size?'?'+u.searchParams.toString():'');
+ return {pageId:canonical,title,locale,version:digest({webOnly:true,pageId:canonical,hash:raw.hash}),snapshotId:raw.hash,dataAsOf:raw.data.asOf,fetchedAt:raw.data.fetchedAt,sources:[],webOnly:true};
+}
 export function retrieve(question:string,evidence:Evidence[],pageOnly:boolean){
  const tokens=[...new Intl.Segmenter('zh',{granularity:'word'}).segment(question.toLowerCase())].filter(s=>s.isWordLike).map(s=>s.segment);
  const scored=evidence.map((e,index)=>({e,index,score:tokens.reduce((n,t)=>n+Number((e.title+' '+e.text).toLowerCase().includes(t)),0)})).sort((a,b)=>b.score-a.score||a.index-b.index);
  const selected=pageOnly?scored:scored.filter(e=>e.score>0);
  let size=0;return selected.filter(({e})=>{if(size+e.text.length>16000)return false;size+=e.text.length;return true;}).slice(0,6).map(x=>x.e);
 }
-
-// Hosted AI remains disabled until the separate deployment gate.
-export const resolveAssistantPage=resolvePage;

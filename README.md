@@ -92,4 +92,4 @@ Real `/zh` and `/en` now show the latest confirmed Grand Prix winner intro; `/ho
 
 Local execution and actual verification evidence: [2026-10-17 fix report](docs/FIX_REPORT_2026-10-17.md), including the remaining desktop photo screenshot difference.
 
-每日流程本地验收：`PAID_AI_DISABLED=1 node scripts/test-daily-no-paid.mjs`。网页助手仍是访客主动调用 Luna；本地/线上统一 D1 额度和线上开启属于后续第二步，当前没有开启线上助手。
+每日流程本地验收：`PAID_AI_DISABLED=1 node scripts/test-daily-no-paid.mjs`。网页助手仍是访客主动调用 Luna；用户已确认部署第二步；生产 D1 原子额度与线上开启正在验收，实际状态见 CLOUD_DEPLOYMENT.md。线上启用前须导入原用量，并设本地 ASSISTANT_CLOUD_ONLY=true，避免两套独立额度。

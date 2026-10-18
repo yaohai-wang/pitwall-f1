@@ -1,0 +1,8 @@
+{
+  "checks": 6,
+  "transport": "mocked",
+  "realProviderCalls": 0,
+  "productionBudgetWrites": 0,
+  "quota": "atomic 8/day; imported usage retained; blocked day retained",
+  "rate": "D1 session/address and duplicate request protection"
+}

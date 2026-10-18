@@ -1,10 +1,11 @@
 {
-  "checks": 10,
+  "checks": 11,
   "openAIRequests": 0,
   "budgetUnchanged": true,
+  "localCloudOnlyGuard": true,
   "noChange": {
     "requests": 1,
-    "elapsedMs": 22.899749999999997,
+    "elapsedMs": 136.507,
     "pdfReads": 0,
     "writes": 0
   },

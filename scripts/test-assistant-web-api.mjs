@@ -89,9 +89,9 @@ try{
  await writeFile(budget,JSON.stringify({day:'2020-01-01',attempts:-1,blocked:false}));mode='success';assert.equal((await ask(await makeTicket())).body.status,'web_unavailable');assert.equal(modelCalls,quotaCalls);checks++;
  const {getUpgradeAnalysis}=load('src/lib/live/upgrade-ai.ts');
  moduleRoot=process.cwd();
- const upgrades=JSON.parse(readFileSync('data/live/upgrades.json','utf8'));const retained=await getUpgradeAnalysis(upgrades);assert.equal(Object.keys(retained.records).length,42);assert(Object.values(retained.records).every(r=>r.model==='@cf/qwen/qwen3-30b-a3b-fp8'));checks++;
- const {getAIAnalysis}=load('src/lib/live/ai.ts');const historical=await getAIAnalysis(raw);assert(historical.analysis);assert.equal(historical.analysis.model,'@cf/qwen/qwen3-30b-a3b-fp8');checks++;
+ const upgrades=JSON.parse(readFileSync('data/live/upgrades.json','utf8'));const retained=await getUpgradeAnalysis(upgrades);assert.equal(Object.keys(retained.records).length,upgrades.entries.filter(e=>e.reviewedAt).length);assert(Object.values(retained.records).every(r=>['@cf/qwen/qwen3-30b-a3b-fp8','gpt-6-luna','codex-reviewed'].includes(r.model)));checks++;
+ const {getAIAnalysis}=load('src/lib/live/ai.ts');const historical=await getAIAnalysis(raw);assert.equal(historical.analysis,null);assert.equal(historical.state,'pending');checks++;
  moduleRoot=temp;
  console.log(`OpenAI Luna: ${checks} API-flow checks passed; HTTP transport mocked, no real charges or production budget writes.`);
- await writeFile('docs/assistant-openai-api-check-2026-10-16.json',JSON.stringify({checkedAt:new Date().toISOString(),checks,model:'gpt-6-luna',provider:'OpenAI',realProviderCalls:0,transport:'mocked',checksPassed:true},null,2)+'\n');
+ await writeFile('docs/assistant-openai-api-check-2026-10-18.json',JSON.stringify({checkedAt:new Date().toISOString(),checks,model:'gpt-6-luna',provider:'OpenAI',realProviderCalls:0,transport:'mocked',checksPassed:true},null,2)+'\n');
 }finally{await rm(temp,{recursive:true,force:true});}

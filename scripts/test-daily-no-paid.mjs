@@ -10,6 +10,9 @@ process.env.PAID_AI_DISABLED='1';
 const budget=await readFile('data/live/ai/budget.json','utf8'),snapshot=JSON.parse(await readFile('data/live/snapshot.json','utf8'));
 let openAIRequests=0;globalThis.fetch=async url=>{if(String(url).includes('api.openai.com'))openAIRequests++;throw Error('Unexpected external network in daily validation');};
 await assert.rejects(requestOpenAI({}),/paid_ai_disabled/);
+delete process.env.PAID_AI_DISABLED;process.env.ASSISTANT_CLOUD_ONLY='true';
+await assert.rejects(requestOpenAI({}),/not_configured/);
+delete process.env.ASSISTANT_CLOUD_ONLY;process.env.PAID_AI_DISABLED='1';
 assert.deepEqual(await syncWorkersAI(snapshot),{state:'paid_ai_disabled'});
 const summary={version:'fixture-version',manifest:{'snapshot.json':'fixture-snapshot','news-candidates.json':'fixture-news','fia-candidates.json':'fixture-fia'},failure:null};
 let requests=[];const fetchImpl=async url=>{requests.push(url);return Response.json(url.includes('summary=1')?summary:{version:summary.version,data:{'snapshot.json':snapshot}});};
@@ -24,5 +27,5 @@ await mkdir('tmp/daily-tests',{recursive:true});await writeFile('tmp/daily-tests
 const run=spawnSync(process.execPath,['--import','./tmp/daily-tests/no-network.mjs','scripts/publish-reviewed.mjs'],{encoding:'utf8',env:{...process.env,PAID_AI_DISABLED:'1'}});
 assert.equal(run.status,0,run.stdout+run.stderr);assert(run.stdout.includes('validated_only'));
 assert.equal(openAIRequests,0);assert.equal(await readFile('data/live/ai/budget.json','utf8'),budget);
-const report={checks:10,openAIRequests,budgetUnchanged:true,noChange:{requests:1,elapsedMs:noChangeMs,pdfReads:0,writes:0},changed:{source:'mock online authoritative snapshot',validation:'passed',published:false},validatorOutput:run.stdout.trim(),notes:'Offline fixtures and real repository validation. No online publication or AI call.'};
+const report={checks:11,openAIRequests,budgetUnchanged:true,localCloudOnlyGuard:true,noChange:{requests:1,elapsedMs:noChangeMs,pdfReads:0,writes:0},changed:{source:'mock online authoritative snapshot',validation:'passed',published:false},validatorOutput:run.stdout.trim(),notes:'Offline fixtures and real repository validation. No online publication or AI call.'};
 await writeFile('docs/validation/daily-no-paid-2026-10-18.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));

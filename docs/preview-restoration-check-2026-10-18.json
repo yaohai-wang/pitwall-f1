@@ -1,0 +1,247 @@
+{
+  "passed": true,
+  "checkedAt": "2026-10-18T03:22:10.766Z",
+  "base": "http://127.0.0.1:8787",
+  "checks": [
+    {
+      "route": "/zh/home",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/ferrari/drivers",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/home",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/ferrari/drivers",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/home",
+      "width": 768,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/ferrari/drivers",
+      "width": 768,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 768,
+      "styled": true
+    },
+    {
+      "route": "/en/home",
+      "width": 768,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/ferrari/drivers",
+      "width": 768,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 768,
+      "styled": true
+    },
+    {
+      "route": "/zh/home",
+      "width": 390,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/ferrari/drivers",
+      "width": 390,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 390,
+      "styled": true
+    },
+    {
+      "route": "/en/home",
+      "width": 390,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/ferrari/drivers",
+      "width": 390,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/mercedes/upgrades?race=16&part=floor",
+      "width": 390,
+      "styled": true
+    },
+    {
+      "interaction": "keyboard gallery navigation and team tabs",
+      "passed": true
+    },
+    {
+      "interaction": "upgrade hotspot, locale switch and reload preserve filters",
+      "passed": true
+    },
+    {
+      "route": "/zh/teams",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/ferrari",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/ferrari/news",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/teams/ferrari/results",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/news",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/results",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/calendar",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/standings?type=drivers",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/standings?type=constructors",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/championship?type=drivers",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/championship?type=constructors",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/rules",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/methodology",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/zh/drivers/leclerc",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/teams",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/ferrari",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/ferrari/news",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/teams/ferrari/results",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/news",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/results",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/calendar",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/standings?type=drivers",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/standings?type=constructors",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/championship?type=drivers",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/championship?type=constructors",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/rules",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/methodology",
+      "width": 1440,
+      "styled": true
+    },
+    {
+      "route": "/en/drivers/leclerc",
+      "width": 1440,
+      "styled": true
+    }
+  ],
+  "assetFailures": [],
+  "pageErrors": []
+}
