@@ -1,7 +1,7 @@
 // Local data-only migration. Never imports an AI generator or writes its budget.
 import {readFile,writeFile,mkdir,rename} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {predict} from '../src/lib/live/model.ts';
+import {predict,SIMULATIONS,MODEL_VERSION} from '../src/lib/live/model.ts';
 const file=new URL('../data/live/snapshot.json',import.meta.url),dir=new URL('../data/live/history/',import.meta.url);
 const previous=JSON.parse(await readFile(file,'utf8')),data=structuredClone(previous.data);
 const map=new Map();let offset=0,total=Infinity;
@@ -19,7 +19,7 @@ data.qualifyingGaps=missing;
 const source=`https://api.jolpi.ca/ergast/f1/${data.season}/qualifying/`;if(!data.sourceUrls.includes(source))data.sourceUrls.push(source);
 // Preserve the original race data cutoff, fetch time and all official scoring fields.
 data.qualifyingFetchedAt=new Date().toISOString();
-const prediction=predict(data,50000,20261013);const hash=createHash('sha256').update(JSON.stringify({...data,fetchedAt:null})).digest('hex');
+const prediction=predict(data,SIMULATIONS,20261013);const hash=createHash('sha256').update(JSON.stringify({...data,fetchedAt:null})).digest('hex');
 await mkdir(dir,{recursive:true});await writeFile(new URL(`${previous.hash}.json`,dir),JSON.stringify({hash:previous.hash,season:data.season,round:data.round,prediction:previous.prediction}));
 await writeFile(new URL('snapshot.tmp',file),JSON.stringify({...previous,data,prediction,hash,historicalForecast:previous.historicalForecast??{hash:previous.hash,modelVersion:previous.prediction.modelVersion,sourceId:previous.data.sourceId,asOf:previous.data.asOf}}));await rename(new URL('snapshot.tmp',file),file);
 await writeFile(new URL(`${hash}.json`,dir),JSON.stringify({hash,season:data.season,round:data.round,prediction}));

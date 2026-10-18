@@ -1,0 +1,738 @@
+{
+  "snapshotHash": "7fc4b3e3c3ffbff462991fe9d5b694857b2c4c2c74cc44954f6c35e830aa45c2",
+  "seed": 20261013,
+  "oldModel": "recency-rank-monte-carlo-v2",
+  "newModel": "recency-rank-monte-carlo-v3-typed",
+  "oldSimulations": 50000,
+  "newSimulations": 1024,
+  "oldBacktest": {
+    "races": 12,
+    "brier": 0.848238695157749,
+    "logLoss": 2.1494313862531835,
+    "uniformBrier": 0.9545454545454549,
+    "uniformLogLoss": 3.091042453358316
+  },
+  "newBacktest": {
+    "races": 12,
+    "brier": 0.848238695157749,
+    "logLoss": 2.1494313862531835,
+    "uniformBrier": 0.9545454545454549,
+    "uniformLogLoss": 3.091042453358316
+  },
+  "rows": [
+    {
+      "category": "drivers",
+      "id": "antonelli",
+      "name": "Andrea Kimi Antonelli",
+      "old": {
+        "probability": 100,
+        "interval": [
+          393,
+          455
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 100,
+        "interval": [
+          393,
+          456
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "russell",
+      "name": "George Russell",
+      "old": {
+        "probability": 0,
+        "interval": [
+          256,
+          316
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          257,
+          314
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "hamilton",
+      "name": "Lewis Hamilton",
+      "old": {
+        "probability": 0,
+        "interval": [
+          261,
+          322
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          261,
+          321
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "max_verstappen",
+      "name": "Max Verstappen",
+      "old": {
+        "probability": 0,
+        "interval": [
+          251,
+          315
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          251,
+          315
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "leclerc",
+      "name": "Charles Leclerc",
+      "old": {
+        "probability": 0,
+        "interval": [
+          243,
+          306
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          244,
+          305
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "norris",
+      "name": "Lando Norris",
+      "old": {
+        "probability": 0,
+        "interval": [
+          220,
+          281
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          221,
+          282
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "piastri",
+      "name": "Oscar Piastri",
+      "old": {
+        "probability": 0,
+        "interval": [
+          153,
+          211
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          153,
+          213
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "hadjar",
+      "name": "Isack Hadjar",
+      "old": {
+        "probability": 0,
+        "interval": [
+          116,
+          178
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          116,
+          178
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "lawson",
+      "name": "Liam Lawson",
+      "old": {
+        "probability": 0,
+        "interval": [
+          84,
+          139
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          85,
+          140
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "gasly",
+      "name": "Pierre Gasly",
+      "old": {
+        "probability": 0,
+        "interval": [
+          41,
+          81
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          41,
+          79
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "arvid_lindblad",
+      "name": "Arvid Lindblad",
+      "old": {
+        "probability": 0,
+        "interval": [
+          39,
+          86
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          39,
+          86
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "colapinto",
+      "name": "Franco Colapinto",
+      "old": {
+        "probability": 0,
+        "interval": [
+          27,
+          62
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          27,
+          62
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "bearman",
+      "name": "Oliver Bearman",
+      "old": {
+        "probability": 0,
+        "interval": [
+          23,
+          53
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          23,
+          53
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "hulkenberg",
+      "name": "Nico Hülkenberg",
+      "old": {
+        "probability": 0,
+        "interval": [
+          13,
+          55
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          13,
+          55
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "bortoleto",
+      "name": "Gabriel Bortoleto",
+      "old": {
+        "probability": 0,
+        "interval": [
+          10,
+          40
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          10,
+          40
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "ocon",
+      "name": "Esteban Ocon",
+      "old": {
+        "probability": 0,
+        "interval": [
+          7,
+          39
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          7,
+          39
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "alonso",
+      "name": "Fernando Alonso",
+      "old": {
+        "probability": 0,
+        "interval": [
+          7,
+          29
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          7,
+          29
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "sainz",
+      "name": "Carlos Sainz",
+      "old": {
+        "probability": 0,
+        "interval": [
+          7,
+          34
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          7,
+          34
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "albon",
+      "name": "Alexander Albon",
+      "old": {
+        "probability": 0,
+        "interval": [
+          5,
+          23
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          5,
+          23
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "tsunoda",
+      "name": "Yuki Tsunoda",
+      "old": {
+        "probability": 0,
+        "interval": [
+          1,
+          1
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          1,
+          1
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "stroll",
+      "name": "Lance Stroll",
+      "old": {
+        "probability": 0,
+        "interval": [
+          0,
+          15
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          0,
+          15
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "bottas",
+      "name": "Valtteri Bottas",
+      "old": {
+        "probability": 0,
+        "interval": [
+          0,
+          15
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          0,
+          15
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "drivers",
+      "id": "perez",
+      "name": "Sergio Pérez",
+      "old": {
+        "probability": 0,
+        "interval": [
+          0,
+          19
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          0,
+          18
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "mercedes",
+      "name": "Mercedes",
+      "old": {
+        "probability": 99.994,
+        "interval": [
+          668,
+          749
+        ],
+        "samplingError": 0.0034639976905289356
+      },
+      "current": {
+        "probability": 100,
+        "interval": [
+          670,
+          749
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "ferrari",
+      "name": "Ferrari",
+      "old": {
+        "probability": 0.006,
+        "interval": [
+          522,
+          606
+        ],
+        "samplingError": 0.0034639976905304084
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          525,
+          607
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "mclaren",
+      "name": "McLaren",
+      "old": {
+        "probability": 0,
+        "interval": [
+          390,
+          471
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          390,
+          471
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "red_bull",
+      "name": "Red Bull",
+      "old": {
+        "probability": 0,
+        "interval": [
+          400,
+          484
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          401,
+          483
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "rb",
+      "name": "RB F1 Team",
+      "old": {
+        "probability": 0,
+        "interval": [
+          122,
+          193
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          123,
+          196
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "alpine",
+      "name": "Alpine F1 Team",
+      "old": {
+        "probability": 0,
+        "interval": [
+          73,
+          127
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          72,
+          127
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "haas",
+      "name": "Haas F1 Team",
+      "old": {
+        "probability": 0,
+        "interval": [
+          31,
+          78
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          31,
+          79
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "audi",
+      "name": "Audi",
+      "old": {
+        "probability": 0,
+        "interval": [
+          27,
+          80
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          27,
+          80
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "williams",
+      "name": "Williams",
+      "old": {
+        "probability": 0,
+        "interval": [
+          12,
+          46
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          12,
+          45
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "aston_martin",
+      "name": "Aston Martin",
+      "old": {
+        "probability": 0,
+        "interval": [
+          7,
+          34
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          7,
+          33
+        ],
+        "samplingError": 0
+      }
+    },
+    {
+      "category": "constructors",
+      "id": "cadillac",
+      "name": "Cadillac F1 Team",
+      "old": {
+        "probability": 0,
+        "interval": [
+          0,
+          25
+        ],
+        "samplingError": 0
+      },
+      "current": {
+        "probability": 0,
+        "interval": [
+          0,
+          25
+        ],
+        "samplingError": 0
+      }
+    }
+  ]
+}

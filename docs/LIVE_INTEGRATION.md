@@ -14,7 +14,7 @@ Updated 2026-10-13 UTC. Local-only implementation; no site deployment and no pla
 
 ## Numerical forecast
 
-`src/lib/live/model.ts` computes 50,000 simulations with a recorded seed and model version. It uses recent finishing ranks with exponential decay 0.86 and a shrunk non-finish rate. Each event produces a complete field ordering. Both car results contribute independently to constructor totals; constructor title probabilities are not sums of driver probabilities.
+`src/lib/live/model.ts` computes 1,024 simulations in bounded batches with a recorded seed and model version. It uses recent finishing ranks with exponential decay 0.86 and a shrunk non-finish rate. Each event produces a complete field ordering. Both car results contribute independently to constructor totals; constructor title probabilities are not sums of driver probabilities.
 
 The latest completed race supplies the future lineup. All season entrants keep their accumulated points, including replacement drivers outside that lineup. Current constructor standings are authoritative starting totals, preserving constructor-specific adjustments. Remaining scheduled race/sprint events are simulated with full-distance points and no fastest-lap bonus. Forecast points intervals are 5th–95th percentiles. Sampling error is one standard error in percentage points; it is not model uncertainty. A zero observed title count does not establish impossibility, and all observed title wins do not establish certainty.
 

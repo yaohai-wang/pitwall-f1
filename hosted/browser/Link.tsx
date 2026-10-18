@@ -1,0 +1,4 @@
+import {forwardRef,type AnchorHTMLAttributes} from 'react';
+import {navigate} from './navigation';
+type Props=Omit<AnchorHTMLAttributes<HTMLAnchorElement>,'href'>&{href:string|{pathname?:string;query?:Record<string,unknown>};prefetch?:unknown;scroll?:boolean;replace?:boolean};
+export default forwardRef<HTMLAnchorElement,Props>(function Link({href,prefetch,scroll=true,replace=false,onClick,...props},ref){void prefetch;const value=typeof href==='string'?href:(href.pathname??'')+(href.query&&Object.keys(href.query).length?'?'+new URLSearchParams(Object.entries(href.query).filter(([,v])=>v!==undefined).map(([k,v])=>[k,String(v)])):'' );return <a {...props} href={value} ref={ref} onClick={e=>{onClick?.(e);if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||props.target||props.download)return;const url=new URL(value,location.href);if(url.origin!==location.origin)return;e.preventDefault();navigate(value,replace,scroll);}}/>;});

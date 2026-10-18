@@ -1,6 +1,6 @@
 import {chromium} from '@playwright/test';
 import fs from 'node:fs/promises';
-const root=new URL('../',import.meta.url),out=new URL('docs/screenshots/ui-refresh-pages-phase2/',root),validation=new URL('docs/validation/ui-refresh-pages-phase2/',root);
+const root=new URL('../',import.meta.url),target=process.env.REVIEW_TARGET??'next',out=new URL(`docs/screenshots/ui-refresh-pages-phase2/${target}/`,root),validation=new URL(`docs/validation/ui-refresh-pages-phase2/${target}/`,root);await fs.mkdir(out,{recursive:true});await fs.mkdir(validation,{recursive:true});
 const origin=process.env.REVIEW_ORIGIN??'http://127.0.0.1:3000';
 const browser=await chromium.launch({executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE??'/Users/youkaiou/Library/Caches/ms-playwright/chromium-1243/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing',headless:true});
 const routes=['home','teams/ferrari','teams/mercedes/upgrades?race=16','news','standings?type=drivers','standings?type=constructors','results','results?view=team&team=ferrari','championship','rules'];

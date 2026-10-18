@@ -1,11 +1,12 @@
+'use client';
+import {useLivePageData} from './LivePageData';
 import {localizedText} from '@/lib/live/locale';
 import type {Locale} from '@/lib/domain';
 import type {LiveSnapshot} from '@/lib/live/types';
-import {getAIAnalysis} from '@/lib/live/ai';
 import {AIDate} from './AIDate';
 
-export default async function AIInsight({snapshot,locale}:{snapshot:LiveSnapshot;locale:Locale}){
- const {state,analysis}=await getAIAnalysis(snapshot),zh=locale==='zh';
+export default function AIInsight({snapshot,locale}:{snapshot:LiveSnapshot;locale:Locale}){
+ const {state,analysis}=useLivePageData().analysis,zh=locale==='zh';
  if(!analysis)return null;
  return <section className="workers-insight" id="workers-ai-analysis">
   <div className="eyebrow">{zh?'AI 解读':'AI commentary'}</div>

@@ -1,20 +1,24 @@
 import {env} from 'cloudflare:workers';
 import {createHash} from 'node:crypto';
 import {cache} from 'react';
-import initial from '@/data/initial-data.json';
+import seedBodies from '@/data/seed-bodies';
+import initialManifest from '@/data/initial-manifest.json';
 export type DataSet=Record<string,unknown>;
-export const seed:DataSet=initial;
+export const seed:DataSet=new Proxy({}, {get(_target,key:string){const text=(seedBodies as Record<string,string>)[key];return text===undefined?undefined:JSON.parse(text);}});
+const allSeed=():DataSet=>Object.fromEntries(Object.entries(seedBodies).map(([k,v])=>[k,JSON.parse(v)]));
 export const digest=(value:unknown)=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const manifestFor=(data:DataSet)=>Object.fromEntries(Object.entries(data).map(([key,value])=>[key,digest(value)]));
-export const seedVersion=digest(manifestFor(seed));
+export const seedVersion=initialManifest.version;
+export const seedManifest=initialManifest.manifest;
 export function database(){if(!env.DB)throw Error('Database unavailable');return env.DB;}
 export async function loadCurrent(){
  const db=database();
  const p=await db.prepare('SELECT p.version,p.manifest,p.created_at FROM live_pointer l JOIN publications p ON p.version=l.version WHERE l.id=?').bind('live').first<{version:string;manifest:string;created_at:string}>();
- if(!p)return {version:seedVersion,data:structuredClone(seed),updatedAt:null as string|null};
+ if(!p)return {version:seedVersion,data:allSeed(),updatedAt:null as string|null};
  const rows=await db.prepare('SELECT j.key,b.body FROM json_each(?) j JOIN data_blobs b ON b.hash=j.value').bind(p.manifest).all<{key:string;body:string}>();
- if(rows.results.length!==Object.keys(JSON.parse(p.manifest)).length)throw Error('Incomplete publication');
- return {version:p.version,data:Object.fromEntries(rows.results.map(r=>[r.key,JSON.parse(r.body)])) as DataSet,updatedAt:p.created_at};
+ const data:DataSet=Object.fromEntries(rows.results.map(r=>[r.key,JSON.parse(r.body)]));
+ for(const [key,hash] of Object.entries(JSON.parse(p.manifest))){if(data[key]!==undefined)continue;if((seedManifest as Record<string,string>)[key]!==hash||seed[key]===undefined)throw Error('Incomplete publication');data[key]=structuredClone(seed[key]);}
+ return {version:p.version,data,updatedAt:p.created_at};
 }
 export const current=cache(loadCurrent);
 export async function readFile(file:string,encoding?:string){void encoding;const key=file.replaceAll('\\','/').split('data/live/').at(-1)!;const s=await current();let value=s.data[key];if(key.startsWith('history/'))value=(s.data['history.json'] as {hash:string}[])?.find(x=>key==='history/'+x.hash+'.json');if(value===undefined)throw Error('Missing saved data');return JSON.stringify(value);}

@@ -1,0 +1,782 @@
+{
+  "origin": "http://127.0.0.1:8787",
+  "at": "2026-10-18T02:00:28.412Z",
+  "checks": [
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "home",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "众队同场。各有篇章。"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "teams/ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "法拉利"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "teams/mercedes/upgrades?race=16",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "梅赛德斯"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "news",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "围场新闻。"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "standings?type=drivers",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "积分榜。"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "standings?type=constructors",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "积分榜。"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "results",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "比赛赛果。"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "results?view=team&team=ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "比赛赛果。"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "championship",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "冠军预测。"
+    },
+    {
+      "locale": "zh",
+      "width": 1440,
+      "route": "rules",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "积分与同分规则。"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "home",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "众队同场。各有篇章。"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "teams/ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [
+        [
+          "SPAN",
+          "",
+          876
+        ]
+      ],
+      "heading": "法拉利"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "teams/mercedes/upgrades?race=16",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "梅赛德斯"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "news",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "围场新闻。"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "standings?type=drivers",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "积分榜。"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "standings?type=constructors",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "积分榜。"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "results",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "比赛赛果。"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "results?view=team&team=ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "比赛赛果。"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "championship",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "冠军预测。"
+    },
+    {
+      "locale": "zh",
+      "width": 768,
+      "route": "rules",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "积分与同分规则。"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "home",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "众队同场。各有篇章。"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "teams/ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [
+        [
+          "DIV",
+          "round-bar",
+          395
+        ],
+        [
+          "SPAN",
+          "round-bar-stack",
+          395
+        ],
+        [
+          "I",
+          "sprint",
+          395
+        ],
+        [
+          "I",
+          "",
+          395
+        ],
+        [
+          "DIV",
+          "round-bar",
+          425
+        ],
+        [
+          "B",
+          "",
+          416
+        ],
+        [
+          "SPAN",
+          "round-bar-stack",
+          425
+        ],
+        [
+          "I",
+          "sprint",
+          425
+        ]
+      ],
+      "heading": "法拉利"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "teams/mercedes/upgrades?race=16",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "梅赛德斯"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "news",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [
+        [
+          "A",
+          "",
+          425
+        ],
+        [
+          "A",
+          "",
+          545
+        ],
+        [
+          "A",
+          "",
+          666
+        ],
+        [
+          "BUTTON",
+          "chip",
+          444
+        ],
+        [
+          "B",
+          "",
+          429
+        ],
+        [
+          "BUTTON",
+          "chip",
+          536
+        ],
+        [
+          "I",
+          "dot",
+          474
+        ],
+        [
+          "B",
+          "",
+          521
+        ]
+      ],
+      "heading": "围场新闻。"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "standings?type=drivers",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "积分榜。"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "standings?type=constructors",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "积分榜。"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "results",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "比赛赛果。"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "results?view=team&team=ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "比赛赛果。"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "championship",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "冠军预测。"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "route": "rules",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "积分与同分规则。"
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "home",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "ONE GRID.MANY STORIES."
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "teams/ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "FERRARI"
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "teams/mercedes/upgrades?race=16",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "MERCEDES"
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "news",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "Paddock news."
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "standings?type=drivers",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "The standings."
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "standings?type=constructors",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "The standings."
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "results",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "Race results."
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "results?view=team&team=ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "Race results."
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "championship",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "The title forecast."
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "route": "rules",
+      "status": 200,
+      "errors": [],
+      "scroll": 1440,
+      "overflow": [],
+      "heading": "Points & tiebreaks."
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "home",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "ONE GRID.MANY STORIES."
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "teams/ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [
+        [
+          "SPAN",
+          "",
+          876
+        ]
+      ],
+      "heading": "FERRARI"
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "teams/mercedes/upgrades?race=16",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "MERCEDES"
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "news",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "Paddock news."
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "standings?type=drivers",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "The standings."
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "standings?type=constructors",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "The standings."
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "results",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "Race results."
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "results?view=team&team=ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "Race results."
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "championship",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "The title forecast."
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "route": "rules",
+      "status": 200,
+      "errors": [],
+      "scroll": 768,
+      "overflow": [],
+      "heading": "Points & tiebreaks."
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "home",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "ONE GRID.MANY STORIES."
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "teams/ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [
+        [
+          "DIV",
+          "round-bar",
+          395
+        ],
+        [
+          "SPAN",
+          "round-bar-stack",
+          395
+        ],
+        [
+          "I",
+          "sprint",
+          395
+        ],
+        [
+          "I",
+          "",
+          395
+        ],
+        [
+          "DIV",
+          "round-bar",
+          425
+        ],
+        [
+          "B",
+          "",
+          416
+        ],
+        [
+          "SPAN",
+          "round-bar-stack",
+          425
+        ],
+        [
+          "I",
+          "sprint",
+          425
+        ]
+      ],
+      "heading": "FERRARI"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "teams/mercedes/upgrades?race=16",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "MERCEDES"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "news",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [
+        [
+          "A",
+          "",
+          474
+        ],
+        [
+          "A",
+          "",
+          574
+        ],
+        [
+          "BUTTON",
+          "chip",
+          457
+        ],
+        [
+          "B",
+          "",
+          442
+        ],
+        [
+          "BUTTON",
+          "chip",
+          570
+        ],
+        [
+          "I",
+          "dot",
+          487
+        ],
+        [
+          "B",
+          "",
+          555
+        ],
+        [
+          "BUTTON",
+          "chip",
+          704
+        ]
+      ],
+      "heading": "Paddock news."
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "standings?type=drivers",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "The standings."
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "standings?type=constructors",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "The standings."
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "results",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "Race results."
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "results?view=team&team=ferrari",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "Race results."
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "championship",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "The title forecast."
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "route": "rules",
+      "status": 200,
+      "errors": [],
+      "scroll": 390,
+      "overflow": [],
+      "heading": "Points & tiebreaks."
+    }
+  ]
+}
