@@ -1,7 +1,6 @@
 import {allowRequest} from '@/lib/assistant/rate';
 import {budgetUnavailable} from '@/lib/assistant/transport';
 import {randomUUID} from 'node:crypto';
-import {NextRequest,NextResponse} from 'next/server';
 import {configured,enabled,resolveAssistantPage,retrieve,siteEvidence} from '@/lib/assistant/context';
 import {assistantSnapshot} from '@/lib/assistant/snapshot';
 import {assistantMetadata} from '@/lib/assistant/metadata';
@@ -12,8 +11,8 @@ import {webEnabled,webConfigured} from '@/lib/assistant/web';
 import type {Answer,Evidence,Status} from '@/lib/assistant/types';
 export const runtime='nodejs';
 export const dynamic='force-dynamic';
-export async function POST(request:NextRequest){
- const requestId=randomUUID();const json=(value:unknown,status=200)=>NextResponse.json(value,{status,headers:{'Cache-Control':'no-store'}});
+export async function POST(request:Request){
+ const requestId=randomUUID();const json=(value:unknown,status=200)=>Response.json(value,{status,headers:{'Cache-Control':'no-store'}});
  if(!enabled())return json({requestId,status:'not_configured'},503);
  if(!sameOrigin(request)||!request.headers.get('origin')||!request.headers.get('content-type')?.startsWith('application/json'))return json({requestId,status:'out_of_scope'},403);
  let body:Record<string,unknown>,ticket:ReturnType<typeof verifyContext>;

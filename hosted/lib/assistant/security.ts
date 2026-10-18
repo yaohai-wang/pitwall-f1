@@ -1,15 +1,14 @@
 import 'server-only';
 import {createHmac,timingSafeEqual} from 'node:crypto';
-import type {NextRequest} from 'next/server';
 import type {PageContext,Scope} from './types';
 const secret=()=>{const s=process.env.ASSISTANT_SIGNING_SECRET;if(!s||s.length<32)throw Error('not_configured');return s;};
 export const cookieName='pitwall-assistant';
-export function sameOrigin(request:NextRequest){
+export function sameOrigin(request:Request){
  const origin=request.headers.get('origin');
  const allowed=process.env.ASSISTANT_ORIGIN??'http://127.0.0.1:3000';
  try{return (!origin||origin===new URL(allowed).origin)&&request.headers.get('host')===new URL(allowed).host&&request.headers.get('sec-fetch-site')!=='cross-site';}catch{return false;}
 }
-export const session=(request:NextRequest)=>request.cookies.get(cookieName)?.value??'';
+export const session=(request:Request)=>request.headers.get('cookie')?.split(';').map(value=>value.trim()).find(value=>value.startsWith(cookieName+'='))?.slice(cookieName.length+1)??'';
 export function signContext(context:PageContext,sid:string,scope:Scope){
  const payload=Buffer.from(JSON.stringify({pageId:context.pageId,version:context.version,snapshotId:context.snapshotId,scope,sid,expires:Date.now()+15*60*1000})).toString('base64url');
  return payload+'.'+createHmac('sha256',secret()).update(payload).digest('base64url');
