@@ -70,7 +70,7 @@ test('B1 B2 B4 preserve layout and links while pointer effects reset on exit and
  await card.hover();await page.evaluate(()=>{localStorage.setItem('pitwall-motion','off');document.documentElement.dataset.motion='off';window.dispatchEvent(new Event('pitwall-motion'));});await expect(card).not.toHaveAttribute('data-pointer-lit','true');expect(await card.evaluate(el=>getComputedStyle(el).transform)).toBe('none');
 });
 test('B3 navigation remains sticky and the active line follows keyboard navigation',async({page})=>{
- await page.goto('/en/home');await page.mouse.wheel(0,450);await expect(page.locator('.site-header')).toHaveAttribute('data-scrolled','true');expect(Math.round((await page.locator('.site-header').boundingBox())!.y)).toBe(0);
+ await page.goto('/en/home');await expect(page.locator('.team-strip').first()).toBeVisible();await page.mouse.wheel(0,450);await expect(page.locator('.site-header')).toHaveAttribute('data-scrolled','true');expect(Math.round((await page.locator('.site-header').boundingBox())!.y)).toBe(0);
  const target=page.locator('.main-nav a[href="/en/standings?type=drivers"]');await target.focus();await page.keyboard.press('Enter');await expect(page).toHaveURL(/standings\?type=drivers/);await expect(target).toHaveAttribute('aria-current','page');
  await expect.poll(async()=>{const active=await target.boundingBox(),line=await page.locator('.nav-indicator').boundingBox();return Math.abs(active!.x-line!.x)+Math.abs(active!.width-line!.width);}).toBeLessThan(2);
  expect(await page.locator('h1').innerText()).toBe('The standings.');

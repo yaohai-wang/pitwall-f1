@@ -1,7 +1,7 @@
 import type {LiveData,Prediction,PredictionRow,Race,Result} from './types';
 import rules from '../../../data/rules/2026.json' with {type:'json'};
 export const MODEL_VERSION='recency-rank-monte-carlo-v3-typed';
-export const SIMULATIONS=1024;
+export const SIMULATIONS=256;
 export const BATCH_SIZE=32;
 const INCREMENT=0x6D2B79F5;
 const isFinish=(r:Result)=>r.status==='Finished'||/^\+\d+ Laps?$/.test(r.status);

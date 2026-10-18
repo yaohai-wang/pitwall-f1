@@ -9,10 +9,9 @@ import type {LiveSnapshot} from './live/types';
 const decode=(s:string)=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&#(?:x([\da-f]+)|(\d+));/gi,(_,h,d)=>String.fromCodePoint(parseInt(h??d,h?16:10))).replace(/&lt;/g,'<').replace(/&gt;/g,'>');
 // Scan bounded overlapping windows instead of allocating/parsing an entire news page.
 async function scan(url:string,visit:(text:string)=>boolean|void,overlap=8192){
- const r=await fetchSource(url),reader=r.body!.getReader(),decoder=new TextDecoder();let tail='',size=0,pending='',pendingBytes=0;
- try{while(true){const {value,done}=await reader.read();if(value){size+=value.length;if(size>6000000)throw Error('source_too_large');pending+=decoder.decode(value,{stream:true});pendingBytes+=value.length;}
-  if(!done&&pendingBytes<16384)continue;
-  if(done)pending+=decoder.decode();const text=tail+pending;if(visit(text)===true||done)break;tail=text.slice(-overlap);pending='';pendingBytes=0;
+ const r=await fetchSource(url),reader=r.body!.getReader({mode:'byob'}) as ReadableStreamBYOBReader&{readAtLeast(n:number,view:Uint8Array):Promise<{value?:Uint8Array;done:boolean}>},decoder=new TextDecoder();let tail='',size=0;
+ try{while(true){const {value,done}=await reader.readAtLeast(16384,new Uint8Array(16384));if(value){size+=value.length;if(size>6000000)throw Error('source_too_large');}
+  const text=tail+decoder.decode(value,{stream:!done});if(visit(text)===true||done)break;tail=text.slice(-overlap);
  }}finally{await reader.cancel();}
 }
 export async function editorialStep(t:PipelineTask):Promise<PipelineTask|null>{switch(t.stage){case 'news-index':return editorialStep_news_index(t);case 'news-article':return editorialStep_news_article(t);case 'news-merge':return editorialStep_news_merge(t);case 'news-reviewed':return editorialStep_news_reviewed(t);case 'news-publish':return editorialStep_news_publish(t);case 'fia-index':return editorialStep_fia_index(t);case 'fia-event':return editorialStep_fia_event(t);case 'fia-check':return editorialStep_fia_check(t);case 'fia-publish':return editorialStep_fia_publish(t);default:throw Error('unknown_pipeline_stage');}}

@@ -9,7 +9,7 @@ import rules from '../data/rules/2026.json';
 import {database,seed,seedManifest} from './storage';
 import {currentManifest} from './public-data';
 import {newHashState,updateHash,finishHash,type HashState} from './sha256-state';
-export const FORECAST_BATCH=4,BACKTEST_BATCH=64,DAILY_MESSAGE_LIMIT=1500;
+export const FORECAST_BATCH=2,BACKTEST_BATCH=64,DAILY_MESSAGE_LIMIT=1500;
 const HASH_CHUNK=8192;
 export interface PipelineTask {run:string;stage:string;index?:number;offset?:number;chunk?:number;started:string;daily?:boolean}
 const id=(t:PipelineTask)=>[t.run,t.stage,t.index??0,t.offset??0,t.chunk??0].join(':');
