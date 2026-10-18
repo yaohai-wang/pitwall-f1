@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "checkedAt": "2026-10-16T04:50:06.458Z",
+  "checkedAt": "2026-10-18T00:01:49.203Z",
   "documents": [
     {
       "id": "fia-2026-r1-31cf60df02",
@@ -10,7 +10,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Australian%20Grand%20Prix",
       "publishedLabel": "06.03.26 00:02",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "9e9ccc09667faa4f612a32edab64e41b1d7ff914778e5681d96cd4ff81dbb5dd",
       "localPath": "data/live/upgrade-sources/fia-2026-r1-31cf60df02-9e9ccc09667f.pdf"
     },
@@ -21,7 +21,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Chinese%20Grand%20Prix",
       "publishedLabel": "13.03.26 02:00",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "e113dd8e20a71be5f18ff28e8a94351d2699895e09207294f73cfaecd395840b",
       "localPath": "data/live/upgrade-sources/fia-2026-r2-e81af6a73e-e113dd8e20a7.pdf",
       "reviewedHash": "e113dd8e20a71be5f18ff28e8a94351d2699895e09207294f73cfaecd395840b"
@@ -33,7 +33,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Japanese%20Grand%20Prix",
       "publishedLabel": "27.03.26 01:02",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "a8fcc30bcae36d21d52c7d3c50dc76c197949b48843653c15ae9d15facaec3a6",
       "localPath": "data/live/upgrade-sources/fia-2026-r3-9e96fb38db-a8fcc30bcae3.pdf",
       "reviewedHash": "a8fcc30bcae36d21d52c7d3c50dc76c197949b48843653c15ae9d15facaec3a6",
@@ -46,7 +46,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Miami%20Grand%20Prix",
       "publishedLabel": "01.05.26 15:36",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "3ba75eb51c6ce045b3e5c11279e359e1ddaa0f825a251886d9c6f7a7b307de5e",
       "localPath": "data/live/upgrade-sources/fia-2026-r4-1aa112f11d-3ba75eb51c6c.pdf"
     },
@@ -57,7 +57,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Canadian%20Grand%20Prix",
       "publishedLabel": "22.05.26 16:00",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "5971fae2e70a5e17ad87fbdd400e2287f064ee830dfdada8be9f7f36c882193e",
       "localPath": "data/live/upgrade-sources/fia-2026-r5-cb9b7e6646-5971fae2e70a.pdf"
     },
@@ -68,7 +68,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Monaco%20Grand%20Prix",
       "publishedLabel": "05.06.26 11:00",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "513eca62751dd9e24be31a313058e3efc949ad72ed25a21fbd5a86d1f2355996",
       "localPath": "data/live/upgrade-sources/fia-2026-r6-b6d90d4793-513eca62751d.pdf"
     },
@@ -79,7 +79,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Barcelona-Catalunya%20Grand%20Prix",
       "publishedLabel": "12.06.26 11:00",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "26ba7ae0bf3556c02d0ba691fa350f7d56ec08e9d1830ff10b416429a833c7e9",
       "localPath": "data/live/upgrade-sources/fia-2026-r7-56de090152-26ba7ae0bf35.pdf"
     },
@@ -90,7 +90,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Austrian%20Grand%20Prix",
       "publishedLabel": "26.06.26 11:00",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "7863deb797bed267fdd978e66170d86f755cf576cffce202739fadf712de0a6c",
       "localPath": "data/live/upgrade-sources/fia-2026-r8-9bbf2f928c-7863deb797be.pdf"
     },
@@ -101,7 +101,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/British%20Grand%20Prix",
       "publishedLabel": "03.07.26 11:00",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "949f1403db5591bb62d84c2f0a3072368d725207a8f281dcf5b9a458a7d04204",
       "localPath": "data/live/upgrade-sources/fia-2026-r9-3a9466094e-949f1403db55.pdf"
     },
@@ -112,7 +112,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Belgian%20Grand%20Prix",
       "publishedLabel": "17.07.26 12:17",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "e3edc39edb92db8b85e8b9216a75979b0738957acd009d0ed0ab4fb87ecd7264",
       "localPath": "data/live/upgrade-sources/fia-2026-r10-0a4ea192fe-e3edc39edb92.pdf"
     },
@@ -123,7 +123,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Hungarian%20Grand%20Prix",
       "publishedLabel": "24.07.26 12:54",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "59d9c9d893c2f83c50e65abe2be06cfaad56552c5cdecbbca7e0f3b7e4196ace",
       "localPath": "data/live/upgrade-sources/fia-2026-r11-20b43f4dec-59d9c9d893c2.pdf"
     },
@@ -134,7 +134,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Dutch%20Grand%20Prix",
       "publishedLabel": "21.08.26 10:02",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "9c24cee9ec4775e7dd507654b13692500ef9e41e8b1625982a5ab8e2a92100a4",
       "localPath": "data/live/upgrade-sources/fia-2026-r12-cbc9d842b3-9c24cee9ec47.pdf"
     },
@@ -145,7 +145,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Italian%20Grand%20Prix",
       "publishedLabel": "04.09.26 09:58",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "55541780261498d2f329dae1748df636a871072f26a580dd027de78669442d81",
       "localPath": "data/live/upgrade-sources/fia-2026-r13-a7e078fa43-555417802614.pdf"
     },
@@ -156,7 +156,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Spanish%20Grand%20Prix",
       "publishedLabel": "11.09.26 11:01",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "c92e9191ede7c2bbb5aeabb8b2026f599d3f71fe432bc55311d63cfa1cb6f6a7",
       "localPath": "data/live/upgrade-sources/fia-2026-r14-f5b87d349e-c92e9191ede7.pdf"
     },
@@ -167,9 +167,10 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Azerbaijan%20Grand%20Prix",
       "publishedLabel": "24.09.26 08:00",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
-      "localPath": "data/live/upgrade-sources/fia-2026-r15-8bedfe4865-1616de8a9a21.pdf"
+      "localPath": "data/live/upgrade-sources/fia-2026-r15-8bedfe4865-1616de8a9a21.pdf",
+      "reviewedHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2"
     },
     {
       "id": "fia-2026-r16-48038b9202",
@@ -178,7 +179,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Bahrain%20Grand%20Prix",
       "publishedLabel": "02.10.26 04:06",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "be68005deb6890e760be6fc032dc7026c7a44f8761ad5894a617d855e9218e3c",
       "localPath": "data/live/upgrade-sources/fia-2026-r16-48038b9202-be68005deb68.pdf",
       "reviewedHash": "be68005deb6890e760be6fc032dc7026c7a44f8761ad5894a617d855e9218e3c"
@@ -190,7 +191,7 @@
       "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_car_presentation_submissions.pdf",
       "indexUrl": "https://www.fia.com/documents/formula-1/event/Singapore%20Grand%20Prix",
       "publishedLabel": "09.10.26 10:08",
-      "fetchedAt": "2026-10-16T04:50:06.458Z",
+      "fetchedAt": "2026-10-18T00:01:49.203Z",
       "hash": "caf5c69b36c7f1c4dab9e311199edaf38f995da420a247af809baafa6bff2c30",
       "localPath": "data/live/upgrade-sources/fia-2026-r17-753141a547-caf5c69b36c7.pdf",
       "reviewedHash": "caf5c69b36c7f1c4dab9e311199edaf38f995da420a247af809baafa6bff2c30"
@@ -1176,6 +1177,726 @@
       },
       "reviewedAt": "2026-10-16T04:54:06.543591Z",
       "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-mclaren-1",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "mclaren",
+      "round": "15",
+      "part": "sidepod",
+      "location": "sidepod",
+      "page": 2,
+      "title": {
+        "zh": "侧箱入口",
+        "en": "Sidepod inlet"
+      },
+      "changes": {
+        "zh": "修改侧箱入口形状。",
+        "en": "Revised sidepod inlet shape."
+      },
+      "purpose": {
+        "zh": "旨在整理流向车尾的气流，改善气动表现。",
+        "en": "Aims to improve airflow towards the rear for aerodynamic performance."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-mclaren-2",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "mclaren",
+      "round": "15",
+      "part": "bodywork",
+      "location": "bodywork",
+      "page": 2,
+      "title": {
+        "zh": "引擎盖与车尾收窄区",
+        "en": "Engine cover and coke line"
+      },
+      "changes": {
+        "zh": "配合新侧箱入口，调整引擎盖和车尾收窄区轮廓。",
+        "en": "Revised engine-cover and coke-line contours alongside the new sidepod inlet."
+      },
+      "purpose": {
+        "zh": "旨在改善后方气流组织。",
+        "en": "Aims to improve downstream flow conditioning."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-mclaren-3",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "mclaren",
+      "round": "15",
+      "part": "sidepod",
+      "location": "sidepod",
+      "page": 2,
+      "title": {
+        "zh": "备选侧箱外形",
+        "en": "Optional sidepod shape"
+      },
+      "changes": {
+        "zh": "为新车身提供另一种侧箱外形作为备选。",
+        "en": "An alternative sidepod shape is available as an option for the new bodywork."
+      },
+      "purpose": {
+        "zh": "改变整套车身的气动特性；申报未说明哪种更好或实际选用情况。",
+        "en": "Changes the resulting aerodynamic properties; the submission does not establish which is better or which was used."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-mclaren-4",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "mclaren",
+      "round": "15",
+      "part": "cooling",
+      "location": "cooling",
+      "page": 2,
+      "title": {
+        "zh": "散热百叶布局",
+        "en": "Cooling-louvre layout"
+      },
+      "changes": {
+        "zh": "调整新车身上的散热百叶布局与位置。",
+        "en": "Changed cooling-louvre layout and position within the new bodywork package."
+      },
+      "purpose": {
+        "zh": "属于赛道适配的冷却范围调整，旨在兼顾不同冷却需求下的气动表现；未宣称冷却能力增加。",
+        "en": "Circuit-specific cooling-range adjustment targeting aerodynamic performance at different cooling levels; increased cooling capacity is not claimed."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-mclaren-5",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "mclaren",
+      "round": "15",
+      "part": "floor",
+      "location": "floor",
+      "page": 2,
+      "title": {
+        "zh": "底板边缘",
+        "en": "Floor edge"
+      },
+      "changes": {
+        "zh": "修改底板边缘形状。",
+        "en": "Revised floor-edge shape."
+      },
+      "purpose": {
+        "zh": "利用新车身带来的气流变化，改善局部气动载荷。",
+        "en": "Uses the bodywork flow changes to improve local aerodynamic load."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-mclaren-6",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "mclaren",
+      "round": "15",
+      "part": "floor",
+      "location": "floor",
+      "page": 2,
+      "title": {
+        "zh": "扩散器布局",
+        "en": "Diffuser layout"
+      },
+      "changes": {
+        "zh": "配合底板边缘，修改扩散器布局。",
+        "en": "Revised diffuser layout in conjunction with the floor edge."
+      },
+      "purpose": {
+        "zh": "旨在从改变后的气流中获得更多气动表现。",
+        "en": "Aims to extract more aerodynamic performance from the changed flow pattern."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-mclaren-7",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "mclaren",
+      "round": "15",
+      "part": "suspension",
+      "location": "suspension",
+      "page": 2,
+      "title": {
+        "zh": "后悬挂整流罩",
+        "en": "Rear suspension fairings"
+      },
+      "changes": {
+        "zh": "修改后悬挂整流罩。",
+        "en": "Revised rear suspension fairings."
+      },
+      "purpose": {
+        "zh": "适配上游气流变化，改善气动表现；未申报机械悬挂改动。",
+        "en": "Adapts to changed upstream flow for aerodynamic performance; no mechanical suspension change is declared."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-mclaren-8",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "mclaren",
+      "round": "15",
+      "part": "rearWing",
+      "location": "rearWing",
+      "page": 3,
+      "title": {
+        "zh": "尾翼直线模式翼片位置",
+        "en": "Rear-wing straight-line flap position"
+      },
+      "changes": {
+        "zh": "修改中等规格尾翼在直线模式下的翼片展开位置。",
+        "en": "An alternative straight-line-mode flap position for the medium isochronal rear wing."
+      },
+      "purpose": {
+        "zh": "车队申报更大的阻力减小幅度；未提供圈速收益或实际装车记录。",
+        "en": "The team declares a greater drag reduction; no lap-time gain or actual fitment record is supplied."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-red-bull-1",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "red-bull",
+      "round": "15",
+      "part": "floor",
+      "location": "floor",
+      "page": 6,
+      "title": {
+        "zh": "底板与扩散器",
+        "en": "Floor body and diffuser"
+      },
+      "changes": {
+        "zh": "调整底板及扩散器几何形状。",
+        "en": "Revised floor and diffuser geometry."
+      },
+      "purpose": {
+        "zh": "旨在保持气流稳定的同时增加局部气动载荷。",
+        "en": "Aims to increase local load while maintaining flow stability."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-red-bull-2",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "red-bull",
+      "round": "15",
+      "part": "sidepod",
+      "location": "sidepod",
+      "page": 6,
+      "title": {
+        "zh": "侧箱与底板接合处",
+        "en": "Sidepod-to-floor junction"
+      },
+      "changes": {
+        "zh": "为新底板调整侧箱与底板的接合线。",
+        "en": "Revised sidepod junction or split line to match the new floor."
+      },
+      "purpose": {
+        "zh": "配合底板改动，增加局部气动载荷。",
+        "en": "Supports the floor changes to increase local load."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-red-bull-3",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "red-bull",
+      "round": "15",
+      "part": "cooling",
+      "location": "cooling",
+      "page": 6,
+      "title": {
+        "zh": "适配侧箱的散热百叶",
+        "en": "Sidepod-compatible cooling louvres"
+      },
+      "changes": {
+        "zh": "调整散热百叶，使新侧箱与周边外形衔接。",
+        "en": "Revised cooling louvres to blend the new sidepod with surrounding geometry."
+      },
+      "purpose": {
+        "zh": "申报归为可靠性，维持此前可用的冷却范围；没有宣称冷却增强或故障减少。",
+        "en": "Classified as reliability, retaining the previous range of cooling levels; increased cooling or fewer failures are not claimed."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-red-bull-4",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "red-bull",
+      "round": "15",
+      "part": "bodywork",
+      "location": "bodywork",
+      "page": 6,
+      "title": {
+        "zh": "后视镜组件外形",
+        "en": "Mirror assembly geometry"
+      },
+      "changes": {
+        "zh": "配合底板与侧箱，修改后视镜组件外形。",
+        "en": "Revised mirror assembly geometry alongside the floor and sidepod."
+      },
+      "purpose": {
+        "zh": "旨在整理后方气流、辅助载荷增加；未宣称改善视野。",
+        "en": "Aims to condition downstream flow and support load generation; improved visibility is not claimed."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-red-bull-5",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "red-bull",
+      "round": "15",
+      "part": "bodywork",
+      "location": "bodywork",
+      "page": 6,
+      "title": {
+        "zh": "座舱保护架整流罩导流片",
+        "en": "Halo-fairing turning vane"
+      },
+      "changes": {
+        "zh": "小幅修改座舱保护架整流罩上的导流片。",
+        "en": "Small revision to a turning vane on the halo fairing."
+      },
+      "purpose": {
+        "zh": "改善后方部件的气流稳定与载荷生成；未涉及保护架结构强度。",
+        "en": "Supports downstream flow stability and load generation, not halo structural strength."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-williams-1",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "williams",
+      "round": "15",
+      "part": "floor",
+      "location": "floor",
+      "page": 9,
+      "title": {
+        "zh": "底板整体与前缘",
+        "en": "Floor assembly and leading edge"
+      },
+      "changes": {
+        "zh": "更新底板前缘装置、主体与边角形状。",
+        "en": "New floor leading-edge devices, body and corner geometry."
+      },
+      "purpose": {
+        "zh": "通过前部及外侧改动，改善局部和主要车底表面的气动表现。",
+        "en": "Forward and outboard changes target local and main underfloor performance."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-williams-2",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "williams",
+      "round": "15",
+      "part": "bodywork",
+      "location": "bodywork",
+      "page": 9,
+      "title": {
+        "zh": "车尾外形",
+        "en": "Tail geometry"
+      },
+      "changes": {
+        "zh": "配合新底板调整车尾表面。",
+        "en": "Revised tail surfaces to suit the new floor."
+      },
+      "purpose": {
+        "zh": "改善后碰撞结构周边的局部气动表现；不是碰撞防护升级。",
+        "en": "Targets local aerodynamics around the rear impact structure, not crash protection."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-williams-3",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "williams",
+      "round": "15",
+      "part": "bodywork",
+      "location": "bodywork",
+      "page": 9,
+      "title": {
+        "zh": "前轮制动风道导流面",
+        "en": "Front brake-duct flow devices"
+      },
+      "changes": {
+        "zh": "修整前轮制动风道导流装置和轮部车身表面。",
+        "en": "Reprofiled front brake-duct flow devices and wheel bodywork surfaces."
+      },
+      "purpose": {
+        "zh": "改善与前翼及后方部件的气流配合；没有宣称提高制动冷却能力。",
+        "en": "Improves interaction with the front wing and downstream airflow; increased brake cooling is not claimed."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-williams-4",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "williams",
+      "round": "15",
+      "part": "suspension",
+      "location": "suspension",
+      "page": 9,
+      "title": {
+        "zh": "后悬挂外罩朝向",
+        "en": "Rear suspension cladding orientation"
+      },
+      "changes": {
+        "zh": "重新调整后悬挂外罩表面的朝向。",
+        "en": "Realigned rear suspension cladding surfaces."
+      },
+      "purpose": {
+        "zh": "适配新的来流，改善后轮区域气动表现；未申报机械悬挂几何改动。",
+        "en": "Matches the changed incoming flow for rear-corner aerodynamics; no mechanical suspension geometry change is declared."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-williams-5",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "williams",
+      "round": "15",
+      "part": "bodywork",
+      "location": "bodywork",
+      "page": 9,
+      "title": {
+        "zh": "后制动风道附属导流件",
+        "en": "Rear brake-duct furniture"
+      },
+      "changes": {
+        "zh": "后制动风道附属导流件采用新前缘特征。",
+        "en": "New leading-edge features on rear brake-duct furniture."
+      },
+      "purpose": {
+        "zh": "利用其他改动带来的后轮区域气流变化，改善局部气动表现；未申报冷却提升。",
+        "en": "Retunes devices for the changed rear-corner flow to improve local aerodynamics; no cooling gain is declared."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-racing-bulls-1",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "racing-bulls",
+      "round": "15",
+      "part": "frontWing",
+      "location": "frontWing",
+      "page": 11,
+      "title": {
+        "zh": "前翼总成",
+        "en": "Front-wing assembly"
+      },
+      "changes": {
+        "zh": "采用新的前翼总成。",
+        "en": "New front-wing assembly."
+      },
+      "purpose": {
+        "zh": "旨在为后方部件提供更整齐的气流，改善其表现。",
+        "en": "Aims to establish cleaner airflow for downstream components."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-racing-bulls-2",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "racing-bulls",
+      "round": "15",
+      "part": "bodywork",
+      "location": "bodywork",
+      "page": 11,
+      "title": {
+        "zh": "前制动风道与前唇",
+        "en": "Front brake duct and lip"
+      },
+      "changes": {
+        "zh": "更新前制动风道与前唇。",
+        "en": "New front brake duct and front lip."
+      },
+      "purpose": {
+        "zh": "与新前翼、前悬挂共同整理绕车和后方气流，帮助底板工作；原表与悬挂共用说明，未宣称冷却提升。",
+        "en": "Shares a purpose cell with front suspension: works with the new front wing to manage downstream and surrounding airflow for the floor; no cooling gain is claimed."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-racing-bulls-3",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "racing-bulls",
+      "round": "15",
+      "part": "suspension",
+      "location": "suspension",
+      "page": 11,
+      "title": {
+        "zh": "前悬挂杆件外形",
+        "en": "Front suspension profiles"
+      },
+      "changes": {
+        "zh": "修改前悬挂杆件的外形轮廓。",
+        "en": "Profile changes to front suspension legs."
+      },
+      "purpose": {
+        "zh": "与新前翼和前轮区域共同整理气流，帮助底板工作；共用申报说明不代表各项收益可相加。",
+        "en": "Works with the front wing and corner to manage flow for the floor; shared source wording does not establish additive gains."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-audi-1-3",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "audi",
+      "round": "15",
+      "part": "frontWing",
+      "location": "frontWing",
+      "page": 15,
+      "title": {
+        "zh": "前翼、端板与鼻锥整流罩",
+        "en": "Front wing, endplates and nose fairing"
+      },
+      "changes": {
+        "zh": "采用全新前翼总成并更新鼻锥整流罩；原表前三行共用几何与目的说明。",
+        "en": "New front-wing assembly and updated nose fairing; source rows one to three share geometry and purpose cells."
+      },
+      "purpose": {
+        "zh": "改善流向整车的气流，并满足新套件的前后平衡需求。",
+        "en": "Improves flow to the rest of the car and covers the balance requirements of the new package."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-audi-4",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "audi",
+      "round": "15",
+      "part": "suspension",
+      "location": "suspension",
+      "page": 15,
+      "title": {
+        "zh": "前悬挂整流罩",
+        "en": "Front suspension covers"
+      },
+      "changes": {
+        "zh": "更新前悬挂外罩。",
+        "en": "New front suspension covers."
+      },
+      "purpose": {
+        "zh": "配合新前翼和鼻锥的气动方案；未申报机械悬挂变更。",
+        "en": "Complements the front wing and nose aerodynamics; no mechanical suspension change is declared."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-audi-5-7",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "audi",
+      "round": "15",
+      "part": "floor",
+      "location": "floor",
+      "page": 15,
+      "title": {
+        "zh": "底板主体、前缘与扩散器",
+        "en": "Floor body, leading edge and diffuser"
+      },
+      "changes": {
+        "zh": "采用各表面均重新设计的底板；主体、前缘装置与扩散器共用说明。",
+        "en": "New floor surfaces throughout; body, leading-edge devices and diffuser share the source explanation."
+      },
+      "purpose": {
+        "zh": "旨在获得更一致的气动载荷增加；不是三项独立、可叠加的收益。",
+        "en": "Aims for a consistent increase in aerodynamic load, not three independently additive gains."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-audi-8-9",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "audi",
+      "round": "15",
+      "part": "bodywork",
+      "location": "bodywork",
+      "page": 16,
+      "title": {
+        "zh": "车身与座舱保护架整流罩",
+        "en": "Bodywork and halo fairing"
+      },
+      "changes": {
+        "zh": "更新车身、座舱保护架整流罩以及相应冷却选项。",
+        "en": "Revised bodywork, halo fairing and associated cooling options."
+      },
+      "purpose": {
+        "zh": "配合整套升级整理后方气流；未量化冷却能力或结构保护改变。",
+        "en": "Manages downstream flow with the overall package; no cooling-capacity or structural-protection change is quantified."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-audi-10-11",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "audi",
+      "round": "15",
+      "part": "suspension",
+      "location": "suspension",
+      "page": 16,
+      "title": {
+        "zh": "后悬挂外罩与后制动导流件",
+        "en": "Rear suspension covers and brake-duct furniture"
+      },
+      "changes": {
+        "zh": "更新后悬挂外罩和后制动风道附属导流件，两行共用说明。",
+        "en": "Revised rear suspension covers and rear brake-duct furniture, with a shared source explanation."
+      },
+      "purpose": {
+        "zh": "适配后部新的气流环境，改善气动表现；未宣称机械悬挂或制动冷却增强。",
+        "en": "Complements the updated rear flow for aerodynamic performance; no mechanical suspension or brake-cooling gain is claimed."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-audi-12-14",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "audi",
+      "round": "15",
+      "part": "rearWing",
+      "location": "rearWing",
+      "page": 16,
+      "title": {
+        "zh": "梁翼、尾翼与端板总成",
+        "en": "Beam wing, rear wing and endplates"
+      },
+      "changes": {
+        "zh": "更新尾翼总成中的梁翼、尾翼和端板，共用一组申报说明。",
+        "en": "Updated beam-wing, rear-wing and endplate assembly with shared source cells."
+      },
+      "purpose": {
+        "zh": "作为整套气动方案的一部分改善局部载荷；无法单独判断各翼面的收益。",
+        "en": "Works within the overall aerodynamic package for local load; individual element gains are not established."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-cadillac-1",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "cadillac",
+      "round": "15",
+      "part": "cooling",
+      "location": "cooling",
+      "page": 19,
+      "title": {
+        "zh": "前制动冷却入口与出口",
+        "en": "Front brake-cooling inlet and exit"
+      },
+      "changes": {
+        "zh": "修改前制动冷却入口与出口风道轮廓。",
+        "en": "Updated front brake-cooling inlet and exit duct profiles."
+      },
+      "purpose": {
+        "zh": "旨在增加可用制动冷却能力，同时维持流向车尾的气流质量。",
+        "en": "Aims to increase available brake-cooling capacity while maintaining rearward flow quality."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-cadillac-2",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "cadillac",
+      "round": "15",
+      "part": "suspension",
+      "location": "suspension",
+      "page": 19,
+      "title": {
+        "zh": "前悬挂整流罩表面",
+        "en": "Front suspension fairing surfaces"
+      },
+      "changes": {
+        "zh": "修改前悬挂整流罩表面。",
+        "en": "Revised front suspension fairing surfaces."
+      },
+      "purpose": {
+        "zh": "保持与新前轮区域和制动风道的气动匹配；未申报机械悬挂改动。",
+        "en": "Retains compatibility with the new front corner and brake ducts; no mechanical suspension change is declared."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
+    },
+    {
+      "id": "fia-2026-r15-8bedfe4865-cadillac-3",
+      "documentId": "fia-2026-r15-8bedfe4865",
+      "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+      "teamId": "cadillac",
+      "round": "15",
+      "part": "floor",
+      "location": "diffuser",
+      "page": 19,
+      "title": {
+        "zh": "扩散器小翼下缘",
+        "en": "Diffuser winglet lower edge"
+      },
+      "changes": {
+        "zh": "修改后扩散器小翼下方气流脱离边缘的轮廓。",
+        "en": "Revised lower shedding-edge profile of the rear diffuser winglet."
+      },
+      "purpose": {
+        "zh": "旨在赛车工作范围内增加局部气动载荷。",
+        "en": "Aims to increase local aerodynamic load across the car operating envelope."
+      },
+      "reviewedAt": "2026-10-18T00:07:08.659472Z",
+      "gain": null
     }
   ],
   "noUpdates": [
@@ -1566,139 +2287,139 @@
     {
       "round": "1",
       "raceName": "Australian Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "2",
       "raceName": "Chinese Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "3",
       "raceName": "Japanese Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "4",
       "raceName": "Miami Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "5",
       "raceName": "Canadian Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "6",
       "raceName": "Monaco Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "7",
       "raceName": "Barcelona Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "8",
       "raceName": "Austrian Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "9",
       "raceName": "British Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "10",
       "raceName": "Belgian Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "11",
       "raceName": "Hungarian Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "12",
       "raceName": "Dutch Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "13",
       "raceName": "Italian Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "14",
       "raceName": "Spanish Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "15",
       "raceName": "Azerbaijan Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "16",
       "raceName": "Bahrain Grand Prix in Malaysia",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "17",
       "raceName": "Singapore Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "available"
     },
     {
       "round": "18",
       "raceName": "United States Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "not-published"
     },
     {
       "round": "19",
       "raceName": "Mexico City Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "not-published"
     },
     {
       "round": "20",
       "raceName": "Brazilian Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "not-published"
     },
     {
       "round": "21",
       "raceName": "Las Vegas Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "not-published"
     },
     {
       "round": "22",
       "raceName": "Qatar Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "not-published"
     },
     {
       "round": "23",
       "raceName": "Abu Dhabi Grand Prix",
-      "checkedAt": "2026-10-16T04:50:06.458Z",
+      "checkedAt": "2026-10-18T00:01:49.203Z",
       "status": "not-published"
     }
   ]

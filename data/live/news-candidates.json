@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-16T04:50:12.416Z",
+  "checkedAt": "2026-10-18T00:01:59.391Z",
   "candidates": [
     {
       "source": {
@@ -10,7 +10,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Singapore/GettyImages-2299662779.webp"
       },
       "sourceHash": "7e419bcd29693d3eb3f45106e9bee88635a588e055268cced731d172c39a7141",
-      "fetchedAt": "2026-10-16T04:50:07.691Z"
+      "fetchedAt": "2026-10-18T00:01:54.573Z"
     },
     {
       "source": {
@@ -32,7 +32,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore___Sprint__Qualifying/2299532250.webp"
       },
       "sourceHash": "7dd15a86884476ec0469635cba20466496725ffb68bfe0e3fbc34a3ec3c8e8df",
-      "fetchedAt": "2026-10-16T04:50:08.612Z"
+      "fetchedAt": "2026-10-18T00:01:56.052Z"
     },
     {
       "source": {
@@ -87,7 +87,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore/2299645413.webp"
       },
       "sourceHash": "9f48969a124bfde14406355c480a8a29bd0df99496cd78a122f53a1e8d12b24b",
-      "fetchedAt": "2026-10-16T04:50:10.049Z"
+      "fetchedAt": "2026-10-18T00:01:56.650Z"
     },
     {
       "source": {
@@ -98,7 +98,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Singapore/GettyImages-2299683933.webp"
       },
       "sourceHash": "ec23bd7f7f98f7c91dc865bcad06ac1dc5e937b2c9760bb89337777485c776e6",
-      "fetchedAt": "2026-10-16T04:50:10.380Z"
+      "fetchedAt": "2026-10-18T00:01:57.201Z"
     },
     {
       "source": {
@@ -109,7 +109,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore___Previews/2299209362.webp"
       },
       "sourceHash": "6b7a0370a991ac89ae5eee0830bb9f48249552541e0a1a9dea1973cfb11fb14c",
-      "fetchedAt": "2026-10-16T04:50:10.880Z"
+      "fetchedAt": "2026-10-18T00:01:57.833Z"
     },
     {
       "source": {
@@ -131,7 +131,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore___Practice__Sprint_Qualifying/2299354963.webp"
       },
       "sourceHash": "30a4598fccdf8bb8e3fd7c8cc2ac63c43ed2e4e7983e7f8743a9d74636a15691",
-      "fetchedAt": "2026-10-16T04:50:11.403Z"
+      "fetchedAt": "2026-10-18T00:01:58.402Z"
     },
     {
       "source": {
@@ -142,7 +142,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore/2299647078.webp"
       },
       "sourceHash": "8bc61e65b4cf66c43baa082274f073680888ecc7dd16264781e2f1733df9337b",
-      "fetchedAt": "2026-10-16T04:50:11.933Z"
+      "fetchedAt": "2026-10-18T00:01:58.626Z"
     },
     {
       "source": {
@@ -153,7 +153,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore___Sprint__Qualifying/2299519361.webp"
       },
       "sourceHash": "6ca3335ffdda3f5df9e572cb787be48306b2525fd322fa40c430d6e577066989",
-      "fetchedAt": "2026-10-16T04:50:12.416Z"
+      "fetchedAt": "2026-10-18T00:01:59.391Z"
     },
     {
       "source": {
@@ -175,7 +175,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Red%20Bull/16x9%20single%20image%20-%202026-10-14T172838.451.webp"
       },
       "sourceHash": "800360484c77aa6cffcb2b928dae6164b955664fdd5c7658519f37d2f0d023e1",
-      "fetchedAt": "2026-10-16T04:50:05.449Z"
+      "fetchedAt": "2026-10-18T00:01:53.097Z"
     },
     {
       "source": {
@@ -186,7 +186,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2229342069.webp"
       },
       "sourceHash": "646dd92e1f2175ae9e44c9a391532f2da29b71dac7d6161ad80e12a2d450dc11",
-      "fetchedAt": "2026-10-16T04:50:05.944Z"
+      "fetchedAt": "2026-10-18T00:01:53.544Z"
     },
     {
       "source": {
@@ -208,7 +208,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia___Qualifying/2298359915.webp"
       },
       "sourceHash": "1f5a11dc527937fe1e65d7734d344cd738586c14f87492ee12dde5d4402ad320",
-      "fetchedAt": "2026-10-16T04:50:07.013Z"
+      "fetchedAt": "2026-10-18T00:01:53.941Z"
     },
     {
       "source": {
@@ -241,7 +241,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/EXCLUSIVE_INTERVIEW_ADHOC%20FEATURE%20V4.webp"
       },
       "sourceHash": "72eb8c583f5ac9aefaef720874a0162c8a012a1c352f7f1748680c8a0b32f88d",
-      "fetchedAt": "2026-10-16T04:50:02.781Z"
+      "fetchedAt": "2026-10-18T00:01:50.134Z"
     },
     {
       "source": {
@@ -252,7 +252,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/W50%20Logo%20-%201920X1080.webp"
       },
       "sourceHash": "3b93882582a8b0547becd0a642e2a30dc96bf59592f519a217915e68da5858be",
-      "fetchedAt": "2026-10-16T04:50:03.561Z"
+      "fetchedAt": "2026-10-18T00:01:50.216Z"
     },
     {
       "source": {
@@ -263,7 +263,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Formula%202/Camara%20Baku.webp"
       },
       "sourceHash": "c18723b7ea2da8de8d69e93a8ca15d2c1d480589eeacc281289d92531e30bfa7",
-      "fetchedAt": "2026-10-16T04:50:04.790Z"
+      "fetchedAt": "2026-10-18T00:01:51.592Z"
     },
     {
       "source": {
@@ -274,7 +274,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/ANALYSIS%20HEADER%20IMAGE%20V2%20(5).webp"
       },
       "sourceHash": "34977c2c8bee483ffae60b38947c85c5656669f05173d3a7de8ddf54593da7da",
-      "fetchedAt": "2026-10-16T04:50:04.815Z"
+      "fetchedAt": "2026-10-18T00:01:52.017Z"
     },
     {
       "source": {
@@ -285,7 +285,7 @@
         "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/16x9%20single%20image%20-%202026-10-15T111557.007.webp"
       },
       "sourceHash": "88ff241dccb4aace0094813470d4fe8b5726d8d1ef3bd89fcaab23580ed38817",
-      "fetchedAt": "2026-10-16T04:50:04.835Z"
+      "fetchedAt": "2026-10-18T00:01:52.475Z"
     },
     {
       "source": {
@@ -296,7 +296,95 @@
         "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Bahrain%20(Malaysia)/GettyImages-2297573553.webp"
       },
       "sourceHash": "794ce6ec9f44de0fe31fa841a47e6f62a5c86166e0134736a3140d83f624b0c1",
-      "fetchedAt": "2026-10-16T04:50:05.430Z"
+      "fetchedAt": "2026-10-18T00:01:52.913Z"
+    },
+    {
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/rwanda-will-write-a-new-chapter-in-africas-rich-f1-heritage.7If5jA3uz9KtpTP3lzoCrk",
+        "title": "Rwanda will write a new chapter in Africa’s rich F1 heritage",
+        "description": "The bold new Rwanda agreement has finally opened the way for a crucial continent to write a completely new chapter in its great F1 history, writes F1 Hall of Fame journalist David Tremayne.\n",
+        "publishedAt": "2026-10-17T08:00:49.709Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Historic/GettyImages-2231734944.webp"
+      },
+      "sourceHash": "1a41214e803a97a39c5520a83afe5c9b03ae69a6e41969ac3d174cdfa65009d9",
+      "fetchedAt": "2026-10-18T00:01:45.359Z"
+    },
+    {
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/how-mekies-has-already-made-his-mark-at-red-bull-and-why-the-teams-future-looks-safe-in-his-hands.4Z7kqYHKxjyWTKVxQDFgfk",
+        "title": "How Mekies has already made his mark at Red Bull",
+        "description": "People. They were who Laurent Mekies considered the most important part of the Red Bull team he took charge of last summer, and they were the ones he listened to and the ones he prioritised getting in the right place over the last 12 months as he plotted their return to the top. ",
+        "publishedAt": "2026-10-17T08:00:19.524Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia___Practice/2298179726.webp"
+      },
+      "sourceHash": "92baa7a5f42fb80c50ac477edff4b45fb84b965609289e5152fd7f2ce0eb8c28",
+      "fetchedAt": "2026-10-18T00:01:45.448Z"
+    },
+    {
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-has-changed-since-the-2026-season-opener.5audfzy7TXq7Jzl92vs6Pd",
+        "title": "How the pecking order has changed since the season opener",
+        "description": "F1.com takes a look at the data to determine which teams have moved forwards – and which have fallen behind – over the course of the 2026 season so far.\n",
+        "publishedAt": "2026-10-16T16:00:39.471Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia/2298497662.webp"
+      },
+      "sourceHash": "c6f982eec0cb6720cef884e44ae1f47290ef7e4781a308617e6c4a754b857817",
+      "fetchedAt": "2026-10-18T00:01:47.275Z"
+    },
+    {
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/piastri-back-to-the-driver-i-know-brown-encouraged-by-mclaren-drivers-growing-confidence.5XI6KWGDCPVvoHn5sybz22",
+        "title": "Why Brown thinks Piastri is 'back to the driver I know'",
+        "description": "McLaren CEO Zak Brown believes Oscar Piastri is returning to form after a difficult spell, praising his growing confidence behind the wheel of the MCL40.",
+        "publishedAt": "2026-10-16T14:00:21.906Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Spain%20(Madrid)/Piastri%20Brown%20Spain%20Sunday.webp"
+      },
+      "sourceHash": "3d2a1b4b0b96ef78e736fe23a6a25f3707e6a8c009ae01ee4fa46d8de7a81003",
+      "fetchedAt": "2026-10-18T00:01:47.760Z"
+    },
+    {
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/ferraris-larsen-to-return-for-2027-f1-academy-campaign.5eeThwId7hnIzVMd8zkTPB",
+        "title": "Ferrari's Larsen to return for 2027 F1 ACADEMY campaign",
+        "description": "Ferrari have announced that Alba Larsen will become the first driver to contest a third campaign in F1 ACADEMY, continuing as part of the Scuderia Ferrari Driver Academy next season.",
+        "publishedAt": "2026-10-16T13:59:41.361Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/GettyImages-2277534265.webp"
+      },
+      "sourceHash": "18d0d3ea3b9ed0002fd6edb63d312486aefa28e7231f77dcb63b650beb5c9ba7",
+      "fetchedAt": "2026-10-18T00:01:48.189Z"
+    },
+    {
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/the-top-10-driver-team-combination-wins-in-f1-history.6H3YLvCRZN9e3kGTEQWGGx",
+        "title": "The top 10 driver/team combination wins in F1 history",
+        "description": "Max Verstappen's victory in the Singapore Grand Prix last weekend was not only his first win at the venue, but also ensured the four-time World Champion moved a step closer to another record.",
+        "publishedAt": "2026-10-16T10:55:07.812Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/16x9%20triple%20split%20(31).webp"
+      },
+      "sourceHash": "4314417945624db593bed9a48ce9ad8526224786cc6af7807ca5286079aca5fe",
+      "fetchedAt": "2026-10-18T00:01:48.882Z"
+    },
+    {
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/exclusive-we-see-huge-potential-komatsu-explains-haas-camara-signing-and-whos-likely-to-partner-him.1UnMir55PpgFWVwqGsny4k",
+        "title": "'We see huge potential' – Komatsu on signing Camara",
+        "description": "Haas Team Principal Ayao Komatsu tells Lawrence Barretto about the factors that encouraged the squad to sign Rafael Camara for 2027.",
+        "publishedAt": "2026-10-16T09:00:14.292Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/EXCLUSIVE_INTERVIEW_ADHOC%20FEATURE%20V4%20DISPLAY%20(2).webp"
+      },
+      "sourceHash": "ab9610f8fa41be2bda33cec1bcddd60f3ec957ee194111051128bbe59fac4da1",
+      "fetchedAt": "2026-10-18T00:01:48.987Z"
+    },
+    {
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/f1-driver-contracts-from-max-verstappen-to-lewis-hamilton-how-long-do-the-drivers-current-deals-last.4ub4xFggoaKgzMCTZhdSXw",
+        "title": "How long do the drivers’ current contracts last?",
+        "description": "One of the hottest topics during every Formula 1 season is that of drivers’ futures, with some close to their contract expiry date, some signed up for the short-term and others boasting longer deals. So, who will be driving where in 2027 and beyond as things stand?",
+        "publishedAt": "2026-04-20T09:40:10.616Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2265346965-1.webp"
+      },
+      "sourceHash": "c10e21c87fcc21ebfd872be7e18e67be2ff8f25ffe81c74c7327083b2e797d75",
+      "fetchedAt": "2026-10-18T00:01:49.479Z"
     }
   ],
   "failures": []

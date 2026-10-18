@@ -1,0 +1,2102 @@
+[
+  {
+    "key": "48157dd02b50df915e7b81d6deb8c407178f536ef95f70f580f3392feaae8109",
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-1",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:32.372Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "侧箱入口形状调整，目标是让气流更顺畅地流向车尾。",
+        "en": "The inlet shape was revised to guide airflow more neatly towards the rear."
+      },
+      "mechanism": {
+        "zh": "入口形状会影响气流进入车身后如何沿车身向后流动。",
+        "en": "The inlet shape can affect how air enters the bodywork and flows along it towards the rear."
+      },
+      "effect": {
+        "zh": "若气流更顺，可能改善气动表现，但效果未有证实。",
+        "en": "If airflow is smoother, it might improve aerodynamic performance, but the effect is unconfirmed."
+      },
+      "conditions": {
+        "zh": "若改动确实让气流更顺，可能在车尾气流受入口影响时有帮助。",
+        "en": "It might help when rearward airflow is affected by the inlet, if the change makes that flow smoother."
+      },
+      "tradeoff": {
+        "zh": "若新入口使气流更难控制，表现可能受影响；实际代价未知。",
+        "en": "If the new inlet makes airflow harder to manage, performance could suffer; any cost is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的气流观察和相同条件下的气动表现，可检验这一推断。",
+        "en": "Comparable airflow observations and aerodynamic measurements before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "侧箱入口形状调整，目标是让气流更顺畅地流向车尾。",
+        "en": "The inlet shape was revised to guide airflow more neatly towards the rear."
+      },
+      "mechanism": {
+        "zh": "入口形状会影响气流进入车身后如何沿车身向后流动。",
+        "en": "The inlet shape can affect how air enters the bodywork and flows along it towards the rear."
+      },
+      "effect": {
+        "zh": "若气流更顺，可能改善气动表现，但效果未有证实。",
+        "en": "If airflow is smoother, it might improve aerodynamic performance, but the effect is unconfirmed."
+      },
+      "conditions": {
+        "zh": "若改动确实让气流更顺，可能在车尾气流受入口影响时有帮助。",
+        "en": "It might help when rearward airflow is affected by the inlet, if the change makes that flow smoother."
+      },
+      "tradeoff": {
+        "zh": "若新入口使气流更难控制，表现可能受影响；实际代价未知。",
+        "en": "If the new inlet makes airflow harder to manage, performance could suffer; any cost is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的气流观察和相同条件下的气动表现，可检验这一推断。",
+        "en": "Comparable airflow observations and aerodynamic measurements before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "9e0f953abda66fea646494d16bd55be7c4adc4ebb61119f2b97095a211a1222f",
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-2",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:32.372Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "引擎盖和车尾收窄区轮廓随入口一起调整，目标是整理后方气流。",
+        "en": "The engine-cover and narrowing rear-body contours were revised alongside the inlet to condition airflow downstream."
+      },
+      "mechanism": {
+        "zh": "这些轮廓会影响气流沿车身流向后方的方式。",
+        "en": "These contours can affect how air travels along the bodywork towards the rear."
+      },
+      "effect": {
+        "zh": "若改动让后方气流更整齐，可能改善气动表现，但效果未有证实。",
+        "en": "If the change makes downstream airflow more orderly, it might improve aerodynamic performance, but the effect is unconfirmed."
+      },
+      "conditions": {
+        "zh": "若后方气流受到这些车身轮廓影响，改动可能有帮助。",
+        "en": "It might help if airflow downstream is affected by these bodywork contours."
+      },
+      "tradeoff": {
+        "zh": "若新轮廓让气流更难控制，气动表现可能受影响；实际代价未知。",
+        "en": "If the new contours make airflow harder to manage, aerodynamic performance could suffer; any cost is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的气流观察和相同条件下的气动表现，可检验这一推断。",
+        "en": "Comparable airflow observations and aerodynamic measurements before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "引擎盖和车尾收窄区轮廓随入口一起调整，目标是整理后方气流。",
+        "en": "The engine-cover and narrowing rear-body contours were revised alongside the inlet to condition airflow downstream."
+      },
+      "mechanism": {
+        "zh": "这些轮廓会影响气流沿车身流向后方的方式。",
+        "en": "These contours can affect how air travels along the bodywork towards the rear."
+      },
+      "effect": {
+        "zh": "若改动让后方气流更整齐，可能改善气动表现，但效果未有证实。",
+        "en": "If the change makes downstream airflow more orderly, it might improve aerodynamic performance, but the effect is unconfirmed."
+      },
+      "conditions": {
+        "zh": "若后方气流受到这些车身轮廓影响，改动可能有帮助。",
+        "en": "It might help if airflow downstream is affected by these bodywork contours."
+      },
+      "tradeoff": {
+        "zh": "若新轮廓让气流更难控制，气动表现可能受影响；实际代价未知。",
+        "en": "If the new contours make airflow harder to manage, aerodynamic performance could suffer; any cost is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的气流观察和相同条件下的气动表现，可检验这一推断。",
+        "en": "Comparable airflow observations and aerodynamic measurements before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "d8848cf440ed0a0b1d7b4d86dfc9533dc5fd8df9a2db54ca3f0c32db37c49da2",
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-3",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:32.372Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "提供另一种侧箱外形供选择；申报未说明哪种更好或是否选用。",
+        "en": "An alternative sidepod shape is available; the submission does not say which is better or whether it was used."
+      },
+      "mechanism": {
+        "zh": "不同外形可能改变气流沿车身流动的方式，但具体影响不明。",
+        "en": "A different shape could alter how air flows along the bodywork, but the specific effect is unclear."
+      },
+      "effect": {
+        "zh": "气动表现可能不同，但方向和幅度都不清楚。",
+        "en": "Aerodynamic performance might differ, but the direction and size of any change are unclear."
+      },
+      "conditions": {
+        "zh": "只有在对照表明备选外形适合某种需求时，它才可能有帮助。",
+        "en": "It might help only if comparison shows the alternative suits a particular need."
+      },
+      "tradeoff": {
+        "zh": "备选外形可能带来不同的气动表现；代价和利弊均未知。",
+        "en": "The alternative could produce different aerodynamic behavior; its costs and trade-offs are unknown."
+      },
+      "verification": {
+        "zh": "对比两种外形在相同条件下的气流观察和气动表现，可检验差异。",
+        "en": "Comparing airflow observations and aerodynamic performance for both shapes under the same conditions could test the difference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "提供另一种侧箱外形供选择；申报未说明哪种更好或是否选用。",
+        "en": "An alternative sidepod shape is available; the submission does not say which is better or whether it was used."
+      },
+      "mechanism": {
+        "zh": "不同外形可能改变气流沿车身流动的方式，但具体影响不明。",
+        "en": "A different shape could alter how air flows along the bodywork, but the specific effect is unclear."
+      },
+      "effect": {
+        "zh": "气动表现可能不同，但方向和幅度都不清楚。",
+        "en": "Aerodynamic performance might differ, but the direction and size of any change are unclear."
+      },
+      "conditions": {
+        "zh": "只有在对照表明备选外形适合某种需求时，它才可能有帮助。",
+        "en": "It might help only if comparison shows the alternative suits a particular need."
+      },
+      "tradeoff": {
+        "zh": "备选外形可能带来不同的气动表现；代价和利弊均未知。",
+        "en": "The alternative could produce different aerodynamic behavior; its costs and trade-offs are unknown."
+      },
+      "verification": {
+        "zh": "对比两种外形在相同条件下的气流观察和气动表现，可检验差异。",
+        "en": "Comparing airflow observations and aerodynamic performance for both shapes under the same conditions could test the difference."
+      }
+    }
+  },
+  {
+    "key": "b1811dbcc39c90f3d2aa45ce41e2fb1a8cf7577a9435ed29f3a48cf9edc13dd1",
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-4",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:32.372Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-4",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "调整散热百叶布局和位置，以适应不同冷却需求并兼顾气动表现；未称冷却能力增加。",
+        "en": "The louvre layout and position were adjusted to suit different cooling needs while considering aerodynamics; greater cooling capacity is not claimed."
+      },
+      "mechanism": {
+        "zh": "百叶位置和布局会改变热气排出的路径，也会影响车身周围气流。",
+        "en": "Louvre position and layout can change where hot air exits and affect airflow around the bodywork."
+      },
+      "effect": {
+        "zh": "在适合的冷却需求下，气动表现可能更合适，但冷却能力是否变化不清楚。",
+        "en": "For a suitable cooling need, aerodynamic performance might be better matched, but any change in cooling capacity is unclear."
+      },
+      "conditions": {
+        "zh": "当所需冷却水平不同时，合适的百叶布局可能有帮助。",
+        "en": "A suitable louvre layout might help when the required level of cooling differs."
+      },
+      "tradeoff": {
+        "zh": "若布局不适合当时的冷却需求，冷却或气动表现可能受影响；实际代价未知。",
+        "en": "If the layout does not suit the cooling need, cooling or aerodynamic performance could suffer; any cost is unknown."
+      },
+      "verification": {
+        "zh": "在相同条件下比较不同布局的气流、冷却表现和气动表现，可检验这一推断。",
+        "en": "Comparing airflow, cooling behavior, and aerodynamic performance for each layout under the same conditions could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-4",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "调整散热百叶布局和位置，以适应不同冷却需求并兼顾气动表现；未称冷却能力增加。",
+        "en": "The louvre layout and position were adjusted to suit different cooling needs while considering aerodynamics; greater cooling capacity is not claimed."
+      },
+      "mechanism": {
+        "zh": "百叶位置和布局会改变热气排出的路径，也会影响车身周围气流。",
+        "en": "Louvre position and layout can change where hot air exits and affect airflow around the bodywork."
+      },
+      "effect": {
+        "zh": "在适合的冷却需求下，气动表现可能更合适，但冷却能力是否变化不清楚。",
+        "en": "For a suitable cooling need, aerodynamic performance might be better matched, but any change in cooling capacity is unclear."
+      },
+      "conditions": {
+        "zh": "当所需冷却水平不同时，合适的百叶布局可能有帮助。",
+        "en": "A suitable louvre layout might help when the required level of cooling differs."
+      },
+      "tradeoff": {
+        "zh": "若布局不适合当时的冷却需求，冷却或气动表现可能受影响；实际代价未知。",
+        "en": "If the layout does not suit the cooling need, cooling or aerodynamic performance could suffer; any cost is unknown."
+      },
+      "verification": {
+        "zh": "在相同条件下比较不同布局的气流、冷却表现和气动表现，可检验这一推断。",
+        "en": "Comparing airflow, cooling behavior, and aerodynamic performance for each layout under the same conditions could test this inference."
+      }
+    }
+  },
+  {
+    "key": "4aa32d24d4e4719a326f82cbc68e76998034f799432e797eceeb928cf9122d16",
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-5",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:43.286Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-5",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "底板边缘形状调整，目的是配合新车身气流改善局部气动载荷。",
+        "en": "The floor edge was reshaped to work with the new bodywork flow and improve local aerodynamic load."
+      },
+      "mechanism": {
+        "zh": "边缘形状会影响气流如何经过底板，调整后可能让目标区域的气流更合适。",
+        "en": "The edge shape affects how air passes along the floor, and the revision could better direct flow in the intended area."
+      },
+      "effect": {
+        "zh": "若气流配合得当，局部气动载荷可能改善，但具体驾驶变化不明确。",
+        "en": "If the airflow works as intended, local aerodynamic load may improve, but the driving effect is unclear."
+      },
+      "conditions": {
+        "zh": "当新车身带来的气流与底板边缘相互配合时，调整可能有帮助。",
+        "en": "The revision might help when the new bodywork flow and floor edge work well together."
+      },
+      "tradeoff": {
+        "zh": "若两处气流配合不佳，局部气动效果可能不理想；实际影响未知。",
+        "en": "If the two airflow patterns do not work well together, the local aerodynamic effect could be less effective; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的局部气流与气动载荷数据，才能检验这一推断。",
+        "en": "Comparable airflow and aerodynamic-load data before and after the revision would test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-5",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "底板边缘形状调整，目的是配合新车身气流改善局部气动载荷。",
+        "en": "The floor edge was reshaped to work with the new bodywork flow and improve local aerodynamic load."
+      },
+      "mechanism": {
+        "zh": "边缘形状会影响气流如何经过底板，调整后可能让目标区域的气流更合适。",
+        "en": "The edge shape affects how air passes along the floor, and the revision could better direct flow in the intended area."
+      },
+      "effect": {
+        "zh": "若气流配合得当，局部气动载荷可能改善，但具体驾驶变化不明确。",
+        "en": "If the airflow works as intended, local aerodynamic load may improve, but the driving effect is unclear."
+      },
+      "conditions": {
+        "zh": "当新车身带来的气流与底板边缘相互配合时，调整可能有帮助。",
+        "en": "The revision might help when the new bodywork flow and floor edge work well together."
+      },
+      "tradeoff": {
+        "zh": "若两处气流配合不佳，局部气动效果可能不理想；实际影响未知。",
+        "en": "If the two airflow patterns do not work well together, the local aerodynamic effect could be less effective; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的局部气流与气动载荷数据，才能检验这一推断。",
+        "en": "Comparable airflow and aerodynamic-load data before and after the revision would test this inference."
+      }
+    }
+  },
+  {
+    "key": "8013bee2d6b60ccf0538863367942fdecd2542016cc6bf0e0903a2cebfc4b09e",
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-6",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:43.286Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-6",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "扩散器布局配合底板边缘调整，目的是利用改变后的气流提升气动表现。",
+        "en": "The diffuser layout was revised to work with the floor edge and make better use of the changed airflow."
+      },
+      "mechanism": {
+        "zh": "扩散器布局会影响车底后方气流如何离开；调整可能让它更适应底板边缘带来的气流变化。",
+        "en": "The diffuser layout affects how air leaves the rear underside, and the revision could help it suit the changed flow from the floor edge."
+      },
+      "effect": {
+        "zh": "若两处气流配合得当，气动表现可能改善；具体驾驶效果不明确。",
+        "en": "If the two airflow patterns work together, aerodynamic performance may improve; the specific driving effect is unclear."
+      },
+      "conditions": {
+        "zh": "底板边缘改变的气流适合新的扩散器布局时，调整可能有帮助。",
+        "en": "The revision might help when the flow changed by the floor edge suits the new diffuser layout."
+      },
+      "tradeoff": {
+        "zh": "若两处布局不匹配，气动收益可能有限；实际影响未知。",
+        "en": "If the two layouts do not match, the aerodynamic benefit could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的车底气流和气动载荷数据，可检验这一推断。",
+        "en": "Comparable underfloor airflow and aerodynamic-load data before and after the revision would test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-6",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "扩散器布局配合底板边缘调整，目的是利用改变后的气流提升气动表现。",
+        "en": "The diffuser layout was revised to work with the floor edge and make better use of the changed airflow."
+      },
+      "mechanism": {
+        "zh": "扩散器布局会影响车底后方气流如何离开；调整可能让它更适应底板边缘带来的气流变化。",
+        "en": "The diffuser layout affects how air leaves the rear underside, and the revision could help it suit the changed flow from the floor edge."
+      },
+      "effect": {
+        "zh": "若两处气流配合得当，气动表现可能改善；具体驾驶效果不明确。",
+        "en": "If the two airflow patterns work together, aerodynamic performance may improve; the specific driving effect is unclear."
+      },
+      "conditions": {
+        "zh": "底板边缘改变的气流适合新的扩散器布局时，调整可能有帮助。",
+        "en": "The revision might help when the flow changed by the floor edge suits the new diffuser layout."
+      },
+      "tradeoff": {
+        "zh": "若两处布局不匹配，气动收益可能有限；实际影响未知。",
+        "en": "If the two layouts do not match, the aerodynamic benefit could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的车底气流和气动载荷数据，可检验这一推断。",
+        "en": "Comparable underfloor airflow and aerodynamic-load data before and after the revision would test this inference."
+      }
+    }
+  },
+  {
+    "key": "6fa2501eb484cb3acd4c5b190b37281def052a1e3800ddffab25585e05d6def2",
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-7",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:43.286Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-7",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后悬挂整流罩调整以适应上游气流变化；未申报机械悬挂改动。",
+        "en": "The rear suspension fairings were revised to suit upstream flow changes; no mechanical suspension change is declared."
+      },
+      "mechanism": {
+        "zh": "整流罩会影响气流绕过后悬挂的方式，调整可能让气流更适应上游变化。",
+        "en": "Fairings affect how air passes around the rear suspension, and the revision could help the flow suit upstream changes."
+      },
+      "effect": {
+        "zh": "若气流配合改善，气动表现可能更好；悬挂机械特性没有申报变化。",
+        "en": "If the airflow match improves, aerodynamic performance may improve; no change to mechanical suspension behavior is declared."
+      },
+      "conditions": {
+        "zh": "上游气流确有变化且整流罩能与之配合时，调整可能有帮助。",
+        "en": "The revision might help if upstream flow has changed and the fairings work well with it."
+      },
+      "tradeoff": {
+        "zh": "若整流罩与上游气流不匹配，气动效果可能有限；实际影响未知。",
+        "en": "If the fairings do not match the upstream flow, the aerodynamic effect could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的后悬挂周围气流和气动数据，可检验这一推断。",
+        "en": "Comparable airflow around the rear suspension and aerodynamic data before and after the revision would test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-7",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后悬挂整流罩调整以适应上游气流变化；未申报机械悬挂改动。",
+        "en": "The rear suspension fairings were revised to suit upstream flow changes; no mechanical suspension change is declared."
+      },
+      "mechanism": {
+        "zh": "整流罩会影响气流绕过后悬挂的方式，调整可能让气流更适应上游变化。",
+        "en": "Fairings affect how air passes around the rear suspension, and the revision could help the flow suit upstream changes."
+      },
+      "effect": {
+        "zh": "若气流配合改善，气动表现可能更好；悬挂机械特性没有申报变化。",
+        "en": "If the airflow match improves, aerodynamic performance may improve; no change to mechanical suspension behavior is declared."
+      },
+      "conditions": {
+        "zh": "上游气流确有变化且整流罩能与之配合时，调整可能有帮助。",
+        "en": "The revision might help if upstream flow has changed and the fairings work well with it."
+      },
+      "tradeoff": {
+        "zh": "若整流罩与上游气流不匹配，气动效果可能有限；实际影响未知。",
+        "en": "If the fairings do not match the upstream flow, the aerodynamic effect could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的后悬挂周围气流和气动数据，可检验这一推断。",
+        "en": "Comparable airflow around the rear suspension and aerodynamic data before and after the revision would test this inference."
+      }
+    }
+  },
+  {
+    "key": "801410b4a15de44e9f632bee7accaad991b7553d0ee5c9f1723eab7b1b077abe",
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-8",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:43.286Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-8",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "中等规格尾翼增加一种直线模式翼片位置，车队称其可减小更多阻力；未提供装车或圈速证据。",
+        "en": "An alternative straight-line flap position for the medium rear wing is declared to reduce drag further; no fitment or lap-time evidence is provided."
+      },
+      "mechanism": {
+        "zh": "直线模式下改变翼片位置，可能减少尾翼对气流的阻挡，从而降低阻力。",
+        "en": "Changing the flap position in straight-line mode could make the wing obstruct the airflow less and reduce drag."
+      },
+      "effect": {
+        "zh": "若实际采用且效果如申报，直线上可能更容易保持速度，但圈速影响不明确。",
+        "en": "If fitted and effective as declared, the car may face less drag on straights, but the lap-time effect is unclear."
+      },
+      "conditions": {
+        "zh": "只有在实际采用该位置并能形成申报的阻力变化时，才可能有帮助。",
+        "en": "It might help only if the position is actually used and produces the declared drag change."
+      },
+      "tradeoff": {
+        "zh": "若该位置影响其他行驶状态的尾翼表现，可能需要取舍；是否如此未知。",
+        "en": "If this position affects wing performance in other driving modes, a tradeoff could arise; whether it does is unknown."
+      },
+      "verification": {
+        "zh": "对比相同条件下不同翼片位置的阻力数据及实际使用记录，可检验申报。",
+        "en": "Comparable drag data for the two flap positions, together with fitment records, would test the declaration."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-mclaren-8",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "中等规格尾翼增加一种直线模式翼片位置，车队称其可减小更多阻力；未提供装车或圈速证据。",
+        "en": "An alternative straight-line flap position for the medium rear wing is declared to reduce drag further; no fitment or lap-time evidence is provided."
+      },
+      "mechanism": {
+        "zh": "直线模式下改变翼片位置，可能减少尾翼对气流的阻挡，从而降低阻力。",
+        "en": "Changing the flap position in straight-line mode could make the wing obstruct the airflow less and reduce drag."
+      },
+      "effect": {
+        "zh": "若实际采用且效果如申报，直线上可能更容易保持速度，但圈速影响不明确。",
+        "en": "If fitted and effective as declared, the car may face less drag on straights, but the lap-time effect is unclear."
+      },
+      "conditions": {
+        "zh": "只有在实际采用该位置并能形成申报的阻力变化时，才可能有帮助。",
+        "en": "It might help only if the position is actually used and produces the declared drag change."
+      },
+      "tradeoff": {
+        "zh": "若该位置影响其他行驶状态的尾翼表现，可能需要取舍；是否如此未知。",
+        "en": "If this position affects wing performance in other driving modes, a tradeoff could arise; whether it does is unknown."
+      },
+      "verification": {
+        "zh": "对比相同条件下不同翼片位置的阻力数据及实际使用记录，可检验申报。",
+        "en": "Comparable drag data for the two flap positions, together with fitment records, would test the declaration."
+      }
+    }
+  },
+  {
+    "key": "3584759d4b8d0be337e24f985b095f0861ee2bdca49a8011018870fb86f3b9fb",
+    "entryId": "fia-2026-r15-8bedfe4865-red-bull-1",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:54.621Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "底板和扩散器形状经过调整，目标是在气流稳定时增加局部载荷。",
+        "en": "The floor and diffuser were reshaped to seek more local load while keeping airflow stable."
+      },
+      "mechanism": {
+        "zh": "形状变化可能引导车底空气流动，改变车身获得向下压力的方式。",
+        "en": "The reshaped surfaces could guide air beneath the car and change how it creates downward force."
+      },
+      "effect": {
+        "zh": "若气流保持稳定，局部抓地可能增加，但实际效果尚不明确。",
+        "en": "If airflow stays stable, local grip may increase, though the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "当底板下方气流稳定时，这种变化可能有帮助。",
+        "en": "It might help when airflow beneath the floor remains stable."
+      },
+      "tradeoff": {
+        "zh": "若气流容易受扰，载荷可能不稳定；是否如此尚不清楚。",
+        "en": "If the airflow is easily disturbed, load could become less steady; whether it does is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的气流稳定性和局部载荷证据，可检验这一推断。",
+        "en": "Comparable evidence on airflow stability and local load before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "底板和扩散器形状经过调整，目标是在气流稳定时增加局部载荷。",
+        "en": "The floor and diffuser were reshaped to seek more local load while keeping airflow stable."
+      },
+      "mechanism": {
+        "zh": "形状变化可能引导车底空气流动，改变车身获得向下压力的方式。",
+        "en": "The reshaped surfaces could guide air beneath the car and change how it creates downward force."
+      },
+      "effect": {
+        "zh": "若气流保持稳定，局部抓地可能增加，但实际效果尚不明确。",
+        "en": "If airflow stays stable, local grip may increase, though the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "当底板下方气流稳定时，这种变化可能有帮助。",
+        "en": "It might help when airflow beneath the floor remains stable."
+      },
+      "tradeoff": {
+        "zh": "若气流容易受扰，载荷可能不稳定；是否如此尚不清楚。",
+        "en": "If the airflow is easily disturbed, load could become less steady; whether it does is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的气流稳定性和局部载荷证据，可检验这一推断。",
+        "en": "Comparable evidence on airflow stability and local load before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "7d16faa2a5f8706c34af3b9edffa3d7553ff0b34660fe26258eab23f067fc301",
+    "entryId": "fia-2026-r15-8bedfe4865-red-bull-2",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:54.621Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "侧箱与底板的接合线经过调整，以配合新底板并支持局部载荷增加。",
+        "en": "The sidepod-to-floor join was revised to match the new floor and support more local load."
+      },
+      "mechanism": {
+        "zh": "接合处形状可能帮助周围空气更顺畅地流向底板区域。",
+        "en": "The revised join could help air flow more smoothly toward the floor area."
+      },
+      "effect": {
+        "zh": "若接合处气流更合适，局部抓地可能增加，但效果未证实。",
+        "en": "If airflow around the join is better suited, local grip may increase, but this is unconfirmed."
+      },
+      "conditions": {
+        "zh": "当接合处的气流影响底板工作时，这种配合可能有帮助。",
+        "en": "It might help when airflow around the join affects how the floor works."
+      },
+      "tradeoff": {
+        "zh": "若新旧部件衔接不理想，气流可能受扰；实际影响未知。",
+        "en": "If the parts do not work well together, airflow could be disturbed; the actual effect is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的接合处气流与局部载荷证据，可检验这一推断。",
+        "en": "Comparable evidence on airflow at the join and local load before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "侧箱与底板的接合线经过调整，以配合新底板并支持局部载荷增加。",
+        "en": "The sidepod-to-floor join was revised to match the new floor and support more local load."
+      },
+      "mechanism": {
+        "zh": "接合处形状可能帮助周围空气更顺畅地流向底板区域。",
+        "en": "The revised join could help air flow more smoothly toward the floor area."
+      },
+      "effect": {
+        "zh": "若接合处气流更合适，局部抓地可能增加，但效果未证实。",
+        "en": "If airflow around the join is better suited, local grip may increase, but this is unconfirmed."
+      },
+      "conditions": {
+        "zh": "当接合处的气流影响底板工作时，这种配合可能有帮助。",
+        "en": "It might help when airflow around the join affects how the floor works."
+      },
+      "tradeoff": {
+        "zh": "若新旧部件衔接不理想，气流可能受扰；实际影响未知。",
+        "en": "If the parts do not work well together, airflow could be disturbed; the actual effect is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的接合处气流与局部载荷证据，可检验这一推断。",
+        "en": "Comparable evidence on airflow at the join and local load before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "77ba797a2ced3af09b5ae9b5d675bb39457e6f922623c1e6fb7fa58949489431",
+    "entryId": "fia-2026-r15-8bedfe4865-red-bull-3",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:54.621Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "散热百叶经过调整，以适配新侧箱并维持原有冷却范围。",
+        "en": "The cooling louvres were revised to suit the new sidepod while retaining the previous cooling range."
+      },
+      "mechanism": {
+        "zh": "百叶形状的调整可能改变散热开口周围气流，但不代表冷却增强。",
+        "en": "Changing the louvres could alter airflow around the cooling openings, but does not imply more cooling."
+      },
+      "effect": {
+        "zh": "在原有冷却需求下，冷却能力可能维持在此前范围；更高冷却能力未获宣称。",
+        "en": "For the previous cooling needs, cooling may remain within its former range; greater capacity is not claimed."
+      },
+      "conditions": {
+        "zh": "当新侧箱需要与百叶外形衔接时，这项调整可能有帮助。",
+        "en": "It might help where the louvres need to fit the new sidepod shape."
+      },
+      "tradeoff": {
+        "zh": "若调整改变开口气流，实际冷却表现可能不同；是否变化尚不明确。",
+        "en": "If the change alters airflow at the openings, cooling performance could differ; whether it does is unclear."
+      },
+      "verification": {
+        "zh": "比较改动前后的冷却表现与开口气流证据，可检验是否维持原有范围。",
+        "en": "Comparable evidence on cooling performance and airflow at the openings before and after the change could test whether the previous range is retained."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "散热百叶经过调整，以适配新侧箱并维持原有冷却范围。",
+        "en": "The cooling louvres were revised to suit the new sidepod while retaining the previous cooling range."
+      },
+      "mechanism": {
+        "zh": "百叶形状的调整可能改变散热开口周围气流，但不代表冷却增强。",
+        "en": "Changing the louvres could alter airflow around the cooling openings, but does not imply more cooling."
+      },
+      "effect": {
+        "zh": "在原有冷却需求下，冷却能力可能维持在此前范围；更高冷却能力未获宣称。",
+        "en": "For the previous cooling needs, cooling may remain within its former range; greater capacity is not claimed."
+      },
+      "conditions": {
+        "zh": "当新侧箱需要与百叶外形衔接时，这项调整可能有帮助。",
+        "en": "It might help where the louvres need to fit the new sidepod shape."
+      },
+      "tradeoff": {
+        "zh": "若调整改变开口气流，实际冷却表现可能不同；是否变化尚不明确。",
+        "en": "If the change alters airflow at the openings, cooling performance could differ; whether it does is unclear."
+      },
+      "verification": {
+        "zh": "比较改动前后的冷却表现与开口气流证据，可检验是否维持原有范围。",
+        "en": "Comparable evidence on cooling performance and airflow at the openings before and after the change could test whether the previous range is retained."
+      }
+    }
+  },
+  {
+    "key": "6d65161663065d4559f71b9c9398e05748eb3575dedfa9d092b22dc9ae95372c",
+    "entryId": "fia-2026-r15-8bedfe4865-red-bull-4",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:07:54.621Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-4",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后视镜组件外形经过调整，目标是整理后方气流并辅助增加载荷。",
+        "en": "The mirror assembly was reshaped to condition downstream airflow and support more load."
+      },
+      "mechanism": {
+        "zh": "外形变化可能引导后视镜附近的空气，使其更适合后方车身区域。",
+        "en": "The changed shape could guide air near the mirrors to better suit the bodywork farther back."
+      },
+      "effect": {
+        "zh": "若后方气流更合适，载荷可能增加；实际效果尚不明确。",
+        "en": "If downstream airflow is better suited, load may increase; the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "当后视镜附近的气流影响后方车身时，这种调整可能有帮助。",
+        "en": "It might help when airflow near the mirrors affects the bodywork farther downstream."
+      },
+      "tradeoff": {
+        "zh": "若新外形扰乱周围气流，效果可能受限；是否如此未知。",
+        "en": "If the new shape disrupts nearby airflow, its effect could be limited; whether it does is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的后方气流与载荷证据，可检验这一推断。",
+        "en": "Comparable evidence on downstream airflow and load before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-4",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后视镜组件外形经过调整，目标是整理后方气流并辅助增加载荷。",
+        "en": "The mirror assembly was reshaped to condition downstream airflow and support more load."
+      },
+      "mechanism": {
+        "zh": "外形变化可能引导后视镜附近的空气，使其更适合后方车身区域。",
+        "en": "The changed shape could guide air near the mirrors to better suit the bodywork farther back."
+      },
+      "effect": {
+        "zh": "若后方气流更合适，载荷可能增加；实际效果尚不明确。",
+        "en": "If downstream airflow is better suited, load may increase; the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "当后视镜附近的气流影响后方车身时，这种调整可能有帮助。",
+        "en": "It might help when airflow near the mirrors affects the bodywork farther downstream."
+      },
+      "tradeoff": {
+        "zh": "若新外形扰乱周围气流，效果可能受限；是否如此未知。",
+        "en": "If the new shape disrupts nearby airflow, its effect could be limited; whether it does is unknown."
+      },
+      "verification": {
+        "zh": "比较改动前后的后方气流与载荷证据，可检验这一推断。",
+        "en": "Comparable evidence on downstream airflow and load before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "a57ffdf41cf14ddfd9a7b54f0b16d7c56fdc756b1b5737cc0821dd5b157c9379",
+    "entryId": "fia-2026-r15-8bedfe4865-red-bull-5",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:05.709Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-5",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "保护架整流罩上的导流片略有调整，目的是让后方气流更稳定并帮助产生气动载荷。",
+        "en": "A small vane change aims to steady airflow behind the halo fairing and support aerodynamic load."
+      },
+      "mechanism": {
+        "zh": "导流片改变气流的方向和分布，可能让后方部件收到更平顺的气流。",
+        "en": "The vane redirects and spreads airflow, which may give downstream parts a smoother flow."
+      },
+      "effect": {
+        "zh": "后方气动表现可能更稳定，但实际效果尚不明确。",
+        "en": "Downstream aerodynamic behavior may be steadier, though the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "若原有气流扰乱了后方部件，这种调整可能有帮助。",
+        "en": "It might help if disturbed airflow was affecting downstream parts."
+      },
+      "tradeoff": {
+        "zh": "若新导流片扰乱其他区域的气流，效果可能受限；是否如此尚不清楚。",
+        "en": "If the revised vane disrupts flow elsewhere, its benefit could be limited; whether that happens is unknown."
+      },
+      "verification": {
+        "zh": "对比调整前后的气流观察和载荷测量，可检验这项推断。",
+        "en": "Comparable airflow observations and load measurements before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-red-bull-5",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "保护架整流罩上的导流片略有调整，目的是让后方气流更稳定并帮助产生气动载荷。",
+        "en": "A small vane change aims to steady airflow behind the halo fairing and support aerodynamic load."
+      },
+      "mechanism": {
+        "zh": "导流片改变气流的方向和分布，可能让后方部件收到更平顺的气流。",
+        "en": "The vane redirects and spreads airflow, which may give downstream parts a smoother flow."
+      },
+      "effect": {
+        "zh": "后方气动表现可能更稳定，但实际效果尚不明确。",
+        "en": "Downstream aerodynamic behavior may be steadier, though the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "若原有气流扰乱了后方部件，这种调整可能有帮助。",
+        "en": "It might help if disturbed airflow was affecting downstream parts."
+      },
+      "tradeoff": {
+        "zh": "若新导流片扰乱其他区域的气流，效果可能受限；是否如此尚不清楚。",
+        "en": "If the revised vane disrupts flow elsewhere, its benefit could be limited; whether that happens is unknown."
+      },
+      "verification": {
+        "zh": "对比调整前后的气流观察和载荷测量，可检验这项推断。",
+        "en": "Comparable airflow observations and load measurements before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "80ade11fc7d00ca5697be83efb78626c31095f5bc80d03adc1fa5837e19f6d08",
+    "entryId": "fia-2026-r15-8bedfe4865-williams-1",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:05.709Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "底板前部、主体和边角均有更新，目的是改善底板局部及主要表面的气动表现。",
+        "en": "Changes to the floor front, body and corners aim to improve local and main underfloor aerodynamics."
+      },
+      "mechanism": {
+        "zh": "这些形状会改变车底气流的进入、流动和分布，从而影响底板产生的气动作用。",
+        "en": "These shapes alter how air enters, moves through and spreads under the car, affecting the floor's aerodynamic action."
+      },
+      "effect": {
+        "zh": "底板气动表现可能改善，但变化幅度和实际效果尚不明确。",
+        "en": "Underfloor aerodynamic performance may improve, but the size and actual effect are unclear."
+      },
+      "conditions": {
+        "zh": "若新形状能让车底气流更合适地流动，这项改动可能有帮助。",
+        "en": "It might help if the new shapes guide underfloor airflow more suitably."
+      },
+      "tradeoff": {
+        "zh": "若不同区域的气流配合变差，收益可能受限；是否会发生尚不明确。",
+        "en": "If airflow between areas works together less well, gains could be limited; whether this occurs is unknown."
+      },
+      "verification": {
+        "zh": "用可比的底板气流观察和气动载荷测量，可检验这一推断。",
+        "en": "Comparable observations of floor airflow and aerodynamic load measurements could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "底板前部、主体和边角均有更新，目的是改善底板局部及主要表面的气动表现。",
+        "en": "Changes to the floor front, body and corners aim to improve local and main underfloor aerodynamics."
+      },
+      "mechanism": {
+        "zh": "这些形状会改变车底气流的进入、流动和分布，从而影响底板产生的气动作用。",
+        "en": "These shapes alter how air enters, moves through and spreads under the car, affecting the floor's aerodynamic action."
+      },
+      "effect": {
+        "zh": "底板气动表现可能改善，但变化幅度和实际效果尚不明确。",
+        "en": "Underfloor aerodynamic performance may improve, but the size and actual effect are unclear."
+      },
+      "conditions": {
+        "zh": "若新形状能让车底气流更合适地流动，这项改动可能有帮助。",
+        "en": "It might help if the new shapes guide underfloor airflow more suitably."
+      },
+      "tradeoff": {
+        "zh": "若不同区域的气流配合变差，收益可能受限；是否会发生尚不明确。",
+        "en": "If airflow between areas works together less well, gains could be limited; whether this occurs is unknown."
+      },
+      "verification": {
+        "zh": "用可比的底板气流观察和气动载荷测量，可检验这一推断。",
+        "en": "Comparable observations of floor airflow and aerodynamic load measurements could test this inference."
+      }
+    }
+  },
+  {
+    "key": "aedfc010531fe402296722cffd3269c19ea079078026832fd535e4ae59998bf3",
+    "entryId": "fia-2026-r15-8bedfe4865-williams-2",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:05.709Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "车尾表面为配合新底板而调整，目标是改善后部碰撞结构附近的局部气动表现。",
+        "en": "Tail surfaces were adjusted for the new floor, targeting local aerodynamics near the rear impact structure."
+      },
+      "mechanism": {
+        "zh": "调整表面会改变该处周围气流，可能让车尾与新底板更好配合。",
+        "en": "The revised surfaces change nearby airflow and may help the tail work with the new floor."
+      },
+      "effect": {
+        "zh": "该区域的气动表现可能改善，但实际效果尚不明确。",
+        "en": "Aerodynamic performance in that area may improve, though the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "若新底板改变了后部气流，这种配合调整可能有帮助。",
+        "en": "It might help if the new floor changes airflow near the rear."
+      },
+      "tradeoff": {
+        "zh": "若车尾与底板的气流配合变差，收益可能受限；是否如此尚不清楚。",
+        "en": "If airflow between the tail and floor works together less well, gains could be limited; whether this happens is unknown."
+      },
+      "verification": {
+        "zh": "对比调整前后的后部气流观察和气动载荷测量，可检验这项推断。",
+        "en": "Comparable rear airflow observations and aerodynamic load measurements before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "车尾表面为配合新底板而调整，目标是改善后部碰撞结构附近的局部气动表现。",
+        "en": "Tail surfaces were adjusted for the new floor, targeting local aerodynamics near the rear impact structure."
+      },
+      "mechanism": {
+        "zh": "调整表面会改变该处周围气流，可能让车尾与新底板更好配合。",
+        "en": "The revised surfaces change nearby airflow and may help the tail work with the new floor."
+      },
+      "effect": {
+        "zh": "该区域的气动表现可能改善，但实际效果尚不明确。",
+        "en": "Aerodynamic performance in that area may improve, though the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "若新底板改变了后部气流，这种配合调整可能有帮助。",
+        "en": "It might help if the new floor changes airflow near the rear."
+      },
+      "tradeoff": {
+        "zh": "若车尾与底板的气流配合变差，收益可能受限；是否如此尚不清楚。",
+        "en": "If airflow between the tail and floor works together less well, gains could be limited; whether this happens is unknown."
+      },
+      "verification": {
+        "zh": "对比调整前后的后部气流观察和气动载荷测量，可检验这项推断。",
+        "en": "Comparable rear airflow observations and aerodynamic load measurements before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "1f4d5c1a30f55cfc8f67d551e36c6c451791cd2b2bff2337e062d692683cf707",
+    "entryId": "fia-2026-r15-8bedfe4865-williams-3",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:05.709Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前制动风道导流装置和轮部表面经过修整，目的是改善与前翼及后方部件的气流配合，并非宣称增加制动冷却。",
+        "en": "Front brake-duct devices and wheel surfaces were reshaped to improve airflow with the front wing and downstream parts, not to claim more brake cooling."
+      },
+      "mechanism": {
+        "zh": "这些表面会改变轮部附近气流的方向和分布，可能影响前翼及后方部件收到的气流。",
+        "en": "These surfaces redirect and spread air near the wheel, which may affect airflow reaching the front wing and downstream parts."
+      },
+      "effect": {
+        "zh": "前后气流配合可能改善，但没有依据认为制动冷却会增加。",
+        "en": "Airflow interaction may improve, but there is no basis to infer increased brake cooling."
+      },
+      "conditions": {
+        "zh": "若轮部附近的气流影响了前翼或后方部件，这种调整可能有帮助。",
+        "en": "It might help if airflow near the wheel was affecting the front wing or downstream parts."
+      },
+      "tradeoff": {
+        "zh": "若改形让其他位置的气流变差，效果可能受限；是否如此尚不明确。",
+        "en": "If the reshaping worsens airflow elsewhere, the benefit could be limited; whether this occurs is unknown."
+      },
+      "verification": {
+        "zh": "对比调整前后的轮部气流观察及前后部气动测量，可检验这一推断；制动冷却需另行测量。",
+        "en": "Comparable airflow observations and aerodynamic measurements before and after the change could test this inference; brake cooling would need separate measurement."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前制动风道导流装置和轮部表面经过修整，目的是改善与前翼及后方部件的气流配合，并非宣称增加制动冷却。",
+        "en": "Front brake-duct devices and wheel surfaces were reshaped to improve airflow with the front wing and downstream parts, not to claim more brake cooling."
+      },
+      "mechanism": {
+        "zh": "这些表面会改变轮部附近气流的方向和分布，可能影响前翼及后方部件收到的气流。",
+        "en": "These surfaces redirect and spread air near the wheel, which may affect airflow reaching the front wing and downstream parts."
+      },
+      "effect": {
+        "zh": "前后气流配合可能改善，但没有依据认为制动冷却会增加。",
+        "en": "Airflow interaction may improve, but there is no basis to infer increased brake cooling."
+      },
+      "conditions": {
+        "zh": "若轮部附近的气流影响了前翼或后方部件，这种调整可能有帮助。",
+        "en": "It might help if airflow near the wheel was affecting the front wing or downstream parts."
+      },
+      "tradeoff": {
+        "zh": "若改形让其他位置的气流变差，效果可能受限；是否如此尚不明确。",
+        "en": "If the reshaping worsens airflow elsewhere, the benefit could be limited; whether this occurs is unknown."
+      },
+      "verification": {
+        "zh": "对比调整前后的轮部气流观察及前后部气动测量，可检验这一推断；制动冷却需另行测量。",
+        "en": "Comparable airflow observations and aerodynamic measurements before and after the change could test this inference; brake cooling would need separate measurement."
+      }
+    }
+  },
+  {
+    "key": "e6b36e313d11cd956857f7d644093619baeb91ad6936c3311ac2f57aa2630a71",
+    "entryId": "fia-2026-r15-8bedfe4865-williams-4",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:16.313Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-4",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后悬挂外罩朝向经过调整，以配合变化的来流并改善后轮附近的气动表现。",
+        "en": "The rear suspension cladding is reoriented to suit changed airflow and improve aerodynamics near the rear wheels."
+      },
+      "mechanism": {
+        "zh": "外罩表面朝向会影响气流如何绕过悬挂并流向后轮区域。",
+        "en": "The surface orientation can change how air passes around the suspension and reaches the rear-wheel area."
+      },
+      "effect": {
+        "zh": "若气流配合得更好，后轮附近的气动表现可能改善。",
+        "en": "If the airflow is better matched, aerodynamics near the rear wheels may improve."
+      },
+      "conditions": {
+        "zh": "当新的来流与外罩朝向相配时，这项调整可能有帮助。",
+        "en": "It could help when the changed incoming airflow suits the cladding orientation."
+      },
+      "tradeoff": {
+        "zh": "实际影响尚不明确，若气流配合变差，局部气动表现也可能受损。",
+        "en": "The actual effect is unknown; a poorer airflow match could hurt local aerodynamics."
+      },
+      "verification": {
+        "zh": "可比较调整前后的气流测量与后轮区域气动表现，确认推断是否成立。",
+        "en": "Comparable airflow measurements and rear-corner aerodynamic data before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-4",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后悬挂外罩朝向经过调整，以配合变化的来流并改善后轮附近的气动表现。",
+        "en": "The rear suspension cladding is reoriented to suit changed airflow and improve aerodynamics near the rear wheels."
+      },
+      "mechanism": {
+        "zh": "外罩表面朝向会影响气流如何绕过悬挂并流向后轮区域。",
+        "en": "The surface orientation can change how air passes around the suspension and reaches the rear-wheel area."
+      },
+      "effect": {
+        "zh": "若气流配合得更好，后轮附近的气动表现可能改善。",
+        "en": "If the airflow is better matched, aerodynamics near the rear wheels may improve."
+      },
+      "conditions": {
+        "zh": "当新的来流与外罩朝向相配时，这项调整可能有帮助。",
+        "en": "It could help when the changed incoming airflow suits the cladding orientation."
+      },
+      "tradeoff": {
+        "zh": "实际影响尚不明确，若气流配合变差，局部气动表现也可能受损。",
+        "en": "The actual effect is unknown; a poorer airflow match could hurt local aerodynamics."
+      },
+      "verification": {
+        "zh": "可比较调整前后的气流测量与后轮区域气动表现，确认推断是否成立。",
+        "en": "Comparable airflow measurements and rear-corner aerodynamic data before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "c1e6bedc33c35ce262ec902f7b5cf379c92340d63e590828ec6447155f3d6b44",
+    "entryId": "fia-2026-r15-8bedfe4865-williams-5",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:16.314Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-5",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后制动风道附属导流件采用新前缘，以适应变化的后轮区域气流。",
+        "en": "New leading edges on the rear brake-duct devices are intended to suit changed airflow around the rear wheels."
+      },
+      "mechanism": {
+        "zh": "前缘形状会影响气流如何分开并绕过这些导流件，从而调整局部气流。",
+        "en": "The front-edge shape can affect how air splits and passes around these devices, retuning local airflow."
+      },
+      "effect": {
+        "zh": "若形状与来流更匹配，局部气动表现可能改善；未说明冷却会增强。",
+        "en": "If the shape better matches the incoming flow, local aerodynamics may improve; no cooling increase is stated."
+      },
+      "conditions": {
+        "zh": "当其他改动确实改变后轮区域来流时，这项调整可能有帮助。",
+        "en": "It could help if other changes alter the incoming airflow around the rear wheels."
+      },
+      "tradeoff": {
+        "zh": "效果和可能的代价尚不明确，形状变化也可能使局部气流变差。",
+        "en": "The effect and any cost are unknown; the reshaping could also worsen local airflow."
+      },
+      "verification": {
+        "zh": "可比较调整前后的局部气流和气动数据，并单独检查制动冷却是否变化。",
+        "en": "Comparable local airflow and aerodynamic data before and after the change, plus a separate check of brake cooling, could test the inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-williams-5",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后制动风道附属导流件采用新前缘，以适应变化的后轮区域气流。",
+        "en": "New leading edges on the rear brake-duct devices are intended to suit changed airflow around the rear wheels."
+      },
+      "mechanism": {
+        "zh": "前缘形状会影响气流如何分开并绕过这些导流件，从而调整局部气流。",
+        "en": "The front-edge shape can affect how air splits and passes around these devices, retuning local airflow."
+      },
+      "effect": {
+        "zh": "若形状与来流更匹配，局部气动表现可能改善；未说明冷却会增强。",
+        "en": "If the shape better matches the incoming flow, local aerodynamics may improve; no cooling increase is stated."
+      },
+      "conditions": {
+        "zh": "当其他改动确实改变后轮区域来流时，这项调整可能有帮助。",
+        "en": "It could help if other changes alter the incoming airflow around the rear wheels."
+      },
+      "tradeoff": {
+        "zh": "效果和可能的代价尚不明确，形状变化也可能使局部气流变差。",
+        "en": "The effect and any cost are unknown; the reshaping could also worsen local airflow."
+      },
+      "verification": {
+        "zh": "可比较调整前后的局部气流和气动数据，并单独检查制动冷却是否变化。",
+        "en": "Comparable local airflow and aerodynamic data before and after the change, plus a separate check of brake cooling, could test the inference."
+      }
+    }
+  },
+  {
+    "key": "98c4f55a0b12996d68a599017f6222dd95182ca705771e495cb44b8c392f1073",
+    "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-1",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:16.314Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "新前翼总成旨在让气流更整齐地流向后方部件。",
+        "en": "The new front-wing assembly aims to send tidier airflow toward parts farther back."
+      },
+      "mechanism": {
+        "zh": "前翼会引导车头周围的气流，可能改变气流到达后方部件的方式。",
+        "en": "The front wing guides air around the nose and could change how it reaches downstream parts."
+      },
+      "effect": {
+        "zh": "若后方气流更整齐，相关部件的表现可能改善。",
+        "en": "If airflow farther back is tidier, those components might work better."
+      },
+      "conditions": {
+        "zh": "当新前翼能在相关行驶状态下保持较合适的气流时，这项调整可能有帮助。",
+        "en": "It could help if the new wing maintains suitable airflow in the relevant driving conditions."
+      },
+      "tradeoff": {
+        "zh": "整体效果尚不明确，气流调整也可能让部分后方区域的表现变差。",
+        "en": "The overall effect is unknown; redirecting airflow could worsen performance in some downstream areas."
+      },
+      "verification": {
+        "zh": "可比较调整前后的气流分布和后方部件表现，以检验这一推断。",
+        "en": "Comparable airflow maps and downstream-component performance before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "新前翼总成旨在让气流更整齐地流向后方部件。",
+        "en": "The new front-wing assembly aims to send tidier airflow toward parts farther back."
+      },
+      "mechanism": {
+        "zh": "前翼会引导车头周围的气流，可能改变气流到达后方部件的方式。",
+        "en": "The front wing guides air around the nose and could change how it reaches downstream parts."
+      },
+      "effect": {
+        "zh": "若后方气流更整齐，相关部件的表现可能改善。",
+        "en": "If airflow farther back is tidier, those components might work better."
+      },
+      "conditions": {
+        "zh": "当新前翼能在相关行驶状态下保持较合适的气流时，这项调整可能有帮助。",
+        "en": "It could help if the new wing maintains suitable airflow in the relevant driving conditions."
+      },
+      "tradeoff": {
+        "zh": "整体效果尚不明确，气流调整也可能让部分后方区域的表现变差。",
+        "en": "The overall effect is unknown; redirecting airflow could worsen performance in some downstream areas."
+      },
+      "verification": {
+        "zh": "可比较调整前后的气流分布和后方部件表现，以检验这一推断。",
+        "en": "Comparable airflow maps and downstream-component performance before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "9e66f9bb861e0d82a8d83da36d1c7a203fcb0d0311f2577d0d4c57ef8c21b7bc",
+    "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-2",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:16.314Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前制动风道与前唇经过更新，旨在与新前翼和前悬挂一起整理气流，帮助底板工作。",
+        "en": "The updated front brake duct and lip are intended to work with the new wing and front suspension to manage airflow for the floor."
+      },
+      "mechanism": {
+        "zh": "这些部件会影响气流如何绕过前轮附近并流向底板。",
+        "en": "These parts can affect how air passes around the front-wheel area and reaches the floor."
+      },
+      "effect": {
+        "zh": "若气流更适合底板，底板表现可能改善；未申报制动冷却提升。",
+        "en": "If the airflow better suits the floor, its performance may improve; no brake-cooling gain is stated."
+      },
+      "conditions": {
+        "zh": "当这些部件与新前翼及前悬挂形成合适的气流配合时，可能有帮助。",
+        "en": "They could help when they produce suitable airflow together with the new front wing and suspension."
+      },
+      "tradeoff": {
+        "zh": "实际影响尚不明确，气流调整也可能影响前轮附近其他区域。",
+        "en": "The actual effect is unknown, and the airflow change could affect other areas near the front wheels."
+      },
+      "verification": {
+        "zh": "可比较整套改动前后的气流分布、底板表现和制动冷却数据。",
+        "en": "Comparable airflow maps, floor-performance data, and brake-cooling data before and after the package could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前制动风道与前唇经过更新，旨在与新前翼和前悬挂一起整理气流，帮助底板工作。",
+        "en": "The updated front brake duct and lip are intended to work with the new wing and front suspension to manage airflow for the floor."
+      },
+      "mechanism": {
+        "zh": "这些部件会影响气流如何绕过前轮附近并流向底板。",
+        "en": "These parts can affect how air passes around the front-wheel area and reaches the floor."
+      },
+      "effect": {
+        "zh": "若气流更适合底板，底板表现可能改善；未申报制动冷却提升。",
+        "en": "If the airflow better suits the floor, its performance may improve; no brake-cooling gain is stated."
+      },
+      "conditions": {
+        "zh": "当这些部件与新前翼及前悬挂形成合适的气流配合时，可能有帮助。",
+        "en": "They could help when they produce suitable airflow together with the new front wing and suspension."
+      },
+      "tradeoff": {
+        "zh": "实际影响尚不明确，气流调整也可能影响前轮附近其他区域。",
+        "en": "The actual effect is unknown, and the airflow change could affect other areas near the front wheels."
+      },
+      "verification": {
+        "zh": "可比较整套改动前后的气流分布、底板表现和制动冷却数据。",
+        "en": "Comparable airflow maps, floor-performance data, and brake-cooling data before and after the package could test this inference."
+      }
+    }
+  },
+  {
+    "key": "1f83858e49293d91674c3658b9127e2c6ea8253f18e29093dc7dd4b15acee008",
+    "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-3",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:26.784Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前悬挂杆件外形调整，旨在与前翼和车轮区域一起引导气流，帮助底板工作。",
+        "en": "The front suspension leg shapes are revised to guide airflow with the front wing and wheel area, helping the floor."
+      },
+      "mechanism": {
+        "zh": "杆件外形会影响气流经过车头和车轮附近的方式，进而影响底板周围的气流。",
+        "en": "The leg shapes can change how air moves past the front and wheel area, affecting flow around the floor."
+      },
+      "effect": {
+        "zh": "如果气流配合得当，底板可能获得更合适的工作条件。",
+        "en": "If the airflow works well together, the floor might operate under more suitable conditions."
+      },
+      "conditions": {
+        "zh": "若前翼和车轮区域的气流能与杆件外形协调，这种调整可能有帮助。",
+        "en": "It could help if the airflow from the front wing and wheel area works well with the revised shapes."
+      },
+      "tradeoff": {
+        "zh": "若气流配合不佳，预期作用可能有限；实际影响尚不清楚。",
+        "en": "If the airflow does not work well together, the intended effect could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较新旧设计在相同条件下的气流与底板载荷数据，可检验这一推断。",
+        "en": "Comparing airflow and floor-load data for the old and new designs under the same conditions could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前悬挂杆件外形调整，旨在与前翼和车轮区域一起引导气流，帮助底板工作。",
+        "en": "The front suspension leg shapes are revised to guide airflow with the front wing and wheel area, helping the floor."
+      },
+      "mechanism": {
+        "zh": "杆件外形会影响气流经过车头和车轮附近的方式，进而影响底板周围的气流。",
+        "en": "The leg shapes can change how air moves past the front and wheel area, affecting flow around the floor."
+      },
+      "effect": {
+        "zh": "如果气流配合得当，底板可能获得更合适的工作条件。",
+        "en": "If the airflow works well together, the floor might operate under more suitable conditions."
+      },
+      "conditions": {
+        "zh": "若前翼和车轮区域的气流能与杆件外形协调，这种调整可能有帮助。",
+        "en": "It could help if the airflow from the front wing and wheel area works well with the revised shapes."
+      },
+      "tradeoff": {
+        "zh": "若气流配合不佳，预期作用可能有限；实际影响尚不清楚。",
+        "en": "If the airflow does not work well together, the intended effect could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较新旧设计在相同条件下的气流与底板载荷数据，可检验这一推断。",
+        "en": "Comparing airflow and floor-load data for the old and new designs under the same conditions could test this inference."
+      }
+    }
+  },
+  {
+    "key": "3ec448810f62aa4eed44714bb79344e1c4e105c0805a6c1b43047b157dfcdb98",
+    "entryId": "fia-2026-r15-8bedfe4865-audi-1-3",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:26.785Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-1-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "新前翼总成和鼻锥整流罩旨在改善流向车身其他部分的气流，并满足新套件的前后平衡需求。",
+        "en": "The new front wing and nose fairing aim to improve airflow to the rest of the car and meet the package’s balance needs."
+      },
+      "mechanism": {
+        "zh": "前翼和鼻锥会改变车头附近空气的走向，从而影响气流如何到达车身其他部分。",
+        "en": "The front wing and nose can redirect air near the front, changing how it reaches the rest of the car."
+      },
+      "effect": {
+        "zh": "若气流和套件需求相配，整车可能更容易达到所需的前后平衡。",
+        "en": "If the airflow suits the package, the car may better meet its intended front-to-rear balance."
+      },
+      "conditions": {
+        "zh": "当新套件需要不同的前后平衡时，这种气流调整可能有帮助。",
+        "en": "It could help when the new package needs a different front-to-rear balance."
+      },
+      "tradeoff": {
+        "zh": "若气流未能配合整车需求，预期作用可能有限；实际影响尚不清楚。",
+        "en": "If the airflow does not suit the whole car, the intended effect could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较新旧设计在相同条件下的气流分布和整车平衡数据，可检验这一推断。",
+        "en": "Comparing airflow patterns and car-balance data for the old and new designs under the same conditions could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-1-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "新前翼总成和鼻锥整流罩旨在改善流向车身其他部分的气流，并满足新套件的前后平衡需求。",
+        "en": "The new front wing and nose fairing aim to improve airflow to the rest of the car and meet the package’s balance needs."
+      },
+      "mechanism": {
+        "zh": "前翼和鼻锥会改变车头附近空气的走向，从而影响气流如何到达车身其他部分。",
+        "en": "The front wing and nose can redirect air near the front, changing how it reaches the rest of the car."
+      },
+      "effect": {
+        "zh": "若气流和套件需求相配，整车可能更容易达到所需的前后平衡。",
+        "en": "If the airflow suits the package, the car may better meet its intended front-to-rear balance."
+      },
+      "conditions": {
+        "zh": "当新套件需要不同的前后平衡时，这种气流调整可能有帮助。",
+        "en": "It could help when the new package needs a different front-to-rear balance."
+      },
+      "tradeoff": {
+        "zh": "若气流未能配合整车需求，预期作用可能有限；实际影响尚不清楚。",
+        "en": "If the airflow does not suit the whole car, the intended effect could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较新旧设计在相同条件下的气流分布和整车平衡数据，可检验这一推断。",
+        "en": "Comparing airflow patterns and car-balance data for the old and new designs under the same conditions could test this inference."
+      }
+    }
+  },
+  {
+    "key": "44f65bd12507926470a5a14dc932c6e2d159475a14098337d690be2fe6556668",
+    "entryId": "fia-2026-r15-8bedfe4865-audi-4",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:26.785Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-4",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前悬挂外罩更新，旨在配合新前翼和鼻锥的气动方案，不代表机械悬挂也有改动。",
+        "en": "The front suspension covers are updated to work with the new front wing and nose aerodynamics; no mechanical suspension change is declared."
+      },
+      "mechanism": {
+        "zh": "外罩会影响空气经过悬挂附近的方式，可能帮助车头各部件的气流相互配合。",
+        "en": "The covers can affect how air passes near the suspension and may help airflow around the front parts work together."
+      },
+      "effect": {
+        "zh": "若外罩与前翼和鼻锥相配，车头气流可能更符合这套气动方案。",
+        "en": "If the covers suit the wing and nose, airflow at the front might better match the aerodynamic package."
+      },
+      "conditions": {
+        "zh": "若新前翼和鼻锥需要不同的车头气流，外罩调整可能有帮助。",
+        "en": "The covers could help if the new wing and nose need different airflow around the front."
+      },
+      "tradeoff": {
+        "zh": "若外罩未能配合其他部件，预期作用可能有限；实际影响尚不清楚。",
+        "en": "If the covers do not work well with the other parts, the intended effect could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较新旧外罩与前翼组合的气流数据，可检验它们是否配合得更好。",
+        "en": "Comparing airflow data for the old and new cover-and-wing combinations could test whether they work together better."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-4",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前悬挂外罩更新，旨在配合新前翼和鼻锥的气动方案，不代表机械悬挂也有改动。",
+        "en": "The front suspension covers are updated to work with the new front wing and nose aerodynamics; no mechanical suspension change is declared."
+      },
+      "mechanism": {
+        "zh": "外罩会影响空气经过悬挂附近的方式，可能帮助车头各部件的气流相互配合。",
+        "en": "The covers can affect how air passes near the suspension and may help airflow around the front parts work together."
+      },
+      "effect": {
+        "zh": "若外罩与前翼和鼻锥相配，车头气流可能更符合这套气动方案。",
+        "en": "If the covers suit the wing and nose, airflow at the front might better match the aerodynamic package."
+      },
+      "conditions": {
+        "zh": "若新前翼和鼻锥需要不同的车头气流，外罩调整可能有帮助。",
+        "en": "The covers could help if the new wing and nose need different airflow around the front."
+      },
+      "tradeoff": {
+        "zh": "若外罩未能配合其他部件，预期作用可能有限；实际影响尚不清楚。",
+        "en": "If the covers do not work well with the other parts, the intended effect could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较新旧外罩与前翼组合的气流数据，可检验它们是否配合得更好。",
+        "en": "Comparing airflow data for the old and new cover-and-wing combinations could test whether they work together better."
+      }
+    }
+  },
+  {
+    "key": "0934e370034cc28c83a7a9b7f185d25ef588c7f7500b341d80945604c093aa42",
+    "entryId": "fia-2026-r15-8bedfe4865-audi-5-7",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:26.785Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-5-7",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "底板各表面重新设计，目标是让气动载荷增加得更一致，并非多项收益相加。",
+        "en": "The floor surfaces are redesigned to seek a more consistent increase in aerodynamic load, not several additive gains."
+      },
+      "mechanism": {
+        "zh": "底板表面会引导车底空气流动；各处配合得当，可能让载荷变化更一致。",
+        "en": "The floor surfaces guide air beneath the car; if the areas work well together, load changes may be more consistent."
+      },
+      "effect": {
+        "zh": "若各表面协调工作，气动载荷可能更一致地增加。",
+        "en": "If the surfaces work together, aerodynamic load might increase more consistently."
+      },
+      "conditions": {
+        "zh": "若新设计能让底板不同区域协调工作，这一目标可能实现。",
+        "en": "The aim could be met if the new design helps different parts of the floor work together."
+      },
+      "tradeoff": {
+        "zh": "若各表面配合不足，预期的一致性可能有限；实际影响尚不清楚。",
+        "en": "If the surfaces do not work well together, the intended consistency could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较新旧底板在相同条件下的气动载荷及其分布，可检验这一推断。",
+        "en": "Comparing aerodynamic load and its distribution for the old and new floors under the same conditions could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-5-7",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "底板各表面重新设计，目标是让气动载荷增加得更一致，并非多项收益相加。",
+        "en": "The floor surfaces are redesigned to seek a more consistent increase in aerodynamic load, not several additive gains."
+      },
+      "mechanism": {
+        "zh": "底板表面会引导车底空气流动；各处配合得当，可能让载荷变化更一致。",
+        "en": "The floor surfaces guide air beneath the car; if the areas work well together, load changes may be more consistent."
+      },
+      "effect": {
+        "zh": "若各表面协调工作，气动载荷可能更一致地增加。",
+        "en": "If the surfaces work together, aerodynamic load might increase more consistently."
+      },
+      "conditions": {
+        "zh": "若新设计能让底板不同区域协调工作，这一目标可能实现。",
+        "en": "The aim could be met if the new design helps different parts of the floor work together."
+      },
+      "tradeoff": {
+        "zh": "若各表面配合不足，预期的一致性可能有限；实际影响尚不清楚。",
+        "en": "If the surfaces do not work well together, the intended consistency could be limited; the actual impact is unknown."
+      },
+      "verification": {
+        "zh": "比较新旧底板在相同条件下的气动载荷及其分布，可检验这一推断。",
+        "en": "Comparing aerodynamic load and its distribution for the old and new floors under the same conditions could test this inference."
+      }
+    }
+  },
+  {
+    "key": "d6ddbd90b8756876914d932076d16a35c7623c55ffe4361be746cb46c5ff6a7d",
+    "entryId": "fia-2026-r15-8bedfe4865-audi-8-9",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:37.877Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-8-9",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "车身和保护架整流罩配合冷却选项一起调整，目的是整理车尾气流。",
+        "en": "The bodywork, halo fairing and cooling options are revised to manage airflow behind the car."
+      },
+      "mechanism": {
+        "zh": "这些外形会引导空气经过车身并流向车尾，但单项作用不明确。",
+        "en": "The shapes guide air over the body and toward the rear, but each part’s contribution is unclear."
+      },
+      "effect": {
+        "zh": "这可能让整套升级后的车尾气流更有序；冷却能力变化未说明。",
+        "en": "This may help organize airflow behind the full package; any change in cooling capacity is unclear."
+      },
+      "conditions": {
+        "zh": "若这些部件与整套升级配合良好，可能有助于实现预期气流。",
+        "en": "If these parts work well with the overall package, they might help achieve the intended airflow."
+      },
+      "tradeoff": {
+        "zh": "对冷却或保护的影响未知，现有说明没有量化这些变化。",
+        "en": "Any cooling or protection effect is unknown; the source does not quantify these changes."
+      },
+      "verification": {
+        "zh": "可比较升级前后相同条件下的车尾气流与冷却表现。",
+        "en": "Comparable measurements of rear airflow and cooling before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-8-9",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "车身和保护架整流罩配合冷却选项一起调整，目的是整理车尾气流。",
+        "en": "The bodywork, halo fairing and cooling options are revised to manage airflow behind the car."
+      },
+      "mechanism": {
+        "zh": "这些外形会引导空气经过车身并流向车尾，但单项作用不明确。",
+        "en": "The shapes guide air over the body and toward the rear, but each part’s contribution is unclear."
+      },
+      "effect": {
+        "zh": "这可能让整套升级后的车尾气流更有序；冷却能力变化未说明。",
+        "en": "This may help organize airflow behind the full package; any change in cooling capacity is unclear."
+      },
+      "conditions": {
+        "zh": "若这些部件与整套升级配合良好，可能有助于实现预期气流。",
+        "en": "If these parts work well with the overall package, they might help achieve the intended airflow."
+      },
+      "tradeoff": {
+        "zh": "对冷却或保护的影响未知，现有说明没有量化这些变化。",
+        "en": "Any cooling or protection effect is unknown; the source does not quantify these changes."
+      },
+      "verification": {
+        "zh": "可比较升级前后相同条件下的车尾气流与冷却表现。",
+        "en": "Comparable measurements of rear airflow and cooling before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "c0dd1c1e8aa576294e00d9b1c85622b71a5e55df6552c0d823bc75d8f34228f6",
+    "entryId": "fia-2026-r15-8bedfe4865-audi-10-11",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:37.880Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-10-11",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后悬挂外罩和制动导流件调整，以配合新的后部气流。",
+        "en": "The rear suspension covers and brake-duct parts are revised to suit the updated rear airflow."
+      },
+      "mechanism": {
+        "zh": "外罩和导流件会影响空气经过后悬挂及制动风道的路径。",
+        "en": "The covers and duct parts can shape how air passes around the rear suspension and through the brake ducts."
+      },
+      "effect": {
+        "zh": "这可能改善整套方案的气动表现；并未宣称悬挂或制动冷却性能提升。",
+        "en": "This may improve the package’s aerodynamic performance; no suspension or brake-cooling gain is claimed."
+      },
+      "conditions": {
+        "zh": "若新的后部气流与这些部件相匹配，气动效果可能更好。",
+        "en": "If the parts match the updated rear airflow, they might support better aerodynamic performance."
+      },
+      "tradeoff": {
+        "zh": "对制动冷却或机械悬挂表现的影响未知。",
+        "en": "Any effect on brake cooling or mechanical suspension performance is unknown."
+      },
+      "verification": {
+        "zh": "可在相同条件下比较改动前后的气流表现，并单独检查制动冷却。",
+        "en": "Comparable airflow measurements before and after the change, alongside a separate brake-cooling check, could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-10-11",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后悬挂外罩和制动导流件调整，以配合新的后部气流。",
+        "en": "The rear suspension covers and brake-duct parts are revised to suit the updated rear airflow."
+      },
+      "mechanism": {
+        "zh": "外罩和导流件会影响空气经过后悬挂及制动风道的路径。",
+        "en": "The covers and duct parts can shape how air passes around the rear suspension and through the brake ducts."
+      },
+      "effect": {
+        "zh": "这可能改善整套方案的气动表现；并未宣称悬挂或制动冷却性能提升。",
+        "en": "This may improve the package’s aerodynamic performance; no suspension or brake-cooling gain is claimed."
+      },
+      "conditions": {
+        "zh": "若新的后部气流与这些部件相匹配，气动效果可能更好。",
+        "en": "If the parts match the updated rear airflow, they might support better aerodynamic performance."
+      },
+      "tradeoff": {
+        "zh": "对制动冷却或机械悬挂表现的影响未知。",
+        "en": "Any effect on brake cooling or mechanical suspension performance is unknown."
+      },
+      "verification": {
+        "zh": "可在相同条件下比较改动前后的气流表现，并单独检查制动冷却。",
+        "en": "Comparable airflow measurements before and after the change, alongside a separate brake-cooling check, could test this inference."
+      }
+    }
+  },
+  {
+    "key": "933594b69aa6b93e6b5f67dd038fce526f17a6ef0e70e8f4aaece4c30ab1c243",
+    "entryId": "fia-2026-r15-8bedfe4865-audi-12-14",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:37.880Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-12-14",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "梁翼、尾翼和端板一同更新，作为整体气动方案的一部分。",
+        "en": "The beam wing, rear wing and endplates are revised together as part of the overall aerodynamic package."
+      },
+      "mechanism": {
+        "zh": "这些翼面会引导空气并形成载荷，但各自作用无法单独判断。",
+        "en": "These wing surfaces guide airflow and create load, but their individual contributions are unclear."
+      },
+      "effect": {
+        "zh": "这可能改善局部载荷；各部件是否带来单独收益尚不明确。",
+        "en": "This may improve local load, but any separate benefit from each part is unclear."
+      },
+      "conditions": {
+        "zh": "若这些翼面彼此配合并适合整套方案，局部载荷可能更理想。",
+        "en": "If the wing elements work well together within the package, local load might improve."
+      },
+      "tradeoff": {
+        "zh": "整体气动平衡可能受影响，但变化方向和程度未知。",
+        "en": "The overall aerodynamic balance could be affected, but the direction and extent are unknown."
+      },
+      "verification": {
+        "zh": "可在相同条件下比较整套改动前后的局部载荷，并分开检查各翼面。",
+        "en": "Comparable measurements of local load before and after the package change, with separate checks of each element, could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-audi-12-14",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "梁翼、尾翼和端板一同更新，作为整体气动方案的一部分。",
+        "en": "The beam wing, rear wing and endplates are revised together as part of the overall aerodynamic package."
+      },
+      "mechanism": {
+        "zh": "这些翼面会引导空气并形成载荷，但各自作用无法单独判断。",
+        "en": "These wing surfaces guide airflow and create load, but their individual contributions are unclear."
+      },
+      "effect": {
+        "zh": "这可能改善局部载荷；各部件是否带来单独收益尚不明确。",
+        "en": "This may improve local load, but any separate benefit from each part is unclear."
+      },
+      "conditions": {
+        "zh": "若这些翼面彼此配合并适合整套方案，局部载荷可能更理想。",
+        "en": "If the wing elements work well together within the package, local load might improve."
+      },
+      "tradeoff": {
+        "zh": "整体气动平衡可能受影响，但变化方向和程度未知。",
+        "en": "The overall aerodynamic balance could be affected, but the direction and extent are unknown."
+      },
+      "verification": {
+        "zh": "可在相同条件下比较整套改动前后的局部载荷，并分开检查各翼面。",
+        "en": "Comparable measurements of local load before and after the package change, with separate checks of each element, could test this inference."
+      }
+    }
+  },
+  {
+    "key": "670851e47f4c554e4fa7d3f54761f44ffdb77d4ac51bf7befc1e76d745b5de3f",
+    "entryId": "fia-2026-r15-8bedfe4865-cadillac-1",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:37.880Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-cadillac-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前制动冷却风道轮廓调整，目标是增加可用冷却并维持车尾方向的气流质量。",
+        "en": "The front brake-duct profiles are revised to increase available cooling while preserving airflow quality toward the rear."
+      },
+      "mechanism": {
+        "zh": "入口和出口形状会影响空气进入风道、经过制动器及离开车身的路径。",
+        "en": "The inlet and exit shapes affect how air enters the ducts, passes the brakes and leaves the bodywork."
+      },
+      "effect": {
+        "zh": "这可能提高可用制动冷却能力，同时尽量保持流向车尾的气流。",
+        "en": "This may increase available brake cooling while helping preserve airflow toward the rear."
+      },
+      "conditions": {
+        "zh": "若制动器需要更多冷却且出口气流保持良好，改动可能有帮助。",
+        "en": "If the brakes need more cooling and the exiting airflow remains suitable, the change might help."
+      },
+      "tradeoff": {
+        "zh": "冷却与车尾气流之间的实际取舍未知，不能据此确认冷却已增强。",
+        "en": "The actual trade-off between cooling and rearward airflow is unknown, so increased cooling is not confirmed."
+      },
+      "verification": {
+        "zh": "可在相同条件下比较改动前后的制动温度和车尾气流表现。",
+        "en": "Comparable brake-temperature and rearward-airflow measurements before and after the change could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-cadillac-1",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前制动冷却风道轮廓调整，目标是增加可用冷却并维持车尾方向的气流质量。",
+        "en": "The front brake-duct profiles are revised to increase available cooling while preserving airflow quality toward the rear."
+      },
+      "mechanism": {
+        "zh": "入口和出口形状会影响空气进入风道、经过制动器及离开车身的路径。",
+        "en": "The inlet and exit shapes affect how air enters the ducts, passes the brakes and leaves the bodywork."
+      },
+      "effect": {
+        "zh": "这可能提高可用制动冷却能力，同时尽量保持流向车尾的气流。",
+        "en": "This may increase available brake cooling while helping preserve airflow toward the rear."
+      },
+      "conditions": {
+        "zh": "若制动器需要更多冷却且出口气流保持良好，改动可能有帮助。",
+        "en": "If the brakes need more cooling and the exiting airflow remains suitable, the change might help."
+      },
+      "tradeoff": {
+        "zh": "冷却与车尾气流之间的实际取舍未知，不能据此确认冷却已增强。",
+        "en": "The actual trade-off between cooling and rearward airflow is unknown, so increased cooling is not confirmed."
+      },
+      "verification": {
+        "zh": "可在相同条件下比较改动前后的制动温度和车尾气流表现。",
+        "en": "Comparable brake-temperature and rearward-airflow measurements before and after the change could test this inference."
+      }
+    }
+  },
+  {
+    "key": "ca736b149564dd0586bff355d48f322713affbc734beff7ede18a7d07d475ffb",
+    "entryId": "fia-2026-r15-8bedfe4865-cadillac-2",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:44.232Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-cadillac-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前悬挂整流罩表面调整，以适配新的前轮区域和制动风道；未申报悬挂机械改动。",
+        "en": "The front suspension fairing surfaces were revised to match the new front corner and brake ducts, with no mechanical suspension change declared."
+      },
+      "mechanism": {
+        "zh": "整流罩表面会引导悬挂周围的空气，调整形状可能让气流更适合新的前部组件。",
+        "en": "The fairing guides air around the suspension, and its revised surface may better suit the new front-end parts."
+      },
+      "effect": {
+        "zh": "可能让周围气流与新部件更协调，但实际效果尚不明确。",
+        "en": "It may help the airflow work with the new parts, but the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "若新前部组件改变了周围气流，这种匹配调整可能有帮助。",
+        "en": "It could help if the new front-end parts alter the surrounding airflow."
+      },
+      "tradeoff": {
+        "zh": "若调整后气流不匹配，效果可能有限；是否有代价尚不清楚。",
+        "en": "If the revised surfaces do not match the airflow well, the benefit could be limited; any cost is unknown."
+      },
+      "verification": {
+        "zh": "比较调整前后的气流表现，并确认制动风道与前轮区域的配合，可检验这一推断。",
+        "en": "Comparable airflow evidence before and after the revision, alongside checks of brake-duct and front-corner interaction, could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-cadillac-2",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "前悬挂整流罩表面调整，以适配新的前轮区域和制动风道；未申报悬挂机械改动。",
+        "en": "The front suspension fairing surfaces were revised to match the new front corner and brake ducts, with no mechanical suspension change declared."
+      },
+      "mechanism": {
+        "zh": "整流罩表面会引导悬挂周围的空气，调整形状可能让气流更适合新的前部组件。",
+        "en": "The fairing guides air around the suspension, and its revised surface may better suit the new front-end parts."
+      },
+      "effect": {
+        "zh": "可能让周围气流与新部件更协调，但实际效果尚不明确。",
+        "en": "It may help the airflow work with the new parts, but the actual effect is unclear."
+      },
+      "conditions": {
+        "zh": "若新前部组件改变了周围气流，这种匹配调整可能有帮助。",
+        "en": "It could help if the new front-end parts alter the surrounding airflow."
+      },
+      "tradeoff": {
+        "zh": "若调整后气流不匹配，效果可能有限；是否有代价尚不清楚。",
+        "en": "If the revised surfaces do not match the airflow well, the benefit could be limited; any cost is unknown."
+      },
+      "verification": {
+        "zh": "比较调整前后的气流表现，并确认制动风道与前轮区域的配合，可检验这一推断。",
+        "en": "Comparable airflow evidence before and after the revision, alongside checks of brake-duct and front-corner interaction, could test this inference."
+      }
+    }
+  },
+  {
+    "key": "26fe986bf4d43dd2c319cfda986aeac29554867a28d10ad0c9f9d97768950d1a",
+    "entryId": "fia-2026-r15-8bedfe4865-cadillac-3",
+    "sourceHash": "1616de8a9a2118873ff2146d08df6a98479e777d4012aa430a40766e563699b2",
+    "model": "gpt-6-luna",
+    "promptVersion": "upgrade-effects-v1",
+    "generatedAt": "2026-10-18T00:08:44.232Z",
+    "draftOutput": {
+      "entryId": "fia-2026-r15-8bedfe4865-cadillac-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后扩散器小翼下缘轮廓经过调整，目标是在赛车工作范围内增加局部气动载荷。",
+        "en": "The lower edge of the rear diffuser winglet was reshaped to aim for more local aerodynamic load across the car's operating range."
+      },
+      "mechanism": {
+        "zh": "下缘形状会影响气流从小翼下方离开的方式，调整轮廓可能改变局部空气压力和载荷。",
+        "en": "The edge shapes how air leaves beneath the winglet, so changing its profile may alter local air pressure and load."
+      },
+      "effect": {
+        "zh": "若目标达成，局部气动载荷可能增加；实际变化尚不明确。",
+        "en": "If the aim is achieved, local aerodynamic load may increase, but the actual change is unclear."
+      },
+      "conditions": {
+        "zh": "若该轮廓在赛车的不同运行状态下都能稳定引导气流，可能有助于实现目标。",
+        "en": "It could help if the profile guides airflow consistently across the car's operating range."
+      },
+      "tradeoff": {
+        "zh": "若气流表现不稳定，载荷可能变化不一致；是否存在代价尚不清楚。",
+        "en": "If airflow is inconsistent, the load could vary; any tradeoff is unknown."
+      },
+      "verification": {
+        "zh": "比较修改前后在相同条件下测得的局部载荷和气流表现，可检验这一推断。",
+        "en": "Comparable measurements of local load and airflow before and after the change under matching conditions could test this inference."
+      }
+    },
+    "output": {
+      "entryId": "fia-2026-r15-8bedfe4865-cadillac-3",
+      "sourceIds": [
+        "fia-2026-r15-8bedfe4865"
+      ],
+      "kind": "inference",
+      "summary": {
+        "zh": "后扩散器小翼下缘轮廓经过调整，目标是在赛车工作范围内增加局部气动载荷。",
+        "en": "The lower edge of the rear diffuser winglet was reshaped to aim for more local aerodynamic load across the car's operating range."
+      },
+      "mechanism": {
+        "zh": "下缘形状会影响气流从小翼下方离开的方式，调整轮廓可能改变局部空气压力和载荷。",
+        "en": "The edge shapes how air leaves beneath the winglet, so changing its profile may alter local air pressure and load."
+      },
+      "effect": {
+        "zh": "若目标达成，局部气动载荷可能增加；实际变化尚不明确。",
+        "en": "If the aim is achieved, local aerodynamic load may increase, but the actual change is unclear."
+      },
+      "conditions": {
+        "zh": "若该轮廓在赛车的不同运行状态下都能稳定引导气流，可能有助于实现目标。",
+        "en": "It could help if the profile guides airflow consistently across the car's operating range."
+      },
+      "tradeoff": {
+        "zh": "若气流表现不稳定，载荷可能变化不一致；是否存在代价尚不清楚。",
+        "en": "If airflow is inconsistent, the load could vary; any tradeoff is unknown."
+      },
+      "verification": {
+        "zh": "比较修改前后在相同条件下测得的局部载荷和气流表现，可检验这一推断。",
+        "en": "Comparable measurements of local load and airflow before and after the change under matching conditions could test this inference."
+      }
+    }
+  }
+]

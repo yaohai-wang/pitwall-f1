@@ -43,3 +43,7 @@ Japan was fully reviewed on 2026-10-15: 16 component entries added and its four 
 ## 2026-10-16 maintenance and later deployment request
 
 All 23 events checked; 17 source hashes unchanged, six not published, no source errors. Round 16 now has fourteen reviewed component records and source-specific package analysis; thirteen historical detail documents remain pending. Full audit: DAILY_2026-10-16.md. The user's later public-site request is tracked separately in CLOUD_DEPLOYMENT.md; no online publication or scheduler is active yet.
+
+## 2026-10-18 maintenance
+
+All 23 rounds checked; 17 source hashes unchanged and six future submissions not published, with zero collector errors. Azerbaijan was reviewed in full, adding 30 records for 38 numbered source rows; shared Audi cells remain grouped. Existing approximate component anchors are retained where finer anchors are unavailable; no new coordinates or UI edits. Totals: 72 entries, 54 explicit no-update records, 12 historical documents pending detailed review. See DAILY_2026-10-18.md.

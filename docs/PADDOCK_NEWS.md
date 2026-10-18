@@ -35,3 +35,7 @@ On 2026-10-15, two public-source reports were independently reviewed and added: 
 ## 2026-10-16 review
 
 Added four source-read bilingual stories covering Camara/Haas, his testing interview, Williams' anniversary plans and Wolff's driver-management comments. Total reviewed stories: 14. Future contracts do not change the 2026 entry roster; rankings/results and duplicates were excluded. Daily audit: DAILY_2026-10-16.md. Cloud discovery/publication preparation and its not-yet-live status are recorded in CLOUD_DEPLOYMENT.md.
+
+## 2026-10-18 maintenance
+
+Three source-read bilingual stories added: Brown on Piastri adapting to the car, Larsen’s Ferrari-supported junior-series return, and Komatsu’s reasons for signing Camara. The published total is 17. Team-only association is used for Larsen; future contracts do not change the 2026 roster. Rankings and historical top-ten lists were excluded. A Mekies feature remains unpublished because its article body could not be read. Collector failures: zero; original publication dates and review times remain distinct. See DAILY_2026-10-18.md.

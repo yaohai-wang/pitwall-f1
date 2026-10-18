@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "error": null,
+  "checks": [
+    {
+      "url": "http://127.0.0.1:3000/zh/news",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/zh/teams/mclaren/upgrades?race=15&part=sidepod",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/zh/teams/audi/upgrades?race=15&part=floor",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/zh/teams/ferrari/upgrades?race=15",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/en/news",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/en/teams/mclaren/upgrades?race=15&part=sidepod",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/en/teams/audi/upgrades?race=15&part=floor",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/en/teams/ferrari/upgrades?race=15",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/zh/news",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/zh/teams/mclaren/upgrades?race=15&part=sidepod",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/zh/teams/audi/upgrades?race=15&part=floor",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/zh/teams/ferrari/upgrades?race=15",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/en/news",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/en/teams/mclaren/upgrades?race=15&part=sidepod",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/en/teams/audi/upgrades?race=15&part=floor",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "http://127.0.0.1:3000/en/teams/ferrari/upgrades?race=15",
+      "width": 390,
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "errors": [],
+  "budgetUnchanged": true
+}

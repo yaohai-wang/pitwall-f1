@@ -1,0 +1,50 @@
+[
+  {
+    "entryId": "fia-2026-r15-8bedfe4865-mclaren-6",
+    "sourceLocation": "diffuser",
+    "displayLocation": "floor",
+    "limitation": "Existing broad component anchor only; exact source component is retained in title and source page. No new image coordinate claimed."
+  },
+  {
+    "entryId": "fia-2026-r15-8bedfe4865-red-bull-4",
+    "sourceLocation": "mirror",
+    "displayLocation": "bodywork",
+    "limitation": "Existing broad component anchor only; exact source component is retained in title and source page. No new image coordinate claimed."
+  },
+  {
+    "entryId": "fia-2026-r15-8bedfe4865-red-bull-5",
+    "sourceLocation": "halo",
+    "displayLocation": "bodywork",
+    "limitation": "Existing broad component anchor only; exact source component is retained in title and source page. No new image coordinate claimed."
+  },
+  {
+    "entryId": "fia-2026-r15-8bedfe4865-williams-2",
+    "sourceLocation": "rearImpact",
+    "displayLocation": "bodywork",
+    "limitation": "Existing broad component anchor only; exact source component is retained in title and source page. No new image coordinate claimed."
+  },
+  {
+    "entryId": "fia-2026-r15-8bedfe4865-williams-3",
+    "sourceLocation": "frontBrake",
+    "displayLocation": "bodywork",
+    "limitation": "Existing broad component anchor only; exact source component is retained in title and source page. No new image coordinate claimed."
+  },
+  {
+    "entryId": "fia-2026-r15-8bedfe4865-williams-5",
+    "sourceLocation": "rearBrake",
+    "displayLocation": "bodywork",
+    "limitation": "Existing broad component anchor only; exact source component is retained in title and source page. No new image coordinate claimed."
+  },
+  {
+    "entryId": "fia-2026-r15-8bedfe4865-racing-bulls-2",
+    "sourceLocation": "frontBrake",
+    "displayLocation": "bodywork",
+    "limitation": "Existing broad component anchor only; exact source component is retained in title and source page. No new image coordinate claimed."
+  },
+  {
+    "entryId": "fia-2026-r15-8bedfe4865-cadillac-1",
+    "sourceLocation": "frontBrake",
+    "displayLocation": "cooling",
+    "limitation": "Existing broad component anchor only; exact source component is retained in title and source page. No new image coordinate claimed."
+  }
+]

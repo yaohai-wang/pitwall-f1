@@ -1,8 +1,93 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-10-16T04:50:12.416Z",
+  "checkedAt": "2026-10-18T00:01:59.391Z",
   "status": "ready",
   "articles": [
+    {
+      "id": "5XI6KWGDCPVvoHn5sybz22",
+      "teamIds": [
+        "mclaren"
+      ],
+      "driverIds": [
+        "piastri"
+      ],
+      "category": "driver",
+      "title": {
+        "zh": "布朗认为皮亚斯特里正在找回信心",
+        "en": "Brown sees Piastri rebuilding confidence"
+      },
+      "summary": {
+        "zh": "布朗认为皮亚斯特里对本季赛车的适应正在改善。皮亚斯特里表示，过去有效的驾驶方式今年未必适用，仍需不断调整；这属于车手与管理层的判断。",
+        "en": "Brown believes Piastri is becoming more comfortable with this season’s car. Piastri says familiar driving approaches no longer always work and adaptation remains ongoing. These are their assessments."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/piastri-back-to-the-driver-i-know-brown-encouraged-by-mclaren-drivers-growing-confidence.5XI6KWGDCPVvoHn5sybz22",
+        "title": "Why Brown thinks Piastri is 'back to the driver I know'",
+        "description": "McLaren CEO Zak Brown believes Oscar Piastri is returning to form after a difficult spell, praising his growing confidence behind the wheel of the MCL40.",
+        "publishedAt": "2026-10-16T14:00:21.906Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Spain%20(Madrid)/Piastri%20Brown%20Spain%20Sunday.webp"
+      },
+      "sourceHash": "3d2a1b4b0b96ef78e736fe23a6a25f3707e6a8c009ae01ee4fa46d8de7a81003",
+      "reviewedHash": "3d2a1b4b0b96ef78e736fe23a6a25f3707e6a8c009ae01ee4fa46d8de7a81003",
+      "reviewedAt": "2026-10-18T00:08:51.684120Z",
+      "partial": false
+    },
+    {
+      "id": "5eeThwId7hnIzVMd8zkTPB",
+      "teamIds": [
+        "ferrari"
+      ],
+      "driverIds": [],
+      "category": "lineup",
+      "title": {
+        "zh": "法拉利确认拉森继续参加女子学院系列赛",
+        "en": "Ferrari confirms Larsen’s return to F1 ACADEMY"
+      },
+      "summary": {
+        "zh": "法拉利宣布，阿尔芭·拉森将在二〇二七年继续作为车手学院成员参加女子学院系列赛。这是该系列赛的参赛安排，并非法拉利一级方程式车队席位。",
+        "en": "Ferrari announced that Alba Larsen will remain in its driver academy and return to F1 ACADEMY in 2027. This is a junior-series programme, not a Ferrari Formula 1 race seat."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/ferraris-larsen-to-return-for-2027-f1-academy-campaign.5eeThwId7hnIzVMd8zkTPB",
+        "title": "Ferrari's Larsen to return for 2027 F1 ACADEMY campaign",
+        "description": "Ferrari have announced that Alba Larsen will become the first driver to contest a third campaign in F1 ACADEMY, continuing as part of the Scuderia Ferrari Driver Academy next season.",
+        "publishedAt": "2026-10-16T13:59:41.361Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/GettyImages-2277534265.webp"
+      },
+      "sourceHash": "18d0d3ea3b9ed0002fd6edb63d312486aefa28e7231f77dcb63b650beb5c9ba7",
+      "reviewedHash": "18d0d3ea3b9ed0002fd6edb63d312486aefa28e7231f77dcb63b650beb5c9ba7",
+      "reviewedAt": "2026-10-18T00:08:51.684120Z",
+      "partial": false
+    },
+    {
+      "id": "1UnMir55PpgFWVwqGsny4k",
+      "teamIds": [
+        "haas"
+      ],
+      "driverIds": [
+        "bearman"
+      ],
+      "category": "lineup",
+      "title": {
+        "zh": "小松礼雄解释签下卡马拉的原因",
+        "en": "Komatsu explains the decision to sign Camara"
+      },
+      "summary": {
+        "zh": "小松礼雄表示，卡马拉在测试中适应条件变化和处理压力的表现促成了签约。他希望二〇二七年继续与贝尔曼合作，但报道发布时队友人选仍未正式公布。",
+        "en": "Komatsu says Camara’s adaptability and handling of pressure during testing helped secure the signing. He wants Bearman to remain alongside him in 2027, but the teammate had not been announced when the report was published."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/exclusive-we-see-huge-potential-komatsu-explains-haas-camara-signing-and-whos-likely-to-partner-him.1UnMir55PpgFWVwqGsny4k",
+        "title": "'We see huge potential' – Komatsu on signing Camara",
+        "description": "Haas Team Principal Ayao Komatsu tells Lawrence Barretto about the factors that encouraged the squad to sign Rafael Camara for 2027.",
+        "publishedAt": "2026-10-16T09:00:14.292Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/EXCLUSIVE_INTERVIEW_ADHOC%20FEATURE%20V4%20DISPLAY%20(2).webp"
+      },
+      "sourceHash": "ab9610f8fa41be2bda33cec1bcddd60f3ec957ee194111051128bbe59fac4da1",
+      "reviewedHash": "ab9610f8fa41be2bda33cec1bcddd60f3ec957ee194111051128bbe59fac4da1",
+      "reviewedAt": "2026-10-18T00:08:51.684120Z",
+      "partial": false
+    },
     {
       "id": "Sx8HzUOO7WsUm0afvDcP4",
       "teamIds": [

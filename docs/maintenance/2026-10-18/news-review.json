@@ -1,0 +1,114 @@
+[
+  {
+    "source": {
+      "url": "https://www.formula1.com/en/latest/article/rwanda-will-write-a-new-chapter-in-africas-rich-f1-heritage.7If5jA3uz9KtpTP3lzoCrk",
+      "title": "Rwanda will write a new chapter in Africa’s rich F1 heritage",
+      "description": "The bold new Rwanda agreement has finally opened the way for a crucial continent to write a completely new chapter in its great F1 history, writes F1 Hall of Fame journalist David Tremayne.\n",
+      "publishedAt": "2026-10-17T08:00:49.709Z",
+      "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Historic/GettyImages-2231734944.webp"
+    },
+    "sourceHash": "1a41214e803a97a39c5520a83afe5c9b03ae69a6e41969ac3d174cdfa65009d9",
+    "decision": "excluded",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T00:16:46.441249+00:00",
+    "note": "Calendar/history commentary outside requested team/driver news scope."
+  },
+  {
+    "source": {
+      "url": "https://www.formula1.com/en/latest/article/how-mekies-has-already-made-his-mark-at-red-bull-and-why-the-teams-future-looks-safe-in-his-hands.4Z7kqYHKxjyWTKVxQDFgfk",
+      "title": "How Mekies has already made his mark at Red Bull",
+      "description": "People. They were who Laurent Mekies considered the most important part of the Red Bull team he took charge of last summer, and they were the ones he listened to and the ones he prioritised getting in the right place over the last 12 months as he plotted their return to the top. ",
+      "publishedAt": "2026-10-17T08:00:19.524Z",
+      "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia___Practice/2298179726.webp"
+    },
+    "sourceHash": "92baa7a5f42fb80c50ac477edff4b45fb84b965609289e5152fd7f2ce0eb8c28",
+    "decision": "pending",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T00:16:46.441900+00:00",
+    "note": "Metadata collected. Article reader failed twice; no body/excerpt beyond metadata reviewed and no story published."
+  },
+  {
+    "source": {
+      "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-has-changed-since-the-2026-season-opener.5audfzy7TXq7Jzl92vs6Pd",
+      "title": "How the pecking order has changed since the season opener",
+      "description": "F1.com takes a look at the data to determine which teams have moved forwards – and which have fallen behind – over the course of the 2026 season so far.\n",
+      "publishedAt": "2026-10-16T16:00:39.471Z",
+      "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia/2298497662.webp"
+    },
+    "sourceHash": "c6f982eec0cb6720cef884e44ae1f47290ef7e4781a308617e6c4a754b857817",
+    "decision": "excluded",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T00:16:46.441905+00:00",
+    "note": "Competitive-order statistics; not relabelled as paddock news."
+  },
+  {
+    "source": {
+      "url": "https://www.formula1.com/en/latest/article/piastri-back-to-the-driver-i-know-brown-encouraged-by-mclaren-drivers-growing-confidence.5XI6KWGDCPVvoHn5sybz22",
+      "title": "Why Brown thinks Piastri is 'back to the driver I know'",
+      "description": "McLaren CEO Zak Brown believes Oscar Piastri is returning to form after a difficult spell, praising his growing confidence behind the wheel of the MCL40.",
+      "publishedAt": "2026-10-16T14:00:21.906Z",
+      "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Spain%20(Madrid)/Piastri%20Brown%20Spain%20Sunday.webp"
+    },
+    "sourceHash": "3d2a1b4b0b96ef78e736fe23a6a25f3707e6a8c009ae01ee4fa46d8de7a81003",
+    "decision": "published",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T00:16:46.441907+00:00",
+    "note": "Read public article: Brown and Piastri adaptation assessments attributed; no results reproduced."
+  },
+  {
+    "source": {
+      "url": "https://www.formula1.com/en/latest/article/ferraris-larsen-to-return-for-2027-f1-academy-campaign.5eeThwId7hnIzVMd8zkTPB",
+      "title": "Ferrari's Larsen to return for 2027 F1 ACADEMY campaign",
+      "description": "Ferrari have announced that Alba Larsen will become the first driver to contest a third campaign in F1 ACADEMY, continuing as part of the Scuderia Ferrari Driver Academy next season.",
+      "publishedAt": "2026-10-16T13:59:41.361Z",
+      "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/GettyImages-2277534265.webp"
+    },
+    "sourceHash": "18d0d3ea3b9ed0002fd6edb63d312486aefa28e7231f77dcb63b650beb5c9ba7",
+    "decision": "published",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T00:16:46.441910+00:00",
+    "note": "Read public article: Ferrari academy programme, not Formula 1 seat. Team-only association; Larsen not inserted into 2026 F1 roster."
+  },
+  {
+    "source": {
+      "url": "https://www.formula1.com/en/latest/article/the-top-10-driver-team-combination-wins-in-f1-history.6H3YLvCRZN9e3kGTEQWGGx",
+      "title": "The top 10 driver/team combination wins in F1 history",
+      "description": "Max Verstappen's victory in the Singapore Grand Prix last weekend was not only his first win at the venue, but also ensured the four-time World Champion moved a step closer to another record.",
+      "publishedAt": "2026-10-16T10:55:07.812Z",
+      "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/16x9%20triple%20split%20(31).webp"
+    },
+    "sourceHash": "4314417945624db593bed9a48ce9ad8526224786cc6af7807ca5286079aca5fe",
+    "decision": "excluded",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T00:16:46.441912+00:00",
+    "note": "Historical top-ten statistics, not team/driver development news."
+  },
+  {
+    "source": {
+      "url": "https://www.formula1.com/en/latest/article/exclusive-we-see-huge-potential-komatsu-explains-haas-camara-signing-and-whos-likely-to-partner-him.1UnMir55PpgFWVwqGsny4k",
+      "title": "'We see huge potential' – Komatsu on signing Camara",
+      "description": "Haas Team Principal Ayao Komatsu tells Lawrence Barretto about the factors that encouraged the squad to sign Rafael Camara for 2027.",
+      "publishedAt": "2026-10-16T09:00:14.292Z",
+      "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/EXCLUSIVE_INTERVIEW_ADHOC%20FEATURE%20V4%20DISPLAY%20(2).webp"
+    },
+    "sourceHash": "ab9610f8fa41be2bda33cec1bcddd60f3ec957ee194111051128bbe59fac4da1",
+    "decision": "published",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T00:16:46.441915+00:00",
+    "note": "Read public interview: signing reasons and intention to retain Bearman; teammate not confirmed. Future programme does not change 2026 roster."
+  },
+  {
+    "source": {
+      "url": "https://www.formula1.com/en/latest/article/f1-driver-contracts-from-max-verstappen-to-lewis-hamilton-how-long-do-the-drivers-current-deals-last.4ub4xFggoaKgzMCTZhdSXw",
+      "title": "How long do the drivers’ current contracts last?",
+      "description": "One of the hottest topics during every Formula 1 season is that of drivers’ futures, with some close to their contract expiry date, some signed up for the short-term and others boasting longer deals. So, who will be driving where in 2027 and beyond as things stand?",
+      "publishedAt": "2026-04-20T09:40:10.616Z",
+      "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2265346965-1.webp"
+    },
+    "sourceHash": "c10e21c87fcc21ebfd872be7e18e67be2ff8f25ffe81c74c7327083b2e797d75",
+    "decision": "deferred",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-10-18T00:16:46.441917+00:00",
+    "note": "Evergreen contract overview, original April publication date retained. No source-body review or fresh-news publication claimed."
+  }
+]

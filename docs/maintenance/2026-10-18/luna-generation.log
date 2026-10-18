@@ -1,0 +1,12 @@
+(node:63886) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/youkaiou/Desktop/F1/src/lib/live/upgrade-analysis.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/youkaiou/Desktop/F1/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"batch":1,"generated":4}
+{"batch":2,"generated":8}
+{"batch":3,"generated":12}
+{"batch":4,"generated":16}
+{"batch":5,"generated":20}
+{"batch":6,"generated":24}
+{"batch":7,"generated":28}
+{"batch":8,"generated":30}

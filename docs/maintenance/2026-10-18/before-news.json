@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-16T04:50:12.416Z",
+  "status": "ready",
+  "articles": [
+    {
+      "id": "Sx8HzUOO7WsUm0afvDcP4",
+      "teamIds": [
+        "haas"
+      ],
+      "driverIds": [],
+      "category": "driver",
+      "title": {
+        "zh": "卡马拉回顾哈斯选拔测试：先适应，再发挥",
+        "en": "Camara reflects on adapting during the Haas shoot-out"
+      },
+      "summary": {
+        "zh": "卡马拉表示，面对陌生赛道、赛车和团队，两天选拔测试让他压力很大，但他努力放松并运用以往经验。他希望尽快认识哈斯工厂团队；报道提到，年末新秀测试是下一步准备计划。",
+        "en": "Camara described the pressure of a two-day selection test with an unfamiliar circuit, car and team, and his efforts to relax and apply earlier experience. He wants to meet the factory staff soon, with an end-of-season young-driver test planned as part of his preparation."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/exclusive-its-really-crazy-to-achieve-this-camara-on-joining-haas-in-2027-and-the-intense-shoot-out-test-he-faced.Sx8HzUOO7WsUm0afvDcP4",
+        "title": "Camara on the ‘crazy’ achievement of joining Haas in 2027",
+        "description": "New Haas recruit Rafael Camara tells Lawrence Barretto about finding out he would join Haas in 2027 and the shoot-out test that he participated in to secure the seat.",
+        "publishedAt": "2026-10-15T16:53:48.058Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/EXCLUSIVE_INTERVIEW_ADHOC%20FEATURE%20V4.webp"
+      },
+      "sourceHash": "72eb8c583f5ac9aefaef720874a0162c8a012a1c352f7f1748680c8a0b32f88d",
+      "reviewedHash": "72eb8c583f5ac9aefaef720874a0162c8a012a1c352f7f1748680c8a0b32f88d",
+      "reviewedAt": "2026-10-16T04:57:32.177480Z",
+      "partial": false
+    },
+    {
+      "id": "wxPd7X2kbw2bUHstwFeZB",
+      "teamIds": [
+        "williams"
+      ],
+      "driverIds": [],
+      "category": "team",
+      "title": {
+        "zh": "威廉姆斯公布建队五十周年计划",
+        "en": "Williams outlines its fiftieth-anniversary plans"
+      },
+      "summary": {
+        "zh": "威廉姆斯计划在2027年通过伦敦历史赛车展览等活动纪念车队五十周年，并让车迷参与选择英国站涂装。车队还确认明年赛车将采用纪念性的型号命名。",
+        "en": "Williams plans to mark its fiftieth anniversary in 2027 with a London display of historic cars and fan input on its British Grand Prix livery. The team also confirmed a commemorative designation for next year’s car."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/williams-outline-plans-for-50th-anniversary-year-with-calendar-of-special-events.wxPd7X2kbw2bUHstwFeZB",
+        "title": "Williams outline plans for 50th anniversary year in 2027",
+        "description": "Williams have outlined plans for their 50th anniversary year in 2027, with a milestone chassis designation, an immersive experience in London and a fan-picked Silverstone car livery all set to feature throughout a calendar of special events.",
+        "publishedAt": "2026-10-15T14:42:28.315Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/W50%20Logo%20-%201920X1080.webp"
+      },
+      "sourceHash": "3b93882582a8b0547becd0a642e2a30dc96bf59592f519a217915e68da5858be",
+      "reviewedHash": "3b93882582a8b0547becd0a642e2a30dc96bf59592f519a217915e68da5858be",
+      "reviewedAt": "2026-10-16T04:57:32.177480Z",
+      "partial": false
+    },
+    {
+      "id": "1RSxvnFaLu8Hd3JD2ppFsz",
+      "teamIds": [
+        "haas",
+        "ferrari"
+      ],
+      "driverIds": [
+        "ocon"
+      ],
+      "category": "lineup",
+      "title": {
+        "zh": "哈斯签下卡马拉，明年接替奥康",
+        "en": "Haas signs Camara for next season"
+      },
+      "summary": {
+        "zh": "哈斯确认与法拉利青训车手拉斐尔·卡马拉签订多年合约，他将在2027年进入一级方程式。小松礼雄称赞他在旧款赛车测试中的适应能力；奥康已确认赛季末离队，另一个席位尚未在这次公告中确定。",
+        "en": "Haas has signed Ferrari junior Rafael Camara on a multi-year deal for a 2027 debut. Ayao Komatsu praised his adaptability in an older-car test. Ocon’s departure is confirmed, while this announcement does not settle the other seat."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/ferrari-junior-rafael-camara-promoted-to-f1-with-haas-for-2027.1RSxvnFaLu8Hd3JD2ppFsz",
+        "title": "Haas sign Ferrari junior Rafael Camara for 2027",
+        "description": "Rafael Camara has secured a full-time seat in Formula 1 with Haas.\n",
+        "publishedAt": "2026-10-15T14:00:47.093Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Haas/16x9%20single%20image%20-%202026-10-15T111557.007.webp"
+      },
+      "sourceHash": "88ff241dccb4aace0094813470d4fe8b5726d8d1ef3bd89fcaab23580ed38817",
+      "reviewedHash": "88ff241dccb4aace0094813470d4fe8b5726d8d1ef3bd89fcaab23580ed38817",
+      "reviewedAt": "2026-10-16T04:57:32.177480Z",
+      "partial": false
+    },
+    {
+      "id": "4qT8o2fJt8rsZJT7BmAQ6Z",
+      "teamIds": [
+        "mercedes"
+      ],
+      "driverIds": [
+        "antonelli",
+        "russell"
+      ],
+      "category": "team",
+      "title": {
+        "zh": "沃尔夫谈队内竞争：规则要公开说清",
+        "en": "Wolff stresses transparency in managing team rivalries"
+      },
+      "summary": {
+        "zh": "沃尔夫回忆，普罗斯特关于队内偏袒疑虑的经历，让他更重视透明沟通。他表示，若车队需要车手配合，就应明确说明规则，并允许车手和团队讨论分歧。",
+        "en": "Wolff said Prost’s account of mistrust over perceived favouritism shaped his approach to driver management. He favours clearly stating the rules when teamwork is required and allowing drivers and staff to discuss disagreements."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/how-a-conversation-with-alain-prost-inspired-toto-wolff-in-managing-mercedes-drivers.4qT8o2fJt8rsZJT7BmAQ6Z",
+        "title": "How a chat with Prost inspired Wolff's F1 driver management",
+        "description": "Toto Wolff has revealed that a conversation with Alain Prost early in his own Formula 1 career inspired the Mercedes Team Principal in how to deal with fractious relationships between his drivers.",
+        "publishedAt": "2026-10-15T10:03:32.253Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Bahrain%20(Malaysia)/GettyImages-2297573553.webp"
+      },
+      "sourceHash": "794ce6ec9f44de0fe31fa841a47e6f62a5c86166e0134736a3140d83f624b0c1",
+      "reviewedHash": "794ce6ec9f44de0fe31fa841a47e6f62a5c86166e0134736a3140d83f624b0c1",
+      "reviewedAt": "2026-10-16T04:57:32.177480Z",
+      "partial": false
+    },
+    {
+      "id": "1NfCP1Zas2IAzVa3sNa3yf",
+      "teamIds": [
+        "red-bull"
+      ],
+      "driverIds": [],
+      "category": "team",
+      "title": {
+        "zh": "梅基斯与红牛续约至2031赛季",
+        "en": "Mekies extends his Red Bull leadership contract"
+      },
+      "summary": {
+        "zh": "红牛确认，梅基斯将继续担任车队领队和首席执行官至2031赛季。车队股东表示，续约体现了对其领导能力及长期方向的信任。",
+        "en": "Red Bull confirmed that Mekies will remain Team Principal and CEO through the 2031 season. Its shareholders described the extension as a vote of confidence in his leadership and long-term direction."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/mekies-commits-to-long-term-contract-extension-as-red-bull-team-principal.1NfCP1Zas2IAzVa3sNa3yf",
+        "title": "Mekies signs long-term contract extension with Red Bull",
+        "description": "Red Bull have confirmed that Laurent Mekies will continue his role as Team Principal through 2031.",
+        "publishedAt": "2026-10-14T16:37:30.795Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Red%20Bull/16x9%20single%20image%20-%202026-10-14T172838.451.webp"
+      },
+      "sourceHash": "800360484c77aa6cffcb2b928dae6164b955664fdd5c7658519f37d2f0d023e1",
+      "reviewedHash": "800360484c77aa6cffcb2b928dae6164b955664fdd5c7658519f37d2f0d023e1",
+      "reviewedAt": "2026-10-15T01:30:44.689222Z",
+      "partial": false
+    },
+    {
+      "id": "3SefuqCazWON4v6nv9gz6h",
+      "teamIds": [
+        "red-bull"
+      ],
+      "driverIds": [
+        "hadjar"
+      ],
+      "category": "driver",
+      "title": {
+        "zh": "梅基斯就连续机械故障向哈贾尔致歉",
+        "en": "Mekies apologises for Hadjar’s reliability setbacks"
+      },
+      "summary": {
+        "zh": "梅基斯承认，动力单元、变速箱及其他故障限制了哈贾尔在新加坡的有效练习，并感谢车库两侧技师共同抢修。哈贾尔希望车队查清问题，在奥斯汀获得更顺利的周末。",
+        "en": "Mekies acknowledged that power-unit, gearbox and other problems limited Hadjar’s useful running in Singapore, crediting mechanics from both sides of the garage for the repairs. Hadjar wants the team to understand the problems before Austin."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/mekies-admits-we-owe-him-one-after-red-bull-issues-ruin-hadjars-singapore-weekend.3SefuqCazWON4v6nv9gz6h",
+        "title": "'We owe him one' – Mekies on Hadjar's Singapore issues",
+        "description": "Laurent Mekies apologised to Isack Hadjar after reliability struggles limited his performance at the Singapore Grand Prix. ",
+        "publishedAt": "2026-10-14T13:15:20.470Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia___Qualifying/2298359915.webp"
+      },
+      "sourceHash": "1f5a11dc527937fe1e65d7734d344cd738586c14f87492ee12dde5d4402ad320",
+      "reviewedHash": "1f5a11dc527937fe1e65d7734d344cd738586c14f87492ee12dde5d4402ad320",
+      "reviewedAt": "2026-10-15T01:30:44.689222Z",
+      "partial": false
+    },
+    {
+      "id": "LXbRuqocItGbDGABOI9JG",
+      "teamIds": [
+        "red-bull"
+      ],
+      "driverIds": [
+        "max_verstappen"
+      ],
+      "category": "technical",
+      "title": {
+        "zh": "红牛升级方向：让赛车更容易驾驶",
+        "en": "Red Bull targets a more predictable car"
+      },
+      "summary": {
+        "zh": "F1 的技术报道把近期进步与巴库升级联系起来。维斯塔潘表示，赛车的可驾驶性和可预测性有所改善；公开内容未提供可隔离的升级圈速收益。",
+        "en": "F1’s technical report links recent progress to the Baku package. Verstappen described improved driveability and predictability; the public text does not isolate a lap-time gain."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/the-fruitful-upgrades-behind-red-bulls-breakthrough-in-malaysia-and-singapore.LXbRuqocItGbDGABOI9JG",
+        "title": "The upgrades behind Red Bull’s breakthrough in Singapore",
+        "description": "Mark Hughes and Giorgio Piola identify how Red Bull's recent upgrades helped Max Verstappen clinch back-to-back wins in Malaysia and Singapore. ",
+        "publishedAt": "2026-10-14T11:21:21.803Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Singapore/GettyImages-2299662779.webp"
+      },
+      "sourceHash": "7e419bcd29693d3eb3f45106e9bee88635a588e055268cced731d172c39a7141",
+      "reviewedHash": "7e419bcd29693d3eb3f45106e9bee88635a588e055268cced731d172c39a7141",
+      "reviewedAt": "2026-10-14T12:09:20.046946Z",
+      "partial": true
+    },
+    {
+      "id": "4OsGotxiP08t92cvjeXO4y",
+      "teamIds": [
+        "ferrari"
+      ],
+      "driverIds": [
+        "hamilton"
+      ],
+      "category": "analysis",
+      "title": {
+        "zh": "帕尔默复盘汉密尔顿的新加坡策略选择",
+        "en": "Palmer examines Hamilton’s Singapore strategy"
+      },
+      "summary": {
+        "zh": "帕尔默的评论聚焦虚拟安全车期间没有进站的决定，以及随后软胎磨损带来的困难。这是分析师的策略解读，完整文章需在原站查看。",
+        "en": "Palmer’s analysis focuses on staying out during the virtual safety car and the subsequent difficulties on worn soft tyres. This is a commentator’s interpretation; read the full article at the source."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/what-really-cost-lewis-hamilton-a-podium-in-singapore.4OsGotxiP08t92cvjeXO4y",
+        "title": "PALMER: What really cost Hamilton a podium in Singapore?",
+        "description": "Former Renault F1 driver and F1 TV's expert analyst Jolyon Palmer delves into the detail of Hamilton's race under the Singapore lights.",
+        "publishedAt": "2026-10-13T15:10:24.782Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore___Sprint__Qualifying/2299532250.webp"
+      },
+      "sourceHash": "7dd15a86884476ec0469635cba20466496725ffb68bfe0e3fbc34a3ec3c8e8df",
+      "reviewedHash": "7dd15a86884476ec0469635cba20466496725ffb68bfe0e3fbc34a3ec3c8e8df",
+      "reviewedAt": "2026-10-14T12:09:20.046946Z",
+      "partial": true
+    },
+    {
+      "id": "32ws4MpzmxyQXtGLqjt8rf",
+      "teamIds": [
+        "audi"
+      ],
+      "driverIds": [
+        "hulkenberg"
+      ],
+      "category": "driver",
+      "title": {
+        "zh": "霍肯伯格谈起步判断与末段防守",
+        "en": "Hulkenberg reflects on his start and defensive racecraft"
+      },
+      "summary": {
+        "zh": "霍肯伯格把良好的首圈判断视为周末的重要环节。奥迪赛车总监麦克尼什则肯定了他在压力下选择防守位置的经验，而非单纯依靠更快的赛车。",
+        "en": "Hulkenberg highlighted his first-lap decisions. Audi racing director Allan McNish praised his experience in choosing where to defend under pressure, rather than relying solely on car pace."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/how-hulkenberg-secured-his-best-weekend-of-the-season-in-singapore.32ws4MpzmxyQXtGLqjt8rf",
+        "title": "How Hulkenberg secured his best weekend of the season yet",
+        "description": "After taking P7 in the Sprint, Nico Hulkenberg battled to finish P8 at the Singapore Grand Prix and celebrate his highest-scoring round of the season so far.",
+        "publishedAt": "2026-10-12T15:39:43.362Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore/2299645413.webp"
+      },
+      "sourceHash": "9f48969a124bfde14406355c480a8a29bd0df99496cd78a122f53a1e8d12b24b",
+      "reviewedHash": "9f48969a124bfde14406355c480a8a29bd0df99496cd78a122f53a1e8d12b24b",
+      "reviewedAt": "2026-10-14T12:09:20.046946Z",
+      "partial": false
+    },
+    {
+      "id": "1SJ9jPPGYuqQ8X7ASQo2KY",
+      "teamIds": [
+        "red-bull"
+      ],
+      "driverIds": [
+        "max_verstappen"
+      ],
+      "category": "team",
+      "title": {
+        "zh": "梅基斯：维斯塔潘的反馈帮助红牛找准研发方向",
+        "en": "Mekies credits Verstappen’s feedback in development"
+      },
+      "summary": {
+        "zh": "梅基斯表示，维斯塔潘能明确指出限制赛车表现的问题，为底盘和动力单元研发提供方向。车队同时强调，即使表现改善，仍有需要解决的细节。",
+        "en": "Mekies said Verstappen identifies what limits the car, helping guide chassis and power-unit development. Red Bull also acknowledged that improved performance does not mean every issue is resolved."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/its-a-massive-boost-mekies-hails-outstanding-verstappen-in-red-bull-resurgence.1SJ9jPPGYuqQ8X7ASQo2KY",
+        "title": "Mekies hails ‘outstanding’ Verstappen in Red Bull resurgence",
+        "description": "Laurent Mekies has identified the important role Max Verstappen has played in Red Bull's 2026 turnaround.",
+        "publishedAt": "2026-10-12T14:59:03.074Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Singapore/GettyImages-2299683933.webp"
+      },
+      "sourceHash": "ec23bd7f7f98f7c91dc865bcad06ac1dc5e937b2c9760bb89337777485c776e6",
+      "reviewedHash": "ec23bd7f7f98f7c91dc865bcad06ac1dc5e937b2c9760bb89337777485c776e6",
+      "reviewedAt": "2026-10-14T12:09:20.046946Z",
+      "partial": false
+    },
+    {
+      "id": "7hsFO5Pn6GVkid4c8BYMYN",
+      "teamIds": [
+        "mclaren"
+      ],
+      "driverIds": [
+        "norris",
+        "piastri"
+      ],
+      "category": "team",
+      "title": {
+        "zh": "碰撞之后，迈凯伦强调把车队利益放在前面",
+        "en": "McLaren reinforces teamwork after the Sprint clash"
+      },
+      "summary": {
+        "zh": "诺里斯在正赛中主动询问能否帮助遭遇慢漏气的皮亚斯特里。斯特拉肯定这一做法，并表示车队与两位车手还会继续讨论如何更好地合作。",
+        "en": "Norris asked whether he could help Piastri after a slow puncture. Stella welcomed the offer and said discussions would continue on closer cooperation between the team and its drivers."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/how-norris-radio-offer-confirmed-that-stellas-team-interest-message-has-worked.7hsFO5Pn6GVkid4c8BYMYN",
+        "title": "How Norris' radio offer supported Stella's team-first ethos",
+        "description": "After clashing with his team mate in the Singapore Sprint, Lando Norris put effort into proving that he could prioritise McLaren's interests.",
+        "publishedAt": "2026-10-12T14:53:33.759Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore___Previews/2299209362.webp"
+      },
+      "sourceHash": "6b7a0370a991ac89ae5eee0830bb9f48249552541e0a1a9dea1973cfb11fb14c",
+      "reviewedHash": "6b7a0370a991ac89ae5eee0830bb9f48249552541e0a1a9dea1973cfb11fb14c",
+      "reviewedAt": "2026-10-14T12:09:20.046946Z",
+      "partial": false
+    },
+    {
+      "id": "6maHMRSn0IJZPbu3GkUVzX",
+      "teamIds": [
+        "mercedes",
+        "red-bull"
+      ],
+      "driverIds": [
+        "antonelli",
+        "russell",
+        "max_verstappen"
+      ],
+      "category": "technical",
+      "title": {
+        "zh": "沃尔夫谈新旧规格对照：新车还需要摸清设置",
+        "en": "Wolff discusses Mercedes’ old-versus-new specification test"
+      },
+      "summary": {
+        "zh": "梅赛德斯让两位车手使用不同规格以加快学习。沃尔夫表示，新方案需要不同的设置思路，预期性能尚未完全释放，同时承认红牛近期构成更强的威胁。",
+        "en": "Mercedes ran different specifications to accelerate learning. Wolff said the newer package requires a different setup approach and has not yet delivered its expected potential, while acknowledging Red Bull’s growing threat."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/its-full-on-wolff-wary-of-growing-red-bull-threat-to-mercedes.6maHMRSn0IJZPbu3GkUVzX",
+        "title": "Wolff wary of Red Bull's growing threat to Mercedes",
+        "description": "Toto Wolff admits he is wary of the growing threat that Red Bull could pose to Mercedes, after Max Verstappen claimed a dominant victory in the Singapore Grand Prix.",
+        "publishedAt": "2026-10-12T10:12:52.952Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore___Practice__Sprint_Qualifying/2299354963.webp"
+      },
+      "sourceHash": "30a4598fccdf8bb8e3fd7c8cc2ac63c43ed2e4e7983e7f8743a9d74636a15691",
+      "reviewedHash": "30a4598fccdf8bb8e3fd7c8cc2ac63c43ed2e4e7983e7f8743a9d74636a15691",
+      "reviewedAt": "2026-10-14T12:09:20.046946Z",
+      "partial": false
+    },
+    {
+      "id": "BaSVOgDL3bgtO4WT94pl2",
+      "teamIds": [
+        "racing-bulls"
+      ],
+      "driverIds": [
+        "lawson",
+        "arvid_lindblad"
+      ],
+      "category": "lineup",
+      "title": {
+        "zh": "劳森谈席位前景，Racing Bulls 尚待敲定阵容",
+        "en": "Lawson discusses his future as Racing Bulls weighs its lineup"
+      },
+      "summary": {
+        "zh": "劳森表示自己仍把注意力放在每个周末的表现上，未确认下赛季席位。车队负责人佩尔马恩称阵容决定将在未来几周作出；这并非续约公告。",
+        "en": "Lawson said he remains focused on each weekend, without confirming a seat for next season. Alan Permane said a lineup decision would follow in the coming weeks; this is not a contract announcement."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/you-tell-me-lawson-assesses-odds-of-keeping-his-racing-bulls-seat-after-mighty-singapore-showing.BaSVOgDL3bgtO4WT94pl2",
+        "title": "Lawson assesses odds of keeping his Racing Bulls seat",
+        "description": "Liam Lawson scored valuable points for Racing Bulls in both the Sprint and Grand Prix at the Marina Bay Street Circuit.\n",
+        "publishedAt": "2026-10-12T09:39:58.108Z",
+        "imageUrl": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore/2299647078.webp"
+      },
+      "sourceHash": "8bc61e65b4cf66c43baa082274f073680888ecc7dd16264781e2f1733df9337b",
+      "reviewedHash": "8bc61e65b4cf66c43baa082274f073680888ecc7dd16264781e2f1733df9337b",
+      "reviewedAt": "2026-10-14T12:09:20.046946Z",
+      "partial": false
+    },
+    {
+      "id": "7ol9hiQ2qfWaLNMUXJyDsZ",
+      "teamIds": [
+        "red-bull"
+      ],
+      "driverIds": [
+        "hadjar"
+      ],
+      "category": "driver",
+      "title": {
+        "zh": "哈贾尔肯定赛车速度，但可靠性问题仍待调查",
+        "en": "Hadjar sees pace potential while reliability work continues"
+      },
+      "summary": {
+        "zh": "哈贾尔表示换上更适合的轮胎后能积极进攻，但技术和软件问题影响了他的周末。他强调车队仍需要调查故障，不能保证问题不会再次出现。",
+        "en": "Hadjar said a more suitable tyre allowed him to attack, but technical and software problems disrupted his weekend. He stressed that the team still needs to investigate the failures rather than assume they cannot recur."
+      },
+      "source": {
+        "url": "https://www.formula1.com/en/latest/article/happy-with-the-overall-pace-hadjar-reflects-on-singapore-grand-prix-recovery-drive-from-the-back.7ol9hiQ2qfWaLNMUXJyDsZ",
+        "title": "Hadjar 'happy' with Singapore GP recovery drive from pits",
+        "description": "Isack Hadjar admits he was \"happy with the overall pace\" during last weekend's Singapore Grand Prix, as the Red Bull driver recovered to P10 from the pit lane.",
+        "publishedAt": "2026-10-12T09:25:46.380Z",
+        "imageUrl": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_Singapore___Sprint__Qualifying/2299519361.webp"
+      },
+      "sourceHash": "6ca3335ffdda3f5df9e572cb787be48306b2525fd322fa40c430d6e577066989",
+      "reviewedHash": "6ca3335ffdda3f5df9e572cb787be48306b2525fd322fa40c430d6e577066989",
+      "reviewedAt": "2026-10-14T12:09:20.046946Z",
+      "partial": false
+    }
+  ]
+}
