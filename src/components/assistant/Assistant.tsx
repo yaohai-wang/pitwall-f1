@@ -41,7 +41,7 @@ export function AssistantTrigger(){const api=useContext(AssistantContext),zh=use
 export function PageAssistant({page}:{page:PageInfo|null}){
  const api=useContext(AssistantContext),register=api?.register,zh=useLocale()==='zh';
  useEffect(()=>{register?.(page);return()=>register?.(null);},[register,page]);
- return page&&api?<div className="page-assistant-entry"><button onClick={()=>api.open(true)}><MessageSquare size={15}/>{zh?'问 AI':'Ask AI'}<ArrowUpRight size={14}/></button></div>:null;
+ return page&&api?<div className="page-assistant-entry"><button onClick={()=>api.open(true)}><MessageSquare size={15}/>{zh?'解读本页':'Explain this page'}<ArrowUpRight size={14}/></button></div>:null;
 }
 function PanelRoot({page,summary,close}:{page:PageInfo|null;summary:boolean;close:()=>void}){
  const [scope,setScope]=useState<Scope>(page?.webOnly?'web':'page_only');
@@ -62,7 +62,7 @@ function Panel({page,summary,close,scope,setScope}:{page:PageInfo|null;summary:b
   const abort=new AbortController();
   if(!page)return()=>abort.abort();
   const query=new URLSearchParams({pageId:page.pageId,version:page.version,scope});
-  fetch('/api/assistant/context?'+query,{signal:abort.signal}).then(async r=>{const body=await r.json();if(!abort.signal.aborted){if(r.ok){setContext(body);if(!body.configured)setStatus('not_configured');else if(scope==='web'&&!body.webConfigured)setStatus('web_not_configured');}else setStatus(body.status??'unavailable');}}).catch(()=>{if(!abort.signal.aborted)setStatus('unavailable');});
+  fetch('/api/assistant/context?'+query,{signal:abort.signal}).then(async r=>{const body=await r.json() as ContextInfo & {status?:Status};if(!abort.signal.aborted){if(r.ok){setContext(body);if(!body.configured)setStatus('not_configured');else if(scope==='web'&&!body.webConfigured)setStatus('web_not_configured');}else setStatus(body.status??'unavailable');}}).catch(()=>{if(!abort.signal.aborted)setStatus('unavailable');});
   return()=>abort.abort();
  },[page,scope]);
  const send=async(text:string)=>{
@@ -71,7 +71,7 @@ function Panel({page,summary,close,scope,setScope}:{page:PageInfo|null;summary:b
   setTurns(t=>[...t.slice(-9),{question:text}]);setLoading(true);setStatus(null);setCancelled(false);setMessage('');
   try{
    const r=await fetch('/api/assistant/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text,contextId:context.contextId,requestId:crypto.randomUUID()}),signal:abort.signal});
-   const body=await r.json();if(sequence.current!==id||abort.signal.aborted)return;
+   const body=await r.json() as Answer;if(sequence.current!==id||abort.signal.aborted)return;
    if(r.ok&&body.context)setTurns(t=>t.map((turn,index)=>index===t.length-1?{...turn,result:body}:turn));else setStatus(body.status??'unavailable');
   }catch{if(!abort.signal.aborted&&sequence.current===id)setStatus('unavailable');}
   finally{if(sequence.current===id){busy.current=false;setLoading(false);}}
@@ -83,9 +83,9 @@ function Panel({page,summary,close,scope,setScope}:{page:PageInfo|null;summary:b
  const scopeLabels:Record<Scope,string>={page_only:zh?'本页':'Page',site_only:zh?'全站':'Site',web:zh?'联网':'Web'};
  return <dialog ref={dialog} className="assistant-panel" aria-labelledby="assistant-title" onCancel={close} onKeyDown={e=>{if(e.key!=='Tab')return;const nodes=Array.from(e.currentTarget.querySelectorAll<HTMLElement>('button:not(:disabled),select:not(:disabled),textarea,a[href],summary,[tabindex="0"]')).filter(node=>node.getClientRects().length>0);const first=nodes[0],last=nodes.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}}}>
   <header className="assistant-heading"><h2 id="assistant-title">{zh?'AI 助手':'AI assistant'}</h2><div className="assistant-heading-actions">{turns.length>0&&<button className="icon-button" aria-label={zh?'清空对话':'Clear conversation'} title={zh?'清空对话':'Clear conversation'} disabled={loading} onClick={()=>{setTurns([]);setStatus(null);setCancelled(false);input.current?.focus();}}><Trash2 size={17}/></button>}<button className="icon-button" aria-label={zh?'关闭助手':'Close assistant'} onClick={close}><X size={20}/></button></div></header>
-  <div className="assistant-context"><span className="assistant-page" title={page?.title}>{zh?'本页：':'Page: '}{page?.title??(zh?'暂无资料':'No evidence')}</span><div className="assistant-scopes" role="group" aria-label={zh?'资料范围':'Evidence scope'}>{modes.map(mode=><button key={mode} type="button" aria-pressed={scope===mode} disabled={loading} onClick={()=>setScope(mode)}>{scopeLabels[mode]}</button>)}</div></div>
+  <div className="assistant-context"><span className="assistant-page" title={page?.title}>{zh?'本页：':'Page: '}{page?.title??(zh?'暂无资料':'No evidence')}</span><div className="assistant-scopes" data-scope={scope} role="group" aria-label={zh?'资料范围':'Evidence scope'}><i className="assistant-scope-slider" aria-hidden="true"/>{modes.map(mode=><button key={mode} type="button" aria-pressed={scope===mode} disabled={loading} onClick={()=>setScope(mode)}>{scopeLabels[mode]}</button>)}</div></div>
   <div ref={scroll} className="assistant-conversation" onScroll={e=>{const el=e.currentTarget;followBottom.current=el.scrollHeight-el.scrollTop-el.clientHeight<48;}} tabIndex={0} aria-label={zh?'对话内容':'Conversation'}>
-   {!turns.length&&<div className="assistant-suggestions">{suggestions.map(q=><button key={q} disabled={!context||loading} onClick={()=>{setMessage(q);input.current?.focus();}}>{q}</button>)}</div>}
+   {!turns.length&&<div className="assistant-welcome"><span className="assistant-spark" aria-hidden="true">✧</span><h3>{zh?'与围场对话。':'A conversation with the paddock.'}</h3><p>{zh?'从本页开始，沿着证据追问。':'Start with this page. Follow the evidence.'}</p><div className="assistant-suggestions">{suggestions.map(q=><button key={q} disabled={!context||loading} onClick={()=>{setMessage(q);input.current?.focus();}}><span>{q}</span><ArrowUpRight size={16}/></button>)}</div></div>}
    {turns.map((turn,i)=><article className="assistant-turn" key={i}><p className="assistant-question">{turn.question}</p>{turn.result&&<><div className="assistant-answer">{turn.result.answer?<CitedAnswer result={turn.result}/>:labels[turn.result.status][zh?0:1]}</div>{(turn.result.sources.length>0||turn.result.search)&&<details className="assistant-sources"><summary>{zh?'来源':'Sources'} · {turn.result.sources.length}</summary>{turn.result.search&&<p className="assistant-note">{zh?'检索于：':'Retrieved: '}{dateLabel(turn.result.search.searchedAt)}</p>}{turn.result.sources.map(s=><div key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{s.title} ↗</a><small>{s.kind==='web'?<>{s.publisher} · {s.publishedAt?(zh?'发布于：':'Published: ')+dateLabel(s.publishedAt):(zh?'未提供发布日期':'Publication date unavailable')}</>:s.dataAsOf&&dateLabel(s.dataAsOf)}</small><p>{s.text}</p></div>)}</details>}{turn.result.warnings.length>0&&<p className="assistant-note assistant-warning" title={turn.result.warnings.join(' ')}>{briefWarning(turn.result.warnings,zh)}</p>}</>}</article>)}
    <div role="status" aria-live="polite" className="assistant-state">{loading&&<RaceLights compact/>}{loading?(zh?'思考中…':'Thinking…'):status?labels[status][zh?0:1]:cancelled?(zh?'已取消，已发出的请求仍可能计次':'Cancelled. Sent requests may still count.'):null}</div>
    {(status==='data_stale'||last?.status==='data_stale')&&<button className="outline-button" onClick={()=>{router.refresh();close();}}>{zh?'刷新页面':'Refresh page'}</button>}

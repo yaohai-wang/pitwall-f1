@@ -14,7 +14,7 @@ export const safeSource=(url:string)=>{try{const u=new URL(url);return u.protoco
 export async function resolvePage(pageId:string,raw:LiveSnapshot):Promise<PageContext|null>{
  if(pageId.length>500||!/^\/(zh|en)\//.test(pageId)||pageId.includes('#'))return null;
  const u=new URL(pageId,'http://localhost'),parts=u.pathname.split('/').filter(Boolean),locale=parts[0] as 'zh'|'en';
- if([...u.searchParams.keys()].some(k=>!['type','round','q','team','category'].includes(k)))return null;
+ if([...u.searchParams.keys()].some(k=>!['type','round','q','team','category','view','session','limit'].includes(k)))return null;
  const snapshot=localizedSnapshot(raw,locale),{data}=snapshot,zh=locale==='zh';
  const teamId=parts[1]==='teams'?parts[2]:undefined;
  if(teamId&&!data.constructors.some(c=>teamSlug(c.Constructor.constructorId)===teamId))return null;
@@ -69,3 +69,6 @@ export function retrieve(question:string,evidence:Evidence[],pageOnly:boolean){
  const selected=pageOnly?scored:scored.filter(e=>e.score>0);
  let size=0;return selected.filter(({e})=>{if(size+e.text.length>16000)return false;size+=e.text.length;return true;}).slice(0,6).map(x=>x.e);
 }
+
+// Hosted AI remains disabled until the separate deployment gate.
+export const resolveAssistantPage=resolvePage;

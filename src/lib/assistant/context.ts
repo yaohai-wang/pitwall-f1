@@ -16,7 +16,7 @@ export const safeSource=(url:string)=>{try{const u=new URL(url);return u.protoco
 export async function resolvePage(pageId:string,raw:LiveSnapshot):Promise<PageContext|null>{
  if(pageId.length>500||!/^\/(zh|en)\//.test(pageId)||pageId.includes('#'))return null;
  const u=new URL(pageId,'http://localhost'),parts=u.pathname.split('/').filter(Boolean),locale=parts[0] as 'zh'|'en';
- if([...u.searchParams.keys()].some(k=>!['type','round','q','team','category'].includes(k)))return null;
+ if([...u.searchParams.keys()].some(k=>!['type','round','q','team','category','view','session','limit'].includes(k)))return null;
  const snapshot=localizedSnapshot(raw,locale),{data}=snapshot,zh=locale==='zh';
  const teamId=parts[1]==='teams'?parts[2]:undefined;
  if(teamId&&!data.constructors.some(c=>teamSlug(c.Constructor.constructorId)===teamId))return null;
@@ -71,7 +71,7 @@ export async function resolveAssistantPage(pageId:string,raw:LiveSnapshot):Promi
  const local=await resolvePage(pageId,raw);if(local)return local;
  if(!webEnabled()||pageId.length>500||!/^\/(zh|en)\//.test(pageId)||pageId.includes('#'))return null;
  const u=new URL(pageId,'http://localhost'),parts=u.pathname.split('/').filter(Boolean),locale=parts[0] as 'zh'|'en';
- if([...u.searchParams.keys()].some(k=>!['type','round','race','part','season','q','team','category'].includes(k)))return null;
+ if([...u.searchParams.keys()].some(k=>!['type','round','race','part','season','q','team','category','view','session','limit','rule'].includes(k)))return null;
  const labels:Record<string,[string,string]>={home:['围场首页','Home'],teams:['车队','Teams'],upgrades:['赛车升级','Car upgrades'],championship:['冠军预测','Championship forecast'],calendar:['赛季赛历','Race calendar'],rules:['赛事规则','Rules'],methodology:['方法与数据','Methodology']};
  let title:string;
  if(parts[1]==='teams'&&parts[2]){
