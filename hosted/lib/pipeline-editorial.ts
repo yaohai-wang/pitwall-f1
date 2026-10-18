@@ -23,7 +23,10 @@ export async function editorialStep(t:PipelineTask):Promise<PipelineTask|null>{c
   const urls=await get<string[]>(t.run,'news-urls'),url=urls[i];const source:{url:string;title?:string;description?:string;publishedAt?:string;imageUrl?:string}={url};
   await scan(url,text=>{for(const [field,name] of [['title','og:title'],['description','description'],['imageUrl','og:image']] as const){if(!source[field])source[field]=decode(text.match(new RegExp('<meta[^>]+(?:property|name)="'+name+'"[^>]+content="([^"]+)"'))?.[1]??'')||undefined;}source.publishedAt??=text.match(/"datePublished":"([^"]+)"/)?.[1];return !!(source.title&&source.description&&source.imageUrl&&source.publishedAt);});
   if(!source.title||!source.description||!source.imageUrl||!source.publishedAt||!Number.isFinite(Date.parse(source.publishedAt))||Date.parse(source.publishedAt)>Date.now()||new URL(source.imageUrl).hostname!=='media.formula1.com')throw Error('invalid_news_metadata');
-  await put(t.run,'news-item:'+String(i).padStart(3,'0'),{source,sourceHash:hash(JSON.stringify(source)),fetchedAt:t.started});return i+1<urls.length?{...t,index:i+1}:next(t,'news-merge');
+  // Match the repository source contract's stable field order. Stream arrival
+  // order must never make unchanged evidence look like a changed source.
+  const canonical={url:source.url,title:source.title,description:source.description,publishedAt:source.publishedAt,imageUrl:source.imageUrl};
+  await put(t.run,'news-item:'+String(i).padStart(3,'0'),{source:canonical,sourceHash:hash(JSON.stringify(canonical)),fetchedAt:t.started});return i+1<urls.length?{...t,index:i+1}:next(t,'news-merge');
  }
  if(t.stage==='news-merge'){
   const urls=await get<string[]>(t.run,'news-urls'),old=await live<{checkedAt:string;candidates:NewsCandidate[];failures:unknown[]}>('news-candidates.json'),saved=await live<{checkedAt:string;status:string;articles:PaddockArticle[]}>('news.json'),map=new Map(old.candidates.map(c=>[c.source.url,c]));let changed=false,reviewedChanged=false;

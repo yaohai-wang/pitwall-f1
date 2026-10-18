@@ -81,6 +81,13 @@ export async function pipelineStep(t:PipelineTask):Promise<PipelineTask|null>{
  if(t.stage==='validate'){
   const data=await get<LiveData>(t.run,'compact'),standing=await get<{round:string}>(t.run,'constructors');
   if(String(data.round)!==standing.round||Number(data.races.at(-1)?.round)!==data.round||data.sprints.some(r=>Number(r.round)>data.round))throw Error('inconsistent_cutoff');validateSeason(data);
+  return next(t,'data-compare');
+ }
+ if(t.stage==='data-compare'){
+  // Compare canonical source JSON inside D1 before spending Queue deliveries on
+  // hashing an unchanged season. A model/count change still recomputes it.
+  const row=await database().prepare("SELECT json_remove(a.body,'$.fetchedAt')=json_remove(json_extract(b.body,'$.data'),'$.fetchedAt') AS unchanged,json_extract(b.body,'$.prediction.modelVersion') AS model,json_extract(b.body,'$.prediction.simulations') AS simulations FROM pipeline_artifacts a,live_pointer l JOIN publications p ON p.version=l.version JOIN data_blobs b ON b.hash=json_extract(p.manifest,'$.\"snapshot.json\"') WHERE a.run_id=? AND a.key='data' AND l.id='live'").bind(t.run).first<{unchanged:number;model:string;simulations:number}>();
+  if(row?.unchanged&&row.model===MODEL_VERSION&&row.simulations===SIMULATIONS)return t.daily?next(t,'news-index'):null;
   return next(t,'data-hash');
  }
  if(t.stage==='data-hash'){
@@ -144,6 +151,6 @@ export {get as stageGet,put as stagePut,live as liveFile,blob as stageBlob,publi
 export async function runPipelineTask(task:PipelineTask,queue:Queue){
  const now=Date.now(),claim=await database().prepare("INSERT INTO pipeline_tasks(id,run_id,state,lease,created_at) VALUES(?,?,'running',?,?) ON CONFLICT(id) DO UPDATE SET state='running',lease=excluded.lease WHERE pipeline_tasks.state<>'done' AND pipeline_tasks.lease<? RETURNING id").bind(id(task),task.run,now+55000,task.started,now).first();
  if(!claim){const r=await database().prepare('SELECT state FROM pipeline_tasks WHERE id=?').bind(id(task)).first<{state:string}>();if(r?.state==='done')return;throw Error('task_busy');}
- try{const following=await pipelineStep(task);if(following)await enqueue(following,queue);await database().prepare("UPDATE pipeline_tasks SET state='done',lease=0,error=NULL WHERE id=?").bind(id(task)).run();console.log(json({job:'free-pipeline',stage:task.stage,state:'complete',run:task.run}));}
+ try{const following=await pipelineStep(task);if(following)await enqueue(following,queue);await database().prepare("UPDATE pipeline_tasks SET state='done',lease=0,error=NULL WHERE id=?").bind(id(task)).run();console.log(json({job:'free-pipeline',stage:task.stage,index:task.index??0,offset:task.offset??0,state:'complete',run:task.run}));}
  catch(error){await database().prepare("UPDATE pipeline_tasks SET state='failed',lease=0,error=? WHERE id=?").bind(error instanceof Error?error.message:'stage_failed',id(task)).run();throw error;}
 }

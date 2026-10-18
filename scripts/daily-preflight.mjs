@@ -1,6 +1,7 @@
 import {readFile,writeFile,rename} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {pathToFileURL} from 'node:url';
+import {readMaintenance} from './maintenance-client.mjs';
 export const dailyFingerprint=summary=>createHash('sha256').update(JSON.stringify(['snapshot.json','news-candidates.json','fia-candidates.json'].map(k=>[k,summary.manifest[k]??null]))).digest('hex');
 export async function checkDaily({origin,token,previous=null,fetchImpl=fetch,publishEnabled=false}){
  if(process.env.PAID_AI_DISABLED!=='1')throw Error('Daily commands require PAID_AI_DISABLED=1');
@@ -10,7 +11,7 @@ export async function checkDaily({origin,token,previous=null,fetchImpl=fetch,pub
  const summary=await read('/api/maintenance?summary=1'),fingerprint=dailyFingerprint(summary);
  if(summary.failure&&summary.failure.run_id!==previous?.reportedFailure) return {state:'source_failure',summary,fingerprint};
  if(previous?.fingerprint===fingerprint&&!(publishEnabled&&previous.publicationPending))return {state:'unchanged',fingerprint,version:summary.version};
- const source=await read('/api/maintenance');
+ const source=await readMaintenance(origin,headers,fetchImpl);
  if(source.version!==summary.version)throw Error('source_revision_conflict');
  if(!source.data?.['snapshot.json']?.hash)throw Error('missing_online_snapshot');
  return {state:'review_required',fingerprint,version:source.version,summary,source};

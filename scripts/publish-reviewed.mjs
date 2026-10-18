@@ -3,6 +3,7 @@ import {readFile,readdir,writeFile} from 'node:fs/promises';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
+import {readMaintenance} from './maintenance-client.mjs';
 import {reviewedCommentary,validateAnalysis} from '../src/lib/live/editorial-record.mjs';
 if(process.env.PAID_AI_DISABLED!=='1')throw Error('PAID_AI_DISABLED=1 required for daily publication');
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -27,9 +28,7 @@ if(!process.argv.includes('--publish')){
  const origin=process.env.F1_PUBLIC_ORIGIN??'https://f1.youkai-ou.com',token=process.env.F1_UPDATE_TOKEN;
  if(origin!=='https://f1.youkai-ou.com'||!token||token.length<32)throw Error('Publication is not configured');
  const headers={Authorization:'Bearer '+token,'Content-Type':'application/json'};
- const old=await fetch(origin+'/api/maintenance',{headers,signal:AbortSignal.timeout(30000)});
- if(!old.ok)throw Error('Cannot read live revision: '+old.status);
- const current=await old.json();
+ const current=await readMaintenance(origin,headers);
  if(!prepared||prepared.source.version!==current.version)throw Error('Online version changed or preflight missing; read and review again');
  const baseline=prepared.source.data['snapshot.json'];if(current.data['snapshot.json'].hash!==baseline.hash||current.data['snapshot.json'].prediction.simulations!==baseline.prediction.simulations)throw Error('Online forecast changed');
  for(const doc of current.data['upgrades.json'].documents){

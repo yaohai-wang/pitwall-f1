@@ -11,15 +11,19 @@ const manifestFor=(data:DataSet)=>Object.fromEntries(Object.entries(data).map(([
 export const seedVersion=initialManifest.version;
 export const seedManifest=initialManifest.manifest;
 export function database(){if(!env.DB)throw Error('Database unavailable');return env.DB;}
-// Serve already validated JSON without parsing and re-serializing every record.
-export async function currentJson(){
- const p=await database().prepare("SELECT p.version,p.manifest,p.created_at FROM live_pointer l JOIN publications p ON p.version=l.version WHERE l.id='live'").first<{version:string;manifest:string;created_at:string}>();
- const manifest:Record<string,string>=p?JSON.parse(p.manifest):seedManifest;
- const changed=Object.values(manifest).filter(h=>!Object.values(seedManifest).includes(h));
- const bodies=new Map<string,string>();
- if(changed.length){const rows=await database().prepare('SELECT hash,body FROM data_blobs WHERE hash IN (SELECT value FROM json_each(?))').bind(JSON.stringify(changed)).all<{hash:string;body:string}>();for(const r of rows.results)bodies.set(r.hash,r.body);}
- const entries=Object.entries(manifest).map(([key,hash])=>{const body=hash===(seedManifest as Record<string,string>)[key]?(seedBodies as Record<string,string>)[key]:bodies.get(hash);if(!body)throw Error('Incomplete publication');return JSON.stringify(key)+':'+body;});
- return '{"version":'+JSON.stringify(p?.version??seedVersion)+',"updatedAt":'+JSON.stringify(p?.created_at??null)+',"manifest":'+JSON.stringify(manifest)+',"data":{'+entries.join(',')+'}}';
+export async function publicationSnapshot(){
+ const row=await database().prepare("SELECT json_object('hash',json_extract(b.body,'$.hash'),'prediction',json_object('modelVersion',json_extract(b.body,'$.prediction.modelVersion'),'simulations',json_extract(b.body,'$.prediction.simulations')),'data',json_object('sourceId',json_extract(b.body,'$.data.sourceId'),'constructors',json_extract(b.body,'$.data.constructors'),'drivers',json_extract(b.body,'$.data.drivers'),'schedule',json_extract(b.body,'$.data.schedule'))) AS body FROM live_pointer l JOIN publications p ON p.version=l.version JOIN data_blobs b ON b.hash=json_extract(p.manifest,'$.\"snapshot.json\"') WHERE l.id='live'").first<{body:string}>();
+ return row?JSON.parse(row.body):seed['snapshot.json'];
+}
+export async function readMaintenanceChunk(key:string,version:string,offset:number){
+ const size=32768,path='$.'+JSON.stringify(key);
+ const row=await database().prepare("SELECT p.version,json_extract(p.manifest,?) AS hash,substr(b.body,?,?) AS chunk,length(b.body) AS length FROM live_pointer l JOIN publications p ON p.version=l.version LEFT JOIN data_blobs b ON b.hash=json_extract(p.manifest,?) WHERE l.id='live'").bind(path,offset+1,size,path).first<{version:string;hash:string|null;chunk:string|null;length:number|null}>();
+ if((row?.version??seedVersion)!==version)throw Error('conflict');
+ const hash=row?row.hash:(seedManifest as Record<string,string>)[key];if(!hash)throw Error('missing_file');
+ let chunk=row?.chunk,length=row?.length;
+ if(hash===(seedManifest as Record<string,string>)[key]){const body=(seedBodies as Record<string,string>)[key];length=body.length;chunk=body.slice(offset,offset+size);}
+ if(chunk===null||chunk===undefined||length===null||length===undefined||offset>length)throw Error('missing_file');
+ return {version,key,chunk,nextOffset:offset+size<length?offset+size:null};
 }
 export async function publishPatch(patch:DataSet,expectedVersion:string,reviewer:string){
  const db=database(),p=await db.prepare("SELECT p.version,p.manifest,p.created_at FROM live_pointer l JOIN publications p ON p.version=l.version WHERE l.id='live'").first<{version:string;manifest:string;created_at:string}>();

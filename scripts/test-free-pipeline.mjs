@@ -54,7 +54,7 @@ try{
  const noChangeStages=await runExtra('start','no-change');assert(noChangeStages<100);assert.equal(await version(),initialVersion);
  await runExtra('news-index','news-check');await runExtra('fia-index','fia-check');
  const beforeFailure=await version();sourceFailure=true;const failed=await mf.dispatchFetch('http://local.test/task',{method:'POST',body:JSON.stringify({run:'failed-source',stage:'race-fetch',started:new Date().toISOString()})});assert.equal(failed.status,500);assert.equal(await version(),beforeFailure);sourceFailure=false;
- const currentAll=await(await mf.dispatchFetch('http://local.test/current')).json();assert.equal(Object.keys(currentAll.data).length,Object.keys(initial).length);
+ const currentAll=await(await mf.dispatchFetch('http://local.test/current')).json();assert.equal(Object.keys(currentAll.data).length,Object.keys(initial).length);assert.deepEqual(currentAll.data['news.json'],initial['news.json'],'Unchanged source fields must preserve reviewed hashes and published news');
  const manifest=await(await mf.dispatchFetch('http://local.test/api/public/manifest')).json();assert(!manifest.files['news-candidates.json']);
  const duplicate=await mf.dispatchFetch('http://local.test/task',{method:'POST',body:JSON.stringify({run:'no-change',stage:'start',started:'2026-10-18T03:00:00.000Z'})});assert.equal((await duplicate.json()).next,null);
  assert.equal(openAICalls,0);

@@ -5,7 +5,7 @@
   "localCloudOnlyGuard": true,
   "noChange": {
     "requests": 1,
-    "elapsedMs": 136.507,
+    "elapsedMs": 23.557083000000006,
     "pdfReads": 0,
     "writes": 0
   },

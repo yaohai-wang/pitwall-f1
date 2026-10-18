@@ -12924,5 +12924,371 @@
       }
     ],
     "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:12:35.639Z",
+    "cpuMs": 3,
+    "wallMs": 1520,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:12:37.259Z",
+    "cpuMs": 3,
+    "wallMs": 1454,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:12:38.811Z",
+    "cpuMs": 1,
+    "wallMs": 771,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "failed",
+        "reason": "source_http_429"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:40.385Z",
+    "cpuMs": 2,
+    "wallMs": 1337,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:41.823Z",
+    "cpuMs": 1,
+    "wallMs": 712,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-assemble",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:42.632Z",
+    "cpuMs": 2,
+    "wallMs": 1422,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:44.153Z",
+    "cpuMs": 2,
+    "wallMs": 1518,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:45.769Z",
+    "cpuMs": 1,
+    "wallMs": 678,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-assemble",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:46.546Z",
+    "cpuMs": 3,
+    "wallMs": 1453,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:48.097Z",
+    "cpuMs": 2,
+    "wallMs": 1879,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:50.129Z",
+    "cpuMs": 2,
+    "wallMs": 1594,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:51.823Z",
+    "cpuMs": 2,
+    "wallMs": 1435,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-fetch",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:53.356Z",
+    "cpuMs": 1,
+    "wallMs": 694,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "race-assemble",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:54.147Z",
+    "cpuMs": 1,
+    "wallMs": 707,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "data",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:54.951Z",
+    "cpuMs": 1,
+    "wallMs": 685,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "compact",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:55.734Z",
+    "cpuMs": 4,
+    "wallMs": 1039,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "validate",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:13:56.873Z",
+    "cpuMs": 5,
+    "wallMs": 1077,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "queue": "pitwall-f1-free-stages",
+    "logs": [
+      {
+        "job": "free-pipeline",
+        "stage": "data-hash",
+        "state": "complete",
+        "run": "2026-10-18T04:07:start"
+      }
+    ],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:15:36.791Z",
+    "cpuMs": 3,
+    "wallMs": 42,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "path": "/api/public/manifest",
+    "status": 200,
+    "logs": [],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:15:37.080Z",
+    "cpuMs": 3,
+    "wallMs": 44,
+    "outcome": "ok",
+    "version": "1285f23d-9d21-4e14-ace8-e8ffa5a86bdb",
+    "path": "/api/public/blob/REDACTED",
+    "status": 200,
+    "logs": [],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:15:49.579Z",
+    "cpuMs": 5,
+    "wallMs": 29,
+    "outcome": "ok",
+    "version": "a2c76ede-4ae7-45a1-9e03-9f54e43614bc",
+    "path": "/api/public/manifest",
+    "status": 200,
+    "logs": [],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:15:49.775Z",
+    "cpuMs": 3,
+    "wallMs": 76,
+    "outcome": "ok",
+    "version": "a2c76ede-4ae7-45a1-9e03-9f54e43614bc",
+    "path": "/api/public/blob/REDACTED",
+    "status": 200,
+    "logs": [],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:16:49.153Z",
+    "cpuMs": 2,
+    "wallMs": 43,
+    "outcome": "ok",
+    "version": "a2c76ede-4ae7-45a1-9e03-9f54e43614bc",
+    "path": "/api/maintenance",
+    "status": 200,
+    "logs": [],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:16:49.285Z",
+    "cpuMs": 14,
+    "wallMs": 80,
+    "outcome": "ok",
+    "version": "a2c76ede-4ae7-45a1-9e03-9f54e43614bc",
+    "path": "/api/maintenance",
+    "status": 200,
+    "logs": [],
+    "exceptions": []
+  },
+  {
+    "at": "2026-10-18T04:16:49.416Z",
+    "cpuMs": 0,
+    "wallMs": 0,
+    "outcome": "ok",
+    "version": "a2c76ede-4ae7-45a1-9e03-9f54e43614bc",
+    "path": "/api/.env",
+    "status": 404,
+    "logs": [],
+    "exceptions": []
   }
 ]
