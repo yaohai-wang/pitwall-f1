@@ -1,0 +1,287 @@
+{
+  "at": "2026-10-18T03:42:07.804Z",
+  "settings": {
+    "default_usage_model": "standard",
+    "green_compute": false
+  },
+  "subscriptions": {
+    "error": "{\"path\":\"/accounts/f5c941e8407c2fb31aef20b32bcbc0f2/subscriptions\",\"status\":403,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\",\"documentation_url\":\"https://developers.cloudflare.com/api/resources/accounts/subresources/subscriptions/methods/get\"}]}"
+  },
+  "workers": [
+    {
+      "created_on": "2026-10-12T00:06:26.145856Z",
+      "modified_on": "2026-10-17T07:01:24.504669Z",
+      "id": "ideal-life-home-preview",
+      "tag": "b49517bd0c884fb4a9dec78a47400166",
+      "tags": [
+        "cf:service=ideal-life-home-local",
+        "cf:environment=preview"
+      ],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": true,
+      "has_modules": true,
+      "etag": "b8a6190189638ba3ccc7161bb2b23413559934d551ed2c1c2e89bc683d7092e8",
+      "handlers": [
+        "fetch"
+      ],
+      "named_handlers": [
+        {
+          "name": "LifeState",
+          "handlers": [
+            "class"
+          ]
+        }
+      ],
+      "last_deployed_from": "wrangler",
+      "migration_tag": "v1",
+      "compatibility_date": "2026-10-01",
+      "compatibility_flags": [
+        "nodejs_compat"
+      ],
+      "usage_model": "standard",
+      "routes": null
+    },
+    {
+      "created_on": "2026-10-12T00:36:37.230287Z",
+      "modified_on": "2026-10-17T07:03:59.4598Z",
+      "id": "ideal-life-home-production",
+      "tag": "45815ac624c74a9b8b9654b4c2e9f08a",
+      "tags": [
+        "cf:service=ideal-life-home-local",
+        "cf:environment=production"
+      ],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": true,
+      "has_modules": true,
+      "etag": "b8a6190189638ba3ccc7161bb2b23413559934d551ed2c1c2e89bc683d7092e8",
+      "handlers": [
+        "fetch"
+      ],
+      "named_handlers": [
+        {
+          "name": "LifeState",
+          "handlers": [
+            "class"
+          ]
+        }
+      ],
+      "last_deployed_from": "wrangler",
+      "migration_tag": "v1",
+      "compatibility_date": "2026-10-01",
+      "compatibility_flags": [
+        "nodejs_compat"
+      ],
+      "usage_model": "standard",
+      "routes": null
+    },
+    {
+      "created_on": "2026-10-11T11:17:26.94736Z",
+      "modified_on": "2026-10-11T12:20:04.278316Z",
+      "id": "kai-desk-chat",
+      "tag": "aec74f2f52684f84962a82adabc6ad9c",
+      "tags": [],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": false,
+      "has_modules": true,
+      "etag": "ec55c9719188d190f4117e37ac3b98ef1d3ab699614ed3757e1fc8170c77920e",
+      "handlers": [
+        "fetch"
+      ],
+      "named_handlers": [
+        {
+          "name": "allowedOrigin",
+          "handlers": [
+            "class"
+          ]
+        },
+        {
+          "name": "createWorker",
+          "handlers": [
+            "class"
+          ]
+        }
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2026-10-01",
+      "usage_model": "standard",
+      "routes": null
+    },
+    {
+      "created_on": "2026-10-11T12:58:07.324158Z",
+      "modified_on": "2026-10-13T02:39:17.71099Z",
+      "id": "kai-portfolio-api",
+      "tag": "081850c53131493c939bf935c17b1825",
+      "tags": [],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": false,
+      "has_modules": true,
+      "etag": "96561493dcbfce6fdbeedaf546837cb2583286b908f587b1c787543352538984",
+      "handlers": [
+        "fetch"
+      ],
+      "named_handlers": [
+        {
+          "name": "allowedOrigin",
+          "handlers": [
+            "class"
+          ]
+        },
+        {
+          "name": "createWorker",
+          "handlers": [
+            "class"
+          ]
+        }
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2026-10-01",
+      "usage_model": "standard",
+      "routes": null
+    },
+    {
+      "created_on": "2026-10-11T12:57:29.288428Z",
+      "modified_on": "2026-10-13T02:34:27.539146Z",
+      "id": "kai-portfolio-api-dev",
+      "tag": "11a7f454399b4982b5f30aa24bee1128",
+      "tags": [],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": false,
+      "has_modules": true,
+      "etag": "96561493dcbfce6fdbeedaf546837cb2583286b908f587b1c787543352538984",
+      "handlers": [
+        "fetch"
+      ],
+      "named_handlers": [
+        {
+          "name": "allowedOrigin",
+          "handlers": [
+            "class"
+          ]
+        },
+        {
+          "name": "createWorker",
+          "handlers": [
+            "class"
+          ]
+        }
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2026-10-01",
+      "usage_model": "standard",
+      "routes": null
+    }
+  ],
+  "databases": [],
+  "queues": [],
+  "zones": [
+    {
+      "id": "86e06a3861bbe136594e44e7176f7cec",
+      "name": "youkai-ou.com",
+      "status": "active",
+      "paused": false,
+      "type": "full",
+      "development_mode": 0,
+      "name_servers": [
+        "izabella.ns.cloudflare.com",
+        "sonny.ns.cloudflare.com"
+      ],
+      "original_name_servers": null,
+      "original_registrar": null,
+      "original_dnshost": null,
+      "modified_on": "2026-10-11T12:58:36.766193Z",
+      "created_on": "2026-10-11T12:58:36.308940Z",
+      "activated_on": "2026-10-11T12:58:36.671493Z",
+      "vanity_name_servers": [],
+      "vanity_name_servers_ips": null,
+      "meta": {
+        "step": 4,
+        "custom_certificate_quota": 0,
+        "page_rule_quota": 3,
+        "phishing_detected": false
+      },
+      "owner": {
+        "id": null,
+        "type": "user",
+        "email": null
+      },
+      "account": {
+        "id": "f5c941e8407c2fb31aef20b32bcbc0f2",
+        "name": "Xxcsyar@gmail.com's Account"
+      },
+      "tenant": {
+        "id": null,
+        "name": null
+      },
+      "tenant_unit": {
+        "id": null
+      },
+      "permissions": [
+        "#worker:edit",
+        "#worker:read",
+        "#d1:edit",
+        "#organization:read",
+        "#organization:edit",
+        "#analytics:read",
+        "#zone:read",
+        "#member:read"
+      ],
+      "plan": {
+        "id": "0feeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "name": "Free Website",
+        "price": 0,
+        "currency": "USD",
+        "frequency": "",
+        "is_subscribed": false,
+        "can_subscribe": false,
+        "legacy_id": "free",
+        "legacy_discount": false,
+        "externally_managed": false
+      }
+    }
+  ],
+  "domains": [
+    {
+      "id": "b34c24de153b0f1d1e1bcbc78ff718c1d4c64240",
+      "zone_id": "86e06a3861bbe136594e44e7176f7cec",
+      "zone_name": "youkai-ou.com",
+      "hostname": "home.youkai-ou.com",
+      "service": "ideal-life-home-production",
+      "environment": "production",
+      "cert_id": "e1a4fb97-806e-41ad-9ee5-ecdae42cbd1a",
+      "previews_enabled": false,
+      "enabled": true
+    }
+  ],
+  "schedules": [
+    {
+      "worker": "ideal-life-home-preview",
+      "schedules": []
+    },
+    {
+      "worker": "ideal-life-home-production",
+      "schedules": []
+    },
+    {
+      "worker": "kai-desk-chat",
+      "schedules": []
+    },
+    {
+      "worker": "kai-portfolio-api",
+      "schedules": []
+    },
+    {
+      "worker": "kai-portfolio-api-dev",
+      "schedules": []
+    }
+  ]
+}

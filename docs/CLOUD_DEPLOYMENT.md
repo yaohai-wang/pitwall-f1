@@ -2,7 +2,7 @@
 
 用户已确认继续使用 Workers Free 部署、绑定 f1.youkai-ou.com、开启定时任务，并在验收后开启 Luna 助手。未配置 Git 远程仓库；用户后续明确要求跳过推送，只作本地提交。主站不变，不购买套餐。
 
-当前仍未部署。现有 OAuth 缺少 D1、zone/routes、Queues 和 tail 权限，需打开最小权限授权页后由用户点击允许。下文此前暂停边界已由本次明确授权取代。最新本地证据见 [部署前核验](PREDEPLOY_VALIDATION_2026-10-18.md)。
+2026-10-18 用户已完成最小权限 OAuth，Wrangler 返回登录成功。已创建专用 D1 `pitwall-f1-data`（`6d705c6d-68a6-4780-98a6-e6717dd5d0e9`）并应用 0000–0004 共五项迁移，已创建 `pitwall-f1-free-stages` Queue（24 小时保留）。账户现有五个 Worker 的 Cron 合计为零；本项目计划增加一个。未购买或升级套餐。订阅列表 API 因无账单读取权限返回 403，域名的 Free Website 不能作为 Workers 套餐证明；保留这一核验限制。更新 D1 绑定后的构建通过，目前尚未部署 Worker。下文此前暂停边界已由本次明确授权取代。最新本地证据见 [部署前核验](PREDEPLOY_VALIDATION_2026-10-18.md)。
 
 共享额度启用顺序：先在忽略的根 .env.local 设 ASSISTANT_CLOUD_ONLY=true 并重启本地站点，阻断本地真实付费调用；以该环境运行 scripts/prepare-cloud-budget.mjs，生成忽略的 tmp/deploy/import-budget.sql；通过 Wrangler 向生产 D1 执行此 SQL，核对 ai_budget 与 assistant_budget_authority。SQL 只提高到已有用量的下限，不清零、不解封。未初始化共享权威时助手硬拒绝。2026-10-18 的已有用量为 8，不能为了真实问答验收清零；需等待 UTC 日期自然切换。
 
