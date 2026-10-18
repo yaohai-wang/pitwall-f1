@@ -26,7 +26,7 @@ export async function enqueue(task:PipelineTask,queue:Queue){
  const day=new Date().toISOString().slice(0,10),limit=await database().prepare('INSERT INTO pipeline_daily(day,messages) VALUES(?,1) ON CONFLICT(day) DO UPDATE SET messages=messages+1 WHERE messages<? RETURNING messages').bind(day,DAILY_MESSAGE_LIMIT).first();
  if(!limit)throw Error('free_queue_daily_cap');await queue.send(task);
 }
-async function fetchSource(url:string,headers:Record<string,string>={}){const u=new URL(url);if(u.protocol!=='https:'||!['api.jolpi.ca','www.formula1.com','www.fia.com'].includes(u.hostname))throw Error('source_not_allowed');const r=await fetch(u,{signal:AbortSignal.timeout(20000),headers:{...headers,'User-Agent':'PitwallIntelligence/0.3 (public source collector)'}});if(!r.ok)throw Error('source_http_'+r.status);return r;}
+async function fetchSource(url:string,headers:Record<string,string>={}){const u=new URL(url);if(u.protocol!=='https:'||!['api.jolpi.ca','www.formula1.com','www.fia.com'].includes(u.hostname))throw Error('source_not_allowed');const r=await fetch(u,{signal:AbortSignal.timeout(u.hostname==='www.fia.com'?60000:20000),headers:{...headers,'User-Agent':'PitwallIntelligence/0.3 (public source collector)'}});if(!r.ok)throw Error('source_http_'+r.status);return r;}
 const endpoints=['driverStandings/','constructorStandings/','','results/','sprint/','qualifying/'];
 const keys=['drivers','constructors','schedule','races','sprints','qualifying'];
 const resultKeys=['','','','Results','SprintResults','QualifyingResults'];

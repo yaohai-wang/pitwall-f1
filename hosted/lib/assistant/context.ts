@@ -68,7 +68,8 @@ export async function siteEvidence(raw:LiveSnapshot,locale:'zh'|'en'){
 
 // A web-only context carries navigation context, never invented page evidence.
 export async function resolveAssistantPage(pageId:string,raw:LiveSnapshot):Promise<PageContext|null>{
- const local=await resolvePage(pageId,raw);if(local)return local;
+ const path=pageId.split('?')[0].split('/').filter(Boolean),module=path[1]==='teams'?(path[3]??'overview'):path[1];
+ const local=['overview','drivers','standings','results','news'].includes(module)?await resolvePage(pageId,raw):null;if(local)return local;
  if(!webEnabled()||pageId.length>500||!/^\/(zh|en)\//.test(pageId)||pageId.includes('#'))return null;
  const u=new URL(pageId,'http://localhost'),parts=u.pathname.split('/').filter(Boolean),locale=parts[0] as 'zh'|'en';
  if([...u.searchParams.keys()].some(k=>!['type','round','race','part','season','q','team','category','view','session','limit','rule'].includes(k)))return null;

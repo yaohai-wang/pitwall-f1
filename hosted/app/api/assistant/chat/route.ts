@@ -1,4 +1,5 @@
 import {allowRequest} from '@/lib/assistant/rate';
+import {budgetUnavailable} from '@/lib/assistant/transport';
 import {randomUUID} from 'node:crypto';
 import {NextRequest,NextResponse} from 'next/server';
 import {configured,enabled,resolveAssistantPage,retrieve,siteEvidence} from '@/lib/assistant/context';
@@ -22,6 +23,7 @@ export async function POST(request:NextRequest){
  }catch{return json({requestId,status:'out_of_scope'},400);}
  if(ticket.scope==='site_only'&&process.env.ASSISTANT_SITE_ENABLED!=='true')return json({requestId,status:'out_of_scope'},403);
  if(ticket.scope==='web'&&!webEnabled())return json({requestId,status:'out_of_scope'},403);
+ const quota=await budgetUnavailable();if(quota)return json({requestId,status:quota});
  const snapshot=await assistantSnapshot(ticket.pageId);if(!snapshot)return json({requestId,status:'unavailable'},503);
  const context=await resolveAssistantPage(ticket.pageId,snapshot.snapshot);
  if(!context||context.version!==ticket.version||context.snapshotId!==ticket.snapshotId)return json({requestId,status:'data_stale'},409);

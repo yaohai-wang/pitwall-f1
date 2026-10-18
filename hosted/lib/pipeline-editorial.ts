@@ -45,7 +45,7 @@ async function editorialStep_news_reviewed(t:PipelineTask):Promise<PipelineTask|
 async function editorialStep_news_publish(t:PipelineTask):Promise<PipelineTask|null>{const i=t.index??0,offset=t.offset??0;await publishArtifacts(t,undefined,['news.json','news-candidates.json']);return null;
 }
 async function editorialStep_fia_index(t:PipelineTask):Promise<PipelineTask|null>{const i=t.index??0,offset=t.offset??0;
-  const options=new Map<string,string>();await scan('https://www.fia.com/documents/formula-1',text=>{for(const m of text.matchAll(/<option value="([^"]*\/event\/[^\"]+)">([^<]+)<\/option>/g))options.set(decode(m[2]),new URL(m[1],'https://www.fia.com').href);return options.size>0&&text.includes('</select>');},2048);if(!options.size)throw Error('fia_index_changed');await put(t.run,'fia-options',[...options]);await put(t.run,'fia-schedule',(await publicationSnapshot()).data.schedule);return next(t,'fia-event');
+  const options=new Map<string,string>();await scan('https://www.fia.com/documents/formula-1',text=>{for(const m of text.matchAll(/<option value="([^"]*\/event\/[^\"]+)">([^<]+)<\/option>/g))options.set(decode(m[2]),new URL(m[1],'https://www.fia.com').href);return options.size>0&&text.indexOf('</select>',text.lastIndexOf('/event/'))>=0;},2048);if(!options.size)throw Error('fia_index_changed');await put(t.run,'fia-options',[...options]);await put(t.run,'fia-schedule',(await publicationSnapshot()).data.schedule);return next(t,'fia-event');
  
 }
 async function editorialStep_fia_event(t:PipelineTask):Promise<PipelineTask|null>{const i=t.index??0,offset=t.offset??0;

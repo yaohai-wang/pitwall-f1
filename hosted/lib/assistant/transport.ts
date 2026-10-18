@@ -15,6 +15,12 @@ export function responseText(body:{status?:string;output?:{type:string;content?:
 // Reserve before the sole outbound call. Failed calls retain their reservation.
 // Explicit authority activation is required: public seed intentionally contains
 // no private budget. Missing activation must never grant a fresh allowance.
+export async function budgetUnavailable(){
+ const day=new Date().toISOString().slice(0,10);
+ const row=await database().prepare("SELECT a.import_day,a.import_attempts,a.import_blocked,b.attempts,b.blocked FROM assistant_budget_authority a LEFT JOIN ai_budget b ON b.day=? WHERE a.id='shared-v1'").bind(day).first<{import_day:string;import_attempts:number;import_blocked:number;attempts:number|null;blocked:number|null}>();
+ if(!row)return 'not_configured';
+ return row.blocked||row.import_day===day&&row.import_blocked||Math.max(row.attempts??0,row.import_day===day?row.import_attempts:0)>=8?'daily_limit':null;
+}
 export async function reserveBudget(){
  const db=database(),day=new Date().toISOString().slice(0,10);
  const authority=await db.prepare("SELECT import_day,import_attempts,import_blocked FROM assistant_budget_authority WHERE id='shared-v1'").first<{import_day:string;import_attempts:number;import_blocked:number}>();

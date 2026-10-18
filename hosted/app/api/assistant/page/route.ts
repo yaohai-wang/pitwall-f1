@@ -8,7 +8,8 @@ export async function GET(request:NextRequest){
  const json=(value:unknown,status=200)=>NextResponse.json(value,{status,headers:{'Cache-Control':'no-store'}});
  if(!enabled())return json({status:'not_configured'},503);
  if(!sameOrigin(request))return json({status:'out_of_scope'},403);
- const saved=await assistantSnapshot(request.nextUrl.searchParams.get('pageId')??'');if(!saved)return json({status:'unavailable'},503);
+ const pageId=request.nextUrl.searchParams.get('pageId')??'';if(!/^\/(zh|en)\//.test(pageId))return json({status:'out_of_scope'},404);
+ const saved=await assistantSnapshot(pageId);if(!saved)return json({status:'unavailable'},503);
  const context=await resolveAssistantPage(request.nextUrl.searchParams.get('pageId')??'',saved.snapshot);
  if(!context)return json({status:'out_of_scope'},404);
  const {sources,...info}=context;void sources;return json(info);
