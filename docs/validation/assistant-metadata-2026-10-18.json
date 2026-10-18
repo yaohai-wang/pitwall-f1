@@ -1,0 +1,12 @@
+{
+  "checks": 32,
+  "fullSourceBytes": 491181,
+  "maxProjectedBytes": 98274,
+  "realProviderCalls": 0,
+  "coverage": [
+    "26 bilingual evidence-equivalence routes",
+    "invalid paths",
+    "publication trigger invalidates tickets",
+    "deletion trigger removes metadata"
+  ]
+}

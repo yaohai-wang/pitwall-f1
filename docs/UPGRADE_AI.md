@@ -18,7 +18,7 @@ Codex independently writes bilingual output after reading the actual source. Use
 
 For race commentary use the `race` command with `{snapshotHash, output}`. It reads the saved authoritative online snapshot from `daily-source.json` and binds its hash, model version and actual simulation count. It applies the existing no-invented-numbers/evidence validator. Altered prose, mismatched counts or a newer snapshot invalidate the signature; the page shows commentary pending.
 
-Run `PAID_AI_DISABLED=1 node scripts/test-upgrade-ai.mjs`, `validate-upgrades.mjs`, `validate-news.mjs`, then `publish-reviewed.mjs` without `--publish` until second-step confirmation. See UPGRADE_MONITOR.md.
+Run `PAID_AI_DISABLED=1 node scripts/test-upgrade-ai.mjs`, `validate-upgrades.mjs`, `validate-news.mjs`, then the validation-only `publish-reviewed.mjs`. Step two has been explicitly confirmed and deployed: after successful validation use `PAID_AI_DISABLED=1 node --env-file-if-exists=.env.local scripts/publish-reviewed.mjs --publish`, then verify the live version and page. See UPGRADE_MONITOR.md.
 
 ## Language consistency
 

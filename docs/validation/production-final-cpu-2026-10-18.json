@@ -1,0 +1,92 @@
+{
+  "version": "9af97546-b8aa-4dd3-9f15-b9c2e9ecbca8",
+  "groups": {
+    "race-fetch": {
+      "samples": 10,
+      "maxCPUms": 5,
+      "outcomes": {
+        "ok": 10
+      }
+    },
+    "race-assemble": {
+      "samples": 3,
+      "maxCPUms": 2,
+      "outcomes": {
+        "ok": 3
+      }
+    },
+    "/api/public/manifest": {
+      "samples": 11,
+      "maxCPUms": 3,
+      "outcomes": {
+        "ok": 11
+      }
+    },
+    "/api/public/blob/REDACTED": {
+      "samples": 3,
+      "maxCPUms": 3,
+      "outcomes": {
+        "ok": 3
+      }
+    },
+    "/api/assistant/page": {
+      "samples": 15,
+      "maxCPUms": 8,
+      "outcomes": {
+        "ok": 15
+      }
+    },
+    "/api/assistant/context": {
+      "samples": 2,
+      "maxCPUms": 2,
+      "outcomes": {
+        "ok": 2
+      }
+    },
+    "/api/assistant/chat": {
+      "samples": 2,
+      "maxCPUms": 2,
+      "outcomes": {
+        "ok": 2
+      }
+    },
+    "data": {
+      "samples": 1,
+      "maxCPUms": 1,
+      "outcomes": {
+        "ok": 1
+      }
+    },
+    "compact": {
+      "samples": 1,
+      "maxCPUms": 1,
+      "outcomes": {
+        "ok": 1
+      }
+    },
+    "validate": {
+      "samples": 1,
+      "maxCPUms": 5,
+      "outcomes": {
+        "ok": 1
+      }
+    },
+    "data-compare": {
+      "samples": 1,
+      "maxCPUms": 1,
+      "outcomes": {
+        "ok": 1
+      }
+    },
+    "/api/maintenance": {
+      "samples": 1,
+      "maxCPUms": 3,
+      "outcomes": {
+        "ok": 1
+      }
+    }
+  },
+  "sampledNotExhaustive": true,
+  "realAIResponseCPU": "unverified: prior daily quota exhausted",
+  "over10": []
+}

@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "registered zh page context + inherited daily cap",
+    "registered en page context + inherited daily cap",
+    "filtered page signed web scope uses same exhausted quota",
+    "foreign origin rejected"
+  ],
+  "errors": [],
+  "realModelCalls": 0,
+  "credentials": "server-side secret; existing exhausted quota; no model call"
+}

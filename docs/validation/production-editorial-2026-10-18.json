@@ -1,0 +1,38 @@
+{
+  "at": "2026-10-18T05:14:01.224Z",
+  "version": "e8986252f0bf4213de737bced6940f72faf2e2aecb48a9346ef5b6bc235fa7fa",
+  "snapshotHash": "a0fe580181a4380cf135f30d2ffea34cfa4ac718939df5e28d60f54aa0edf6c6",
+  "simulations": 256,
+  "checks": [
+    {
+      "name": "registered metadata for every route and language",
+      "pages": 178
+    },
+    {
+      "name": "published Codex commentary",
+      "locale": "zh",
+      "width": 1440
+    },
+    {
+      "name": "published Codex commentary",
+      "locale": "zh",
+      "width": 390
+    },
+    {
+      "name": "published Codex commentary",
+      "locale": "en",
+      "width": 1440
+    },
+    {
+      "name": "published Codex commentary",
+      "locale": "en",
+      "width": 390
+    },
+    {
+      "name": "unauthorized maintenance GET/POST rejected",
+      "status": 401
+    }
+  ],
+  "errors": [],
+  "realModelCalls": 0
+}

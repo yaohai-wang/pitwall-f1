@@ -1,13 +1,63 @@
-# Production validation in progress
+# 2026-10-18 线上部署与验收
 
-Public URL: https://f1.youkai-ou.com (Worker fallback: https://pitwall-f1.yaohai-personal-world.workers.dev). Initial upload `b1b80621-8b03-4d46-a768-12d3f47baff7`; installing the independent UPDATE_TOKEN produced `1285f23d-9d21-4e14-ace8-e8ffa5a86bdb`. Five D1 migrations succeeded; queue producer/consumer and custom-domain TLS work. One Cron expression is enabled; the other five account Workers had no Cron. No remote push, subscription purchase or plan upgrade occurred. Subscription-reading API returned 403; the zone's Free Website plan alone does not prove the Workers billing plan.
+正式地址：[f1.youkai-ou.com](https://f1.youkai-ou.com)。备用：[Worker 地址](https://pitwall-f1.yaohai-personal-world.workers.dev)。P0–P10 已接入，P3 使用深色。用户授权部署、D1、队列、定时任务和网页 Luna；没有远程仓库，按用户决定仅本地提交、未推送。未购买或升级 Workers 套餐，主站和其他五个 Worker 的版本标识未改变。
 
-The original deployed UI passed 356 combinations of actual routes, zh/en and 1440/390 widths. All requested images loaded; asset failures, browser exceptions, console errors and page overflow were zero. See validation/production-pages-2026-10-18.json and screenshots/production-2026-10-18/. Opening animation, interactions and final-version rerun are still pending.
+## 已通过
 
-Real tail CPU revealed failures despite HTTP success: maintenance reads up to 32ms; the first pipeline's data hash 15ms, snapshot hash 14ms, a simulation delivery 11ms, a backtest delivery 13ms, news index 21ms and a news article 76ms. These are not passes. The manual real-source pipeline completed and published, and the 04:07 UTC Cron executed at 1ms. A later Jolpica request returned HTTP 429; prior publication was retained.
+| 检查 | 证据与实际结果 |
+|---|---|
+| 构建/静态检查 | 根 Next production build、hosted production build、类型检查通过。原先临时下载源码被根 tsconfig 纳入，已将 tmp 排除后重建通过。最终修改文件 lint 无错误。 |
+| 既有测试 | 部署前浏览器 58 通过 / 1 跳过，助手单元 94、模拟提供商 18、模型批处理 7、每日禁付费 11 均通过。见 PREDEPLOY_VALIDATION_2026-10-18.md。 |
+| 全部页面、语言与尺寸 | 89 路由 × zh/en × 1440/390 = 356 项，通过；真实图片均加载，无资源失败、浏览器异常、控制台错误及页面横向溢出。最后全面截图来自原生 API 版本 5b6afc43。 |
+| 主要交互 | 最终线上 P0–P10 与 fixes 合计 28 项通过；包括筛选、语言保留、升级热点、键盘、焦点、导航动画、手机菜单与关闭动效。P9 文本成功回复测试使用明确 mock，不冒充真实 Luna。 |
+| 开场 | zh/en × 1440/390 四组实录通过，赛车停稳、点击进入及页面显示均正常，控制台无错；源版本 fee7b804，后续只改助手后端。 |
+| 256 次冠军模拟 | 线上任务 run=2026-10-18T04:37:256-verified-source 共 258 个阶段全部完成并发布。使用先前真实采集并核验的同一份来源，不生成虚构赛果。tail 采样的模拟/准备/回测/写库阶段最高 6ms；采样未覆盖全部 258 次，不能当成逐次全量 CPU 证明。 |
+| 整个调用的本地 CPU | deploy-256-pipeline.json：878 次调用，主线程 user+system 最大 5.036ms，包含采集、计算、序列化和写库；独立 D1 服务不计入 Worker CPU。全部数值、回测和哈希相等；不是云端承诺。 |
+| 数值诚实性 | 同一快照 34 个车手/车队行对比旧 50,000 次，最大概率差 0.006 个百分点；90% 积分区间逐项列出。256 次最不利抽样标准误 3.125 个百分点；页面保留 0/100% 不代表确定性的解释。见 MODEL_256_COMPARISON_2026-10-18.md。 |
+| D1/队列/定时绑定 | 专用 D1、生产 Queue 和 custom-domain TLS 生效；全账户仅一条 Cron 表达式，其他五个 Worker 无 Cron。04:07 和 05:07 UTC 真实定时执行已记录；05:07 首次来源失败保留旧数据，自动重试后来完成，内容未变因而不发布新版本。 |
+| 每日无付费改造 | 硬开关测试 OpenAI 网络请求为 0，预算保持不变；一次实际 Codex 解读上传成功，线上中英/桌面/手机均显示新版本；随后一次真实预检 unchanged 直接退出。 |
+| 共享额度与鉴权 | 已把原 8 次用量导入 D1，线上是唯一权威，本地 ASSISTANT_CLOUD_ONLY=true。页面和联网范围都正确返回限额提示，非法 Origin 403、未授权维护 GET/POST 401；没有重置上限或本日计数。 |
 
-Fixes prepared: direct API routing instead of the server-rendering handler; unknown APIs return 404 directly; maintenance GET reuses serialized JSON; editorial POST reads only validation dependencies and writes changed files with compare-and-swap; forecasts split into four-trial deliveries (still 1,024 trials total); D1 aggregates forecast intervals and backtest totals; native static WASM SHA-256 checkpoints process 8,192-character chunks; immutable compact model data is reused; HTML streaming coalesces short chunks before scanning. The unmodified MIT/permissive hash-wasm 4.12.0 binary/source/license and verification digests are in hosted/vendor/hash-wasm/. No runtime download, dynamic compilation or paid service is introduced.
+## 每日维护实际状态
 
-SHA-256 matches Node across 50 known/random/Unicode/padding/resumption checks. The full local pipeline preserves exact prediction rows, backtest values and SHA-256 digests, no paid AI calls, unchanged-content exit, failure retention, idempotence, public filtering, retention and the original budget. However, sustained local process CPU tests still have isolated failures: reports deploy-fix*, deploy-paced*, deploy-final* and deploy-wasm* are retained. Adding a measured 25ms inter-delivery gap did not remove them. The WASM run had a 24.337ms news-index event; this is not an accepted CPU result. Cloud verification of the optimized build remains required.
+原 `f1` 任务已通过应用工具更新，仍 ACTIVE / 日本时间 09:00，未新建任务。每日命令全部带 `PAID_AI_DISABLED=1`；先看线上版本，无变化不写文字/PDF/截图/日报；有变化由 Codex 自己核对来源并独立写中英稿，校验后 `--publish`，再检查线上版本和页面。Mac 与本地 Codex 不运行时，云端采集照常，文字顺延；此本地任务的运行条件参见 [OpenAI 官方说明](https://learn.chatgpt.com/docs/automations?surface=app)。
 
-Assistant is still disabled online, with no online OpenAI key. Existing local 2026-10-18 usage is eight and must be imported without reset before activation. A successful real question cannot be verified until the natural UTC day rollover. Daily --publish and the f1 automation's publication step remain disabled pending acceptance.
+当前解读关联快照 `a0fe580181a4380cf135f30d2ffea34cfa4ac718939df5e28d60f54aa0edf6c6`，模型 256 次；公开版本 `e8986252f0bf4213de737bced6940f72faf2e2aecb48a9346ef5b6bc235fa7fa`，04:54:26 UTC 发布。17 篇已审核新闻、72 个部件记录和 187 个分站包均保留。历史 Luna 署名与草稿未改成 Codex。
+
+定时表达式 `7,17,27 * * * *`：第 7 分钟逐小时采集赛事；只有 23:17 UTC 采集新闻、23:27 UTC 采集 FIA，其他小时的 17/27 分钟直接结束。每天 1,500 条队列消息的保护上限不提高、不重置；本轮验证消耗较多，达到保护上限即停止并保留旧数据，UTC 次日恢复。
+
+## 修复内容
+
+- 赛事准备按分站拆开、预测改为 256 次且每个队列投递只算两次；保持固定种子、TypedArray 和抽样误差。
+- SHA-256 使用固定 WASM 分块，D1 聚合区间/回测，保存可复用中间结果；无变化时提前退出，不重复发布。
+- 新闻/FIA 的网络流用 BYOB 原生缓冲，新闻索引、文章、审核合并与发布分段；FIA 结束条件定位正确的 event 选择框，超时增加到 60 秒。失败只在真实重试成功后清除。
+- 维护接口分块读取，只写改动的审核文件，保持不可变版本、比较并交换和来源哈希，修复新闻 canonical hash 不匹配。
+- 保留跨路由的 Header/footer/AssistantProvider，恢复导航过渡线；开场不再请求无用助手元数据。
+- 助手使用原生 Request/Response、按页缩减证据、限额前置检查和不可变发布版本签名；D1 新增小型元数据表，与不可变发布版本同时更新、随旧版本清理；页签名不再每次扫描完整快照。
+
+## 未完成与限制
+
+**严格 CPU 总验收仍未全部通过。** 新元数据迁移的完整本地流程跑了两次，各 858 次调用，功能、数值和预算断言均通过，但严格 `<10ms` 门槛分别在 `news-reviewed`（18.128ms）和 `fia-event`（16.705ms）失败。失败发生在不同阶段，不能删去或仅挑选此前通过的一轮。报告为 `deploy-metadata-pipeline.json`、`deploy-metadata-repeat-pipeline.json`。迁移/助手功能检查为 32 项，预算/原生请求安全检查为 7 项；这些通过不替代 CPU 总验收。
+
+1. **真实 Luna 成功回复尚未验收**：本日原有 8/8 已用完，未绕过或清零。服务端密钥与开关已启用，但联网引用/日期、真实请求只增 1 次，以及成功响应构造/解析的 CPU，必须在 2026-10-19 09:00 JST 自然恢复后实测。限额拒绝路径不是成功问答证明。
+2. 助手冷启动 CPU 在修复前出现 11ms（取消）及 15ms（HTTP 200）。最终元数据修复版本的已采样页面元数据最高 8ms、签名/额度拒绝最高 2ms，无 >10ms 事件；实际成功模型响应的 CPU 仍未验证。历史失败日志完整保留。
+3. 订阅 API 缺少账单读取权限（403），只能确认本次没有升级/购买；域名 Free Website 不能证明 Workers 账户套餐。没有通过购买套餐解决 CPU。
+4. FIA 云端只核对目录链接和发布日期，不能保证发现目录未变但 PDF 原字节暗改；新候选仍需 Codex 阅读原 PDF。历史详细部件翻译仍有 12 份待补，与本次页面部署无关。
+5. 来源限流/超时可能发生；按约定保留旧版并记录失败，不保证每次 Cron 都能取得新数据。最终状态中活动/失败任务和来源失败均为空；05:07 的真实定时任务自动重试后完成，已确认内容不变。见 production-final-state-2026-10-18.json。
+
+## 证据
+
+- [所有页面](validation/production-pages-2026-10-18.json)、[线上元数据和新解读](validation/production-editorial-2026-10-18.json)、[助手额度与来源](validation/production-assistant-browser-2026-10-18.json)
+- [开场检查](validation/production-intro-2026-10-18.json)、[视频目录](videos/production-2026-10-18/)、[截图目录](screenshots/production-2026-10-18/)
+- [云端脱敏 CPU 事件](validation/cloud-cpu-events-2026-10-18.json)、[最终云资源状态](validation/production-final-state-2026-10-18.json)、[旧版失败记录](validation/deployment-initial-findings-2026-10-18.md)
+- [数值对比](MODEL_256_COMPARISON_2026-10-18.md)、[每日禁付费测试](validation/daily-no-paid-2026-10-18.json)
+
+## 最终部署复查
+
+Worker 版本 `9af97546-b8aa-4dd3-9f15-b9c2e9ecbca8`，D1 0000–0005 六项迁移已应用。最后的 0005 只新增发布元数据及触发器，不改预算。最终后端版本再次逐个读取 178 个双语路由的注册上下文，全部绑定当前版本和快照；中英 1440/390 的新解读、非法来源和未授权维护检查再次通过。前端 JS/CSS 与 356 项全量检查时完全相同。
+
+最终 tail 采样：[按路径与阶段汇总](validation/production-final-cpu-2026-10-18.json)。助手页面最高 8ms、签名 2ms、额度拒绝 2ms；公共数据读取最高 3ms。这是已观察到的请求，不是所有冷启动或真实 AI 响应的性能承诺。最后的类型检查和修改文件 lint 通过，32 项元数据/触发器/evidence 检查与 7 项额度/安全检查通过。两个完整本地 CPU 运行的失败仍按上文保留，不能宣称所有测试全绿。
+
+[每日线上发布与无变化退出证据](validation/daily-production-2026-10-18.json)。没有新建自动任务、跨任务发消息、推送远程、购买套餐或重置预算。
+
+最终队列消息保护计数为 **1,487 / 1,500**（本次多轮部署验证使用较多）。今天后续采集可能触及应用保护线并暂停，保留当前线上快照，等 UTC 次日自然恢复；没有提高上限或额外购买资源。

@@ -1,5 +1,5 @@
 {
-  "checks": 6,
+  "checks": 7,
   "transport": "mocked",
   "realProviderCalls": 0,
   "productionBudgetWrites": 0,

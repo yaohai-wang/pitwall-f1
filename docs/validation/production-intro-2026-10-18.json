@@ -1,0 +1,27 @@
+{
+  "at": "2026-10-18T04:54:18.737Z",
+  "base": "https://f1.youkai-ou.com",
+  "checks": [
+    {
+      "locale": "zh",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "passed": true
+    }
+  ],
+  "errors": []
+}

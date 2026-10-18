@@ -1,6 +1,6 @@
 # PITWALL INTELLIGENCE
 
-- Read docs/PRODUCT_SPEC.md for the product contract; current scope includes real 2026 data, official livery references and local statistical forecasts, local only.
+- Read docs/PRODUCT_SPEC.md for the product contract; current scope includes real 2026 data, official livery references and statistical forecasts. The authorized public deployment is f1.youkai-ou.com; its actual status is documented in docs/CLOUD_DEPLOYMENT.md.
 - Use original 2D illustrations and 2D motion. No 3D libraries, models, or screenshot-as-interface.
 - All pages must support zh/en, mobile, keyboard access, and reduced motion.
 - Keep fixed DEMO fixtures separate from real data. Never fabricate verified results, reporting, probabilities, or upgrade gains.
@@ -24,7 +24,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Center native filter values with equal horizontal padding and an independently positioned chevron; preserve keyboard/native-select behavior.
 - Blend separate 2D car/background layers using restrained color grading, contact shadows and shared surface grain. Keep hotspot coordinates tied to the unmodified image canvas.
 
-- On 2026-10-18 the user limited `gpt-6-luna` to visitor-initiated page/web Q&A. Daily news, race commentary and upgrade interpretations are written and source-checked directly by Codex, with `PAID_AI_DISABLED=1` on every daily command and no metered model API calls. Preserve all historical model attribution, review signatures and timestamps. Numerical probabilities remain local. Never reset or raise the shared 8/day budget; API billing authorization for visitor Q&A remains granted. Daily maintenance uses the online snapshot/hash/count, exits quietly after the cheap version check when unchanged, and follows docs/DAILY_UPDATE_NO_PAID_API_2026-10-18.md. Before the separately confirmed second step: validation only, no --publish, deployment, push, DNS change or enabling the hosted assistant.
+- On 2026-10-18 the user limited `gpt-6-luna` to visitor-initiated page/web Q&A. Daily news, race commentary and upgrade interpretations are written and source-checked directly by Codex, with `PAID_AI_DISABLED=1` on every daily command and no metered model API calls. Preserve all historical model attribution, review signatures and timestamps. Numerical probabilities remain local. Never reset or raise the shared 8/day budget; API billing authorization for visitor Q&A remains granted. Daily maintenance uses the online snapshot/hash/count, exits quietly after the cheap version check when unchanged, and follows docs/DAILY_UPDATE_NO_PAID_API_2026-10-18.md. The user has since confirmed step two: daily reviewed uploads are enabled after validation, using --publish and the authoritative online revision. Daily maintenance still never deploys Worker code, changes DNS or resets budgets.
 
 - User reaffirmed on 2026-10-14: preserve the original strip gallery, poster driver cards and two-column component explorer when integrating real data. Do not replace them with a new card dashboard or redesign routine pages.
 - Official driver portraits belong inside the original cards; retain source and image year, including archive portraits. Daily upgrade maintenance is data-only: follow docs/UPGRADE_MONITOR.md and never restyle pages as part of the scheduled update.

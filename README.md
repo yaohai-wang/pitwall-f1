@@ -1,6 +1,6 @@
 # PITWALL INTELLIGENCE / 围场智析
 
-本地运行的中英双语 F1 网站：2026 真实赛历与赛果、11 支车队正式涂装、1,024 次统计模拟和由 Codex 撰写的每日解读（网页主动问答使用 Luna）。默认真实模式；原固定 DEMO 独立保留。
+已部署到 [f1.youkai-ou.com](https://f1.youkai-ou.com) 的中英双语 F1 网站：2026 真实赛历与赛果、11 支车队正式涂装、256 次统计模拟和由 Codex 撰写的每日解读（网页主动问答使用 Luna）。默认真实模式；原固定 DEMO 独立保留。
 
 ## 启动
 
@@ -21,14 +21,14 @@ pnpm dev
 ## 数据与 AI
 
 ```sh
-PAID_AI_DISABLED=1 pnpm data:sync  # 手动采集、1,024 次模拟，不生成付费文字
+PAID_AI_DISABLED=1 pnpm data:sync  # 手动采集、256 次模拟，不生成付费文字
 PAID_AI_DISABLED=1 pnpm data:watch # 手动本地监听；每日任务以线上快照为准
 PAID_AI_DISABLED=1 node scripts/daily-preflight.mjs  # 每日先核对线上版本
 ```
 
 配置模板见 `.env.example`。秘密只保存在被忽略的 `.env.local` 或后续 Cloudflare secret，不使用 `NEXT_PUBLIC_*`。网页问答固定使用 `gpt-6-luna`，仅访客主动请求时调用，保留既有每日八次限制与来源校验。每日新闻、赛事解读、升级解读由 Codex 自行撰写，不调用模型 API；历史 Cloudflare/Luna 内容保留原署名。
 
-Cloudflare Free 部署目前暂停。页面走静态资源，1,024 次模拟分为独立 Queue 调用；本地 CPU 证据和覆盖限制见 [本地验收](docs/UI_REFRESH_PHASE2_LOCAL_VALIDATION_2026-10-18.md)。源站失败保留最后成功资料；真实模式与 DEMO 隔离。数值模型与来源见 [LIVE_INTEGRATION.md](docs/LIVE_INTEGRATION.md)。
+已按 Workers Free 约束部署，未购买或升级套餐。页面走静态资源，256 次模拟分为独立 Queue 调用；实际云端 CPU、验收和未完成项见 [线上验收](docs/DEPLOY_VALIDATION_2026-10-18.md)。源站失败保留最后成功资料；真实模式与 DEMO 隔离。数值模型与来源见 [LIVE_INTEGRATION.md](docs/LIVE_INTEGRATION.md)。
 
 ## 检查
 
@@ -62,7 +62,7 @@ Desktop 的依赖曾被 iCloud 转换为 dataless 占位文件。`node_modules` 
 - `pnpm portraits:sync`：从 F1 官方页面重新核验照片引用。
 - `pnpm upgrades:sync`：检查赛历全部分站的 FIA 申报与修订，保留历史来源。
 - `pnpm upgrades:validate`：校验升级数据、来源哈希和车队映射。
-- Codex 每日任务 `f1`：日本时间 09:00，先轻量核对线上版本；无变化直接安静结束。有新内容时由 Codex 自己撰写并核对来源，所有命令设置 `PAID_AI_DISABLED=1`，不调用付费 API。部署前只校验，不上传。见 docs/DAILY_UPDATE_NO_PAID_API_2026-10-18.md。
+- Codex 每日任务 `f1`：日本时间 09:00，先轻量核对线上版本；无变化直接安静结束。有新内容时由 Codex 自己撰写并核对来源，所有命令设置 `PAID_AI_DISABLED=1`，不调用付费 API。校验通过后上传到线上，并核验版本和受影响页面；冲突重新预检。见 docs/DAILY_UPDATE_NO_PAID_API_2026-10-18.md。
 
 已收录 17 个已赛分站原始申报、187 个逐队逐站升级包分析记录（含 54 个明确无升级声明），以及五个已审分站的 72 项具体改动与已复核解读。其余逐部件几何说明继续整理；尚无来源的未来站保持等待。操作规范与边界见 [UPGRADE_MONITOR.md](docs/UPGRADE_MONITOR.md)。
 
@@ -72,9 +72,9 @@ Desktop 的依赖曾被 iCloud 转换为 dataless 占位文件。`node_modules` 
 - 分析方法：[UPGRADE_AI.md](docs/UPGRADE_AI.md)；新闻维护：[PADDOCK_NEWS.md](docs/PADDOCK_NEWS.md)。
 
 
-## 页面 智能助手（本地）
+## 页面智能助手
 
-本地网页问答使用已选定的 OpenAI gpt-6-luna。访问 `/zh/teams/mercedes/drivers`，顶部「智能助手」或「智能解读本页」打开同一面板。支持已注册的车队/车手/积分/赛果/新闻模块；默认仅当前页面，可明确切换到本站已审核积分和新闻的本地关键词检索。未注册页面、外部全文、实时订阅和向量数据库不自动启用。
+线上网页问答已配置并启用 OpenAI gpt-6-luna，本地设置 ASSISTANT_CLOUD_ONLY=true 阻断独立付费调用。生产 D1 是唯一预算权威。访问 `/zh/teams/mercedes/drivers`，顶部「智能助手」或「智能解读本页」打开同一面板。支持已注册的车队/车手/积分/赛果/新闻模块；默认仅当前页面，可明确切换到本站已审核积分和新闻的本地关键词检索。未注册页面、外部全文、实时订阅和向量数据库不自动启用。
 
 - `pnpm ai:check` 仅供单独排查网页助手配置，不属于每日流程；每日任务禁止运行。
 - `pnpm assistant:test`：隔离单元检查，无真实模型调用。
@@ -92,4 +92,4 @@ Real `/zh` and `/en` now show the latest confirmed Grand Prix winner intro; `/ho
 
 Local execution and actual verification evidence: [2026-10-17 fix report](docs/FIX_REPORT_2026-10-17.md), including the remaining desktop photo screenshot difference.
 
-每日流程本地验收：`PAID_AI_DISABLED=1 node scripts/test-daily-no-paid.mjs`。网页助手仍是访客主动调用 Luna；用户已确认部署第二步；生产 D1 原子额度与线上开启正在验收，实际状态见 CLOUD_DEPLOYMENT.md。线上启用前须导入原用量，并设本地 ASSISTANT_CLOUD_ONLY=true，避免两套独立额度。
+每日流程本地验收：`PAID_AI_DISABLED=1 node scripts/test-daily-no-paid.mjs`。网页助手仍是访客主动调用 Luna；第二步已部署，原 8 次使用量已导入生产 D1；本地已设 ASSISTANT_CLOUD_ONLY=true。额度耗尽拒绝与来源限制已通过，真实成功问答须等自然恢复后验证。完整验收与 CPU 限制见 [部署报告](docs/DEPLOY_VALIDATION_2026-10-18.md)。
