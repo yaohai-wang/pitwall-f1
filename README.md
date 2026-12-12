@@ -1,5 +1,7 @@
 # PITWALL INTELLIGENCE / 围场智析
 
+> 本项目的自有源代码采用 [MIT 许可证](./LICENSE)，允许修改、分发和商用，请保留版权声明和许可文本。赛事数据、新闻、FIA 文件、PDF、照片、车队标志、设计图和视频不在本许可范围内。保留 [字体](public/fonts/OFL.txt)、[hash-wasm](hosted/vendor/hash-wasm/LICENSE) 和 [shadcn](hosted/vendor/shadcn-tailwind-4.13.0.LICENSE.md) 的原许可。第三方代码和素材沿用各自的许可，另有声明的内容以原声明为准。
+
 已部署到 [f1.youkai-ou.com](https://f1.youkai-ou.com) 的中英双语 F1 网站：2026 真实赛历与赛果、11 支车队正式涂装、256 次统计模拟和由 Codex 撰写的每日解读（网页主动问答使用 Luna）。默认真实模式；原固定 DEMO 独立保留。
 
 ## 启动
